@@ -1,7 +1,7 @@
 {
   "_comment": "项目官方 logo 映射（由 scripts/logo/fetch-logos.mjs 生成）。图标文件位于 public/logos/，随仓库发布，前端不依赖任何外部图床。",
-  "updated_at": "2026-12-04T10:13:40.153Z",
-  "total": 212,
+  "updated_at": "2026-12-04T19:15:23.265Z",
+  "total": 214,
   "logos": {
     "aave-horizon-rwa": "logos/aave-horizon-rwa.png",
     "aave-v3": "logos/aave-v3.png",
@@ -13,6 +13,7 @@
     "anemoy-capital": "logos/anemoy-capital.png",
     "arcium": "logos/arcium.png",
     "arcus": "logos/arcus.webp",
+    "aster-usdf": "logos/aster-usdf.webp",
     "avalon-superearn": "logos/avalon-superearn.webp",
     "axis-robotics": "logos/axis-robotics.ico",
     "b14g": "logos/b14g.png",
@@ -147,6 +148,7 @@
     "pendle-v2": "logos/pendle-v2.png",
     "perptools": "logos/perptools.webp",
     "pharos": "logos/pharos.ico",
+    "pinksale": "logos/pinksale.webp",
     "plume-vaults": "logos/plume-vaults.png",
     "polymarket-international": "logos/polymarket-international.png",
     "portal": "logos/portal.png",
