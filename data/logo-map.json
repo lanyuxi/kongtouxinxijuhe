@@ -1,7 +1,7 @@
 {
   "_comment": "项目官方 logo 映射（由 scripts/logo/fetch-logos.mjs 生成）。图标文件位于 public/logos/，随仓库发布，前端不依赖任何外部图床。",
-  "updated_at": "2026-12-05T01:56:15.731Z",
-  "total": 216,
+  "updated_at": "2026-12-05T10:29:28.076Z",
+  "total": 217,
   "logos": {
     "aave-horizon-rwa": "logos/aave-horizon-rwa.png",
     "aave-v3": "logos/aave-v3.png",
@@ -15,6 +15,7 @@
     "arcus": "logos/arcus.webp",
     "aster-usdf": "logos/aster-usdf.webp",
     "avalon-superearn": "logos/avalon-superearn.webp",
+    "axelar": "logos/axelar.webp",
     "axis-robotics": "logos/axis-robotics.ico",
     "b14g": "logos/b14g.png",
     "b2-buzz": "logos/b2-buzz.png",
@@ -531,6 +532,7 @@
     "morpho-midnight": "https://icons.llamao.fi/icons/protocols/morpho-midnight",
     "lagoon": "https://icons.llamao.fi/icons/protocols/lagoon",
     "galaxy-curation": "https://icons.llamao.fi/icons/protocols/galaxy-curation",
-    "stacks-staking": "https://www.faviconextractor.com/favicon/stacks.co?larger=true"
+    "stacks-staking": "https://www.faviconextractor.com/favicon/stacks.co?larger=true",
+    "axelar": "https://icons.llamao.fi/icons/protocols/axelar"
   }
 }
