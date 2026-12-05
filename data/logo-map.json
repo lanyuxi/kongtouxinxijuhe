@@ -1,7 +1,7 @@
 {
   "_comment": "项目官方 logo 映射（由 scripts/logo/fetch-logos.mjs 生成）。图标文件位于 public/logos/，随仓库发布，前端不依赖任何外部图床。",
-  "updated_at": "2026-12-04T19:15:23.265Z",
-  "total": 214,
+  "updated_at": "2026-12-05T01:56:15.731Z",
+  "total": 216,
   "logos": {
     "aave-horizon-rwa": "logos/aave-horizon-rwa.png",
     "aave-v3": "logos/aave-v3.png",
@@ -88,6 +88,7 @@
     "hyperliquid": "logos/hyperliquid.png",
     "hyperliquid-earn": "logos/hyperliquid-earn.png",
     "hyperliquid-hlp": "logos/hyperliquid-hlp.webp",
+    "hyperliquid-spot-orderbook": "logos/hyperliquid-spot-orderbook.webp",
     "infinex": "logos/infinex.png",
     "invesco-ustb": "logos/invesco-ustb.png",
     "jupiter-lend": "logos/jupiter-lend.png",
@@ -122,6 +123,7 @@
     "memebook": "logos/memebook.ico",
     "merlins-seal": "logos/merlins-seal.png",
     "meteora": "logos/meteora.webp",
+    "meteora-dlmm": "logos/meteora-dlmm.webp",
     "meth-protocol": "logos/meth-protocol.png",
     "mindgames": "logos/mindgames.svg",
     "mint-io": "logos/mint-io.png",
