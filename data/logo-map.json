@@ -1,7 +1,7 @@
 {
   "_comment": "项目官方 logo 映射（由 scripts/logo/fetch-logos.mjs 生成）。图标文件位于 public/logos/，随仓库发布，前端不依赖任何外部图床。",
-  "updated_at": "2026-12-05T10:29:28.076Z",
-  "total": 217,
+  "updated_at": "2026-12-05T18:54:03.289Z",
+  "total": 218,
   "logos": {
     "aave-horizon-rwa": "logos/aave-horizon-rwa.png",
     "aave-v3": "logos/aave-v3.png",
@@ -189,6 +189,7 @@
     "sthype": "logos/sthype.webp",
     "sunswap-v2": "logos/sunswap-v2.png",
     "sunswap-v3": "logos/sunswap-v3.png",
+    "sunswap-v4": "logos/sunswap-v4.ico",
     "sweep-finance": "logos/sweep-finance.png",
     "symbiotic": "logos/symbiotic.png",
     "synthra": "logos/synthra.ico",
@@ -533,6 +534,7 @@
     "lagoon": "https://icons.llamao.fi/icons/protocols/lagoon",
     "galaxy-curation": "https://icons.llamao.fi/icons/protocols/galaxy-curation",
     "stacks-staking": "https://www.faviconextractor.com/favicon/stacks.co?larger=true",
-    "axelar": "https://icons.llamao.fi/icons/protocols/axelar"
+    "axelar": "https://icons.llamao.fi/icons/protocols/axelar",
+    "sunswap-v4": "https://www.faviconextractor.com/favicon/sun.io?larger=true"
   }
 }
