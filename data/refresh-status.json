@@ -1,12 +1,12 @@
 {
   "state": "success",
-  "started_at": "2026-12-06T08:26:15.686Z",
-  "finished_at": "2026-12-06T08:26:18.165Z",
+  "started_at": "2026-12-06T17:25:44.518Z",
+  "finished_at": "2026-12-06T17:25:46.604Z",
   "sources": 3,
   "ok_sources": 1,
-  "updated_at": "2026-12-06T08:26:15.686Z",
+  "updated_at": "2026-12-06T17:25:44.518Z",
   "data_changed": true,
-  "change_summary": "变更 41 个：Aave V3 内容有更新；Aera V3 内容有更新；Babylon Protocol 内容有更新",
+  "change_summary": "变更 49 个：Aave V3 内容有更新；Aera V3 内容有更新；Babylon Protocol 内容有更新",
   "change_details": [
     "Aave V3 内容有更新",
     "Aera V3 内容有更新",
@@ -15,6 +15,6 @@
     "CIAN Yield Layer 内容有更新"
   ],
   "added": 0,
-  "modified": 41,
+  "modified": 49,
   "removed": 0
 }
