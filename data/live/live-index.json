@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-08T16:55:21.735Z",
+  "updated_at": "2026-12-09T02:27:16.519Z",
   "sources": [
     {
       "source": "DefiLlama",
       "source_url": "https://api.llama.fi/protocols",
-      "fetched_at": "2026-12-08T16:55:19.412Z",
+      "fetched_at": "2026-12-09T02:27:14.360Z",
       "count": 120,
       "file": "data/live/defillama.json"
     }
