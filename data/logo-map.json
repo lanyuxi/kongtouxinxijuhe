@@ -1,13 +1,14 @@
 {
   "_comment": "项目官方 logo 映射（由 scripts/logo/fetch-logos.mjs 生成）。图标文件位于 public/logos/，随仓库发布，前端不依赖任何外部图床。",
-  "updated_at": "2026-12-11T11:10:19.846Z",
-  "total": 218,
+  "updated_at": "2026-12-12T04:12:41.117Z",
+  "total": 221,
   "logos": {
     "aave-horizon-rwa": "logos/aave-horizon-rwa.png",
     "aave-v3": "logos/aave-v3.png",
     "aave-v4": "logos/aave-v4.png",
     "acepyr": "logos/acepyr.ico",
     "aera-v3": "logos/aera-v3.webp",
+    "aero-slipstream": "logos/aero-slipstream.webp",
     "aerodrome-slipstream": "logos/aerodrome-slipstream.png",
     "ammora": "logos/ammora.png",
     "anemoy-capital": "logos/anemoy-capital.png",
@@ -186,6 +187,7 @@
     "stakewise-v3": "logos/stakewise-v3.png",
     "starknet": "logos/starknet.webp",
     "steakhouse-financial": "logos/steakhouse-financial.png",
+    "stellar-defi-hub": "logos/stellar-defi-hub.webp",
     "sthype": "logos/sthype.webp",
     "sunswap-v2": "logos/sunswap-v2.png",
     "sunswap-v3": "logos/sunswap-v3.png",
@@ -196,6 +198,7 @@
     "tastyco": "logos/tastyco.png",
     "tbook": "logos/tbook.svg",
     "tbtc": "logos/tbtc.png",
+    "tenet": "logos/tenet.webp",
     "theo-network-thusd": "logos/theo-network-thusd.webp",
     "titan-exchange": "logos/titan-exchange.webp",
     "tonstakers-lsd": "logos/tonstakers-lsd.webp",
@@ -535,6 +538,9 @@
     "galaxy-curation": "https://icons.llamao.fi/icons/protocols/galaxy-curation",
     "stacks-staking": "https://www.faviconextractor.com/favicon/stacks.co?larger=true",
     "axelar": "https://icons.llamao.fi/icons/protocols/axelar",
-    "sunswap-v4": "https://www.faviconextractor.com/favicon/sun.io?larger=true"
+    "sunswap-v4": "https://www.faviconextractor.com/favicon/sun.io?larger=true",
+    "aero-slipstream": "https://icons.llamao.fi/icons/protocols/aero-slipstream",
+    "stellar-defi-hub": "https://icons.llamao.fi/icons/protocols/stellar-defi-hub",
+    "tenet": "https://icons.llamao.fi/icons/protocols/tenet"
   }
 }

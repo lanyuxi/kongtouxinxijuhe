@@ -26,7 +26,7 @@
       "type": "third_party",
       "name": "DefiLlama",
       "url": "https://defillama.com/protocol/Aster%20USDF",
-      "fetched_at": "2026-12-11T11:10:19.346Z"
+      "fetched_at": "2026-12-12T04:12:40.446Z"
     }
   ],
   "evidence": [
@@ -266,7 +266,7 @@
     "basis": {
       "method": "source_text",
       "source_url": "https://defillama.com/protocol/Aster%20USDF",
-      "checked_at": "2026-12-11T11:10:19.346Z",
+      "checked_at": "2026-12-12T04:12:40.446Z",
       "note": "来源未给出可核实的成本金额"
     }
   },
@@ -365,7 +365,7 @@
   ],
   "created_at": "2026-12-04T19:15:22.812Z",
   "discovered_at": "2026-12-04T19:15:22.812Z",
-  "last_checked_at": "2026-12-11T11:10:19.346Z",
+  "last_checked_at": "2026-12-12T04:12:40.446Z",
   "last_changed_at": "2026-12-04T19:15:22.812Z",
   "sourcedDescription": "Basis Trading 协议，TVL 约 $120M。",
   "guide_version": "7df690fc1637c1325708a57bcb491f156bdea60c763f8937aa8b6d5d744f6be9",
