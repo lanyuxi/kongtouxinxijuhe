@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-14T13:49:16.325Z",
+  "fetched_at": "2026-12-15T11:00:29.668Z",
   "source": "DefiLlama",
   "source_url": "https://api.llama.fi/protocols",
   "items": [
     {
       "slug": "aave-v3",
       "name": "Aave V3",
-      "tagline": "Lending 协议，TVL 约 $12441M。",
+      "tagline": "Lending 协议，TVL 约 $11929M。",
       "status": "potential",
       "categoryText": "Lending",
       "chains": [
@@ -18,7 +18,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Aave%20V3",
       "officialUrl": "https://aave.com/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Aave V3",
       "officialHost": "aave.com",
       "officialProfiles": {
@@ -26,12 +26,12 @@
         "x": "https://x.com/aave"
       },
       "clueCapital": false,
-      "description": "Lending 协议，TVL 约 $12441M。"
+      "description": "Lending 协议，TVL 约 $11929M。"
     },
     {
       "slug": "morpho-blue",
       "name": "Morpho Blue",
-      "tagline": "Lending 协议，TVL 约 $8383M。",
+      "tagline": "Lending 协议，TVL 约 $8137M。",
       "status": "potential",
       "categoryText": "Lending",
       "chains": [
@@ -43,7 +43,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Morpho%20Blue",
       "officialUrl": "https://app.morpho.org/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Morpho Blue",
       "officialHost": "app.morpho.org",
       "officialProfiles": {
@@ -51,12 +51,12 @@
         "x": "https://x.com/Morpho"
       },
       "clueCapital": false,
-      "description": "Lending 协议，TVL 约 $8383M。"
+      "description": "Lending 协议，TVL 约 $8137M。"
     },
     {
       "slug": "ssv-network",
       "name": "SSV Network",
-      "tagline": "Staking Pool 协议，TVL 约 $7501M。",
+      "tagline": "Staking Pool 协议，TVL 约 $7033M。",
       "status": "potential",
       "categoryText": "Staking Pool",
       "chains": [
@@ -66,7 +66,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/SSV%20Network",
       "officialUrl": "https://ssv.network/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "SSV Network",
       "officialHost": "ssv.network",
       "officialProfiles": {
@@ -74,24 +74,24 @@
         "x": "https://x.com/ssv_network"
       },
       "clueCapital": false,
-      "description": "Staking Pool 协议，TVL 约 $7501M。"
+      "description": "Staking Pool 协议，TVL 约 $7033M。"
     },
     {
       "slug": "layerzero-v2",
       "name": "LayerZero V2",
-      "tagline": "Bridge 协议，TVL 约 $6976M。",
+      "tagline": "Bridge 协议，TVL 约 $6943M。",
       "status": "potential",
       "categoryText": "Bridge",
       "chains": [
         "Ethereum",
-        "Arbitrum",
-        "Base"
+        "Base",
+        "Arbitrum"
       ],
       "sourceType": "third_party",
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/LayerZero%20V2",
       "officialUrl": "https://layerzero.network/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "LayerZero V2",
       "officialHost": "layerzero.network",
       "officialProfiles": {
@@ -99,12 +99,12 @@
         "x": "https://x.com/LayerZero_Core"
       },
       "clueCapital": false,
-      "description": "Bridge 协议，TVL 约 $6976M。"
+      "description": "Bridge 协议，TVL 约 $6943M。"
     },
     {
       "slug": "wbtc",
       "name": "WBTC",
-      "tagline": "Bridge 协议，TVL 约 $5513M。",
+      "tagline": "Bridge 协议，TVL 约 $5263M。",
       "status": "potential",
       "categoryText": "Bridge",
       "chains": [
@@ -114,7 +114,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/WBTC",
       "officialUrl": "https://wbtc.network/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "WBTC",
       "officialHost": "wbtc.network",
       "officialProfiles": {
@@ -122,12 +122,12 @@
         "x": "https://x.com/WrappedBTC"
       },
       "clueCapital": false,
-      "description": "Bridge 协议，TVL 约 $5513M。"
+      "description": "Bridge 协议，TVL 约 $5263M。"
     },
     {
       "slug": "ethena-usde",
       "name": "Ethena USDe",
-      "tagline": "Basis Trading 协议，TVL 约 $4758M。",
+      "tagline": "Basis Trading 协议，TVL 约 $4752M。",
       "status": "potential",
       "categoryText": "Basis Trading",
       "chains": [
@@ -137,7 +137,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Ethena%20USDe",
       "officialUrl": "https://www.app.ethena.fi/join/3y20d",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Ethena USDe",
       "officialHost": "www.app.ethena.fi",
       "officialProfiles": {
@@ -145,12 +145,12 @@
         "x": "https://x.com/ethena"
       },
       "clueCapital": false,
-      "description": "Basis Trading 协议，TVL 约 $4758M。"
+      "description": "Basis Trading 协议，TVL 约 $4752M。"
     },
     {
       "slug": "sky-lending",
       "name": "Sky Lending",
-      "tagline": "CDP 协议，TVL 约 $3981M。",
+      "tagline": "CDP 协议，TVL 约 $3810M。",
       "status": "potential",
       "categoryText": "CDP",
       "chains": [
@@ -160,7 +160,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Sky%20Lending",
       "officialUrl": "https://app.sky.money/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Sky Lending",
       "officialHost": "app.sky.money",
       "officialProfiles": {
@@ -168,12 +168,12 @@
         "x": "https://x.com/SkyEcosystem"
       },
       "clueCapital": false,
-      "description": "CDP 协议，TVL 约 $3981M。"
+      "description": "CDP 协议，TVL 约 $3810M。"
     },
     {
       "slug": "tenet",
       "name": "TENET",
-      "tagline": "Bridge 协议，TVL 约 $3403M。",
+      "tagline": "Bridge 协议，TVL 约 $3324M。",
       "status": "potential",
       "categoryText": "Bridge",
       "chains": [
@@ -183,7 +183,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/TENET",
       "officialUrl": "https://tenet.network/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "TENET",
       "officialHost": "tenet.network",
       "officialProfiles": {
@@ -191,12 +191,12 @@
         "x": "https://x.com/tenet_network"
       },
       "clueCapital": false,
-      "description": "Bridge 协议，TVL 约 $3403M。"
+      "description": "Bridge 协议，TVL 约 $3324M。"
     },
     {
       "slug": "eigencloud",
       "name": "EigenCloud",
-      "tagline": "Restaking 协议，TVL 约 $3065M。",
+      "tagline": "Restaking 协议，TVL 约 $2898M。",
       "status": "potential",
       "categoryText": "Restaking",
       "chains": [
@@ -206,7 +206,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/EigenCloud",
       "officialUrl": "https://www.eigencloud.xyz/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "EigenCloud",
       "officialHost": "www.eigencloud.xyz",
       "officialProfiles": {
@@ -214,12 +214,12 @@
         "x": "https://x.com/eigencloud"
       },
       "clueCapital": false,
-      "description": "Restaking 协议，TVL 约 $3065M。"
+      "description": "Restaking 协议，TVL 约 $2898M。"
     },
     {
       "slug": "justlend-strx",
       "name": "JustLend sTRX",
-      "tagline": "Liquid Staking 协议，TVL 约 $2755M。",
+      "tagline": "Liquid Staking 协议，TVL 约 $2750M。",
       "status": "potential",
       "categoryText": "Liquid Staking",
       "chains": [
@@ -229,7 +229,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/JustLend%20sTRX",
       "officialUrl": "https://app.justlend.org/strx?lang=en-US",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "JustLend sTRX",
       "officialHost": "app.justlend.org",
       "officialProfiles": {
@@ -237,12 +237,12 @@
         "x": "https://x.com/DeFi_JUST"
       },
       "clueCapital": false,
-      "description": "Liquid Staking 协议，TVL 约 $2755M。"
+      "description": "Liquid Staking 协议，TVL 约 $2750M。"
     },
     {
       "slug": "sparklend",
       "name": "SparkLend",
-      "tagline": "Lending 协议，TVL 约 $2689M。",
+      "tagline": "Lending 协议，TVL 约 $2554M。",
       "status": "potential",
       "categoryText": "Lending",
       "chains": [
@@ -253,7 +253,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/SparkLend",
       "officialUrl": "https://spark.finance/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "SparkLend",
       "officialHost": "spark.finance",
       "officialProfiles": {
@@ -261,12 +261,12 @@
         "x": "https://x.com/sparkfinance"
       },
       "clueCapital": false,
-      "description": "Lending 协议，TVL 约 $2689M。"
+      "description": "Lending 协议，TVL 约 $2554M。"
     },
     {
       "slug": "sentora-curator",
       "name": "Sentora Curator",
-      "tagline": "Risk Curators 协议，TVL 约 $2564M。",
+      "tagline": "Risk Curators 协议，TVL 约 $2536M。",
       "status": "potential",
       "categoryText": "Risk Curators",
       "chains": [
@@ -278,7 +278,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Sentora%20Curator",
       "officialUrl": "https://sentora.com/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Sentora Curator",
       "officialHost": "sentora.com",
       "officialProfiles": {
@@ -286,12 +286,12 @@
         "x": "https://x.com/SentoraHQ"
       },
       "clueCapital": false,
-      "description": "Risk Curators 协议，TVL 约 $2564M。"
+      "description": "Risk Curators 协议，TVL 约 $2536M。"
     },
     {
       "slug": "justlend-v1",
       "name": "JustLend V1",
-      "tagline": "Lending 协议，TVL 约 $2503M。",
+      "tagline": "Lending 协议，TVL 约 $2446M。",
       "status": "potential",
       "categoryText": "Lending",
       "chains": [
@@ -301,7 +301,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/JustLend%20V1",
       "officialUrl": "https://justlend.org/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "JustLend V1",
       "officialHost": "justlend.org",
       "officialProfiles": {
@@ -309,12 +309,12 @@
         "x": "https://x.com/DeFi_JUST"
       },
       "clueCapital": false,
-      "description": "Lending 协议，TVL 约 $2503M。"
+      "description": "Lending 协议，TVL 约 $2446M。"
     },
     {
       "slug": "steakhouse-financial",
       "name": "Steakhouse Financial",
-      "tagline": "Risk Curators 协议，TVL 约 $2156M。",
+      "tagline": "Risk Curators 协议，TVL 约 $2162M。",
       "status": "potential",
       "categoryText": "Risk Curators",
       "chains": [
@@ -326,7 +326,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Steakhouse%20Financial",
       "officialUrl": "https://www.steakhouse.financial/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Steakhouse Financial",
       "officialHost": "www.steakhouse.financial",
       "officialProfiles": {
@@ -334,12 +334,12 @@
         "x": "https://x.com/SteakhouseFi"
       },
       "clueCapital": false,
-      "description": "Risk Curators 协议，TVL 约 $2156M。"
+      "description": "Risk Curators 协议，TVL 约 $2162M。"
     },
     {
       "slug": "maple",
       "name": "Maple",
-      "tagline": "Lending 协议，TVL 约 $1780M。",
+      "tagline": "Lending 协议，TVL 约 $1645M。",
       "status": "potential",
       "categoryText": "Lending",
       "chains": [
@@ -351,7 +351,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Maple",
       "officialUrl": "https://www.maple.finance/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Maple",
       "officialHost": "www.maple.finance",
       "officialProfiles": {
@@ -359,12 +359,12 @@
         "x": "https://x.com/maplefinance"
       },
       "clueCapital": false,
-      "description": "Lending 协议，TVL 约 $1780M。"
+      "description": "Lending 协议，TVL 约 $1645M。"
     },
     {
       "slug": "ccip",
       "name": "CCIP",
-      "tagline": "Bridge 协议，TVL 约 $1599M。",
+      "tagline": "Bridge 协议，TVL 约 $1575M。",
       "status": "potential",
       "categoryText": "Bridge",
       "chains": [
@@ -376,7 +376,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/CCIP",
       "officialUrl": "https://chain.link/cross-chain",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "CCIP",
       "officialHost": "chain.link",
       "officialProfiles": {
@@ -384,35 +384,12 @@
         "x": "https://x.com/chainlink"
       },
       "clueCapital": false,
-      "description": "Bridge 协议，TVL 约 $1599M。"
-    },
-    {
-      "slug": "justcryptos",
-      "name": "JustCryptos",
-      "tagline": "Bridge 协议，TVL 约 $1535M。",
-      "status": "potential",
-      "categoryText": "Bridge",
-      "chains": [
-        "Tron"
-      ],
-      "sourceType": "third_party",
-      "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/JustCryptos",
-      "officialUrl": "https://just.network/token",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "JustCryptos",
-      "officialHost": "just.network",
-      "officialProfiles": {
-        "website": "https://just.network/token",
-        "x": "https://x.com/DeFi_JUST"
-      },
-      "clueCapital": false,
-      "description": "Bridge 协议，TVL 约 $1535M。"
+      "description": "Bridge 协议，TVL 约 $1575M。"
     },
     {
       "slug": "hyperliquid-earn",
       "name": "Hyperliquid Earn",
-      "tagline": "Lending 协议，TVL 约 $1507M。",
+      "tagline": "Lending 协议，TVL 约 $1469M。",
       "status": "potential",
       "categoryText": "Lending",
       "chains": [
@@ -422,7 +399,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Hyperliquid%20Earn",
       "officialUrl": "https://app.hyperliquid.xyz/earn",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Hyperliquid Earn",
       "officialHost": "app.hyperliquid.xyz",
       "officialProfiles": {
@@ -430,24 +407,24 @@
         "x": "https://x.com/HyperliquidX"
       },
       "clueCapital": false,
-      "description": "Lending 协议，TVL 约 $1507M。"
+      "description": "Lending 协议，TVL 约 $1469M。"
     },
     {
       "slug": "spark-liquidity-layer",
       "name": "Spark Liquidity Layer",
-      "tagline": "Onchain Capital Allocator 协议，TVL 约 $1437M。",
+      "tagline": "Onchain Capital Allocator 协议，TVL 约 $1466M。",
       "status": "potential",
       "categoryText": "Onchain Capital Allocator",
       "chains": [
         "Ethereum",
         "X Layer",
-        "Arbitrum"
+        "Base"
       ],
       "sourceType": "third_party",
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Spark%20Liquidity%20Layer",
       "officialUrl": "https://spark.finance/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Spark Liquidity Layer",
       "officialHost": "spark.finance",
       "officialProfiles": {
@@ -455,12 +432,35 @@
         "x": "https://x.com/sparkfinance"
       },
       "clueCapital": false,
-      "description": "Onchain Capital Allocator 协议，TVL 约 $1437M。"
+      "description": "Onchain Capital Allocator 协议，TVL 约 $1466M。"
+    },
+    {
+      "slug": "justcryptos",
+      "name": "JustCryptos",
+      "tagline": "Bridge 协议，TVL 约 $1438M。",
+      "status": "potential",
+      "categoryText": "Bridge",
+      "chains": [
+        "Tron"
+      ],
+      "sourceType": "third_party",
+      "sourceName": "DefiLlama",
+      "sourceUrl": "https://defillama.com/protocol/JustCryptos",
+      "officialUrl": "https://just.network/token",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "JustCryptos",
+      "officialHost": "just.network",
+      "officialProfiles": {
+        "website": "https://just.network/token",
+        "x": "https://x.com/DeFi_JUST"
+      },
+      "clueCapital": false,
+      "description": "Bridge 协议，TVL 约 $1438M。"
     },
     {
       "slug": "falcon-finance",
       "name": "Falcon Finance",
-      "tagline": "Basis Trading 协议，TVL 约 $1412M。",
+      "tagline": "Basis Trading 协议，TVL 约 $1337M。",
       "status": "potential",
       "categoryText": "Basis Trading",
       "chains": [
@@ -470,7 +470,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Falcon%20Finance",
       "officialUrl": "https://app.falcon.finance/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Falcon Finance",
       "officialHost": "app.falcon.finance",
       "officialProfiles": {
@@ -478,12 +478,12 @@
         "x": "https://x.com/falconstable"
       },
       "clueCapital": false,
-      "description": "Basis Trading 协议，TVL 约 $1412M。"
+      "description": "Basis Trading 协议，TVL 约 $1337M。"
     },
     {
       "slug": "spark-savings",
       "name": "Spark Savings",
-      "tagline": "Yield 协议，TVL 约 $1349M。",
+      "tagline": "Yield 协议，TVL 约 $1334M。",
       "status": "potential",
       "categoryText": "Yield",
       "chains": [
@@ -495,7 +495,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Spark%20Savings",
       "officialUrl": "https://spark.finance/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Spark Savings",
       "officialHost": "spark.finance",
       "officialProfiles": {
@@ -503,12 +503,12 @@
         "x": "https://x.com/sparkfinance"
       },
       "clueCapital": false,
-      "description": "Yield 协议，TVL 约 $1349M。"
+      "description": "Yield 协议，TVL 约 $1334M。"
     },
     {
       "slug": "gauntlet",
       "name": "Gauntlet",
-      "tagline": "Risk Curators 协议，TVL 约 $1332M。",
+      "tagline": "Risk Curators 协议，TVL 约 $1303M。",
       "status": "potential",
       "categoryText": "Risk Curators",
       "chains": [
@@ -520,7 +520,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Gauntlet",
       "officialUrl": "https://www.gauntlet.xyz/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Gauntlet",
       "officialHost": "www.gauntlet.xyz",
       "officialProfiles": {
@@ -528,12 +528,12 @@
         "x": "https://x.com/gauntlet_xyz"
       },
       "clueCapital": false,
-      "description": "Risk Curators 协议，TVL 约 $1332M。"
+      "description": "Risk Curators 协议，TVL 约 $1303M。"
     },
     {
       "slug": "veda",
       "name": "Veda",
-      "tagline": "Onchain Capital Allocator 协议，TVL 约 $1255M。",
+      "tagline": "Onchain Capital Allocator 协议，TVL 约 $1216M。",
       "status": "potential",
       "categoryText": "Onchain Capital Allocator",
       "chains": [
@@ -545,7 +545,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Veda",
       "officialUrl": "https://veda.tech/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Veda",
       "officialHost": "veda.tech",
       "officialProfiles": {
@@ -553,12 +553,12 @@
         "x": "https://x.com/veda_labs"
       },
       "clueCapital": false,
-      "description": "Onchain Capital Allocator 协议，TVL 约 $1255M。"
+      "description": "Onchain Capital Allocator 协议，TVL 约 $1216M。"
     },
     {
       "slug": "uniswap-v3",
       "name": "Uniswap V3",
-      "tagline": "Dexs 协议，TVL 约 $1063M。",
+      "tagline": "Dexs 协议，TVL 约 $1019M。",
       "status": "potential",
       "categoryText": "Dexs",
       "chains": [
@@ -570,7 +570,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Uniswap%20V3",
       "officialUrl": "https://app.uniswap.org/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Uniswap V3",
       "officialHost": "app.uniswap.org",
       "officialProfiles": {
@@ -578,12 +578,12 @@
         "x": "https://x.com/Uniswap"
       },
       "clueCapital": false,
-      "description": "Dexs 协议，TVL 约 $1063M。"
+      "description": "Dexs 协议，TVL 约 $1019M。"
     },
     {
       "slug": "pancakeswap-amm",
       "name": "PancakeSwap AMM",
-      "tagline": "Dexs 协议，TVL 约 $1030M。",
+      "tagline": "Dexs 协议，TVL 约 $998M。",
       "status": "potential",
       "categoryText": "Dexs",
       "chains": [
@@ -595,7 +595,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/PancakeSwap%20AMM",
       "officialUrl": "https://pancakeswap.finance/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "PancakeSwap AMM",
       "officialHost": "pancakeswap.finance",
       "officialProfiles": {
@@ -603,35 +603,12 @@
         "x": "https://x.com/PancakeSwap"
       },
       "clueCapital": false,
-      "description": "Dexs 协议，TVL 约 $1030M。"
-    },
-    {
-      "slug": "obol",
-      "name": "Obol",
-      "tagline": "Staking Pool 协议，TVL 约 $998M。",
-      "status": "potential",
-      "categoryText": "Staking Pool",
-      "chains": [
-        "Ethereum"
-      ],
-      "sourceType": "third_party",
-      "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Obol",
-      "officialUrl": "https://obol.org/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Obol",
-      "officialHost": "obol.org",
-      "officialProfiles": {
-        "website": "https://obol.org/",
-        "x": "https://x.com/Obol_Collective"
-      },
-      "clueCapital": false,
-      "description": "Staking Pool 协议，TVL 约 $998M。"
+      "description": "Dexs 协议，TVL 约 $998M。"
     },
     {
       "slug": "usdd",
       "name": "USDD",
-      "tagline": "CDP 协议，TVL 约 $996M。",
+      "tagline": "CDP 协议，TVL 约 $980M。",
       "status": "potential",
       "categoryText": "CDP",
       "chains": [
@@ -643,7 +620,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/USDD",
       "officialUrl": "https://usdd.io/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "USDD",
       "officialHost": "usdd.io",
       "officialProfiles": {
@@ -651,158 +628,35 @@
         "x": "https://x.com/usddio"
       },
       "clueCapital": false,
-      "description": "CDP 协议，TVL 约 $996M。"
+      "description": "CDP 协议，TVL 约 $980M。"
     },
     {
-      "slug": "compound-v3",
-      "name": "Compound V3",
-      "tagline": "Lending 协议，TVL 约 $958M。",
+      "slug": "obol",
+      "name": "Obol",
+      "tagline": "Staking Pool 协议，TVL 约 $943M。",
       "status": "potential",
-      "categoryText": "Lending",
+      "categoryText": "Staking Pool",
       "chains": [
-        "Ethereum",
-        "Arbitrum",
-        "Base"
+        "Ethereum"
       ],
       "sourceType": "third_party",
       "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Compound%20V3",
-      "officialUrl": "https://www.compound.xyz/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Compound V3",
-      "officialHost": "www.compound.xyz",
+      "sourceUrl": "https://defillama.com/protocol/Obol",
+      "officialUrl": "https://obol.org/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Obol",
+      "officialHost": "obol.org",
       "officialProfiles": {
-        "website": "https://www.compound.xyz/",
-        "x": "https://x.com/Compound_xyz"
+        "website": "https://obol.org/",
+        "x": "https://x.com/Obol_Collective"
       },
       "clueCapital": false,
-      "description": "Lending 协议，TVL 约 $958M。"
-    },
-    {
-      "slug": "uniswap-v4",
-      "name": "Uniswap V4",
-      "tagline": "Dexs 协议，TVL 约 $927M。",
-      "status": "potential",
-      "categoryText": "Dexs",
-      "chains": [
-        "Ethereum",
-        "Robinhood Chain",
-        "Base"
-      ],
-      "sourceType": "third_party",
-      "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Uniswap%20V4",
-      "officialUrl": "https://app.uniswap.org/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Uniswap V4",
-      "officialHost": "app.uniswap.org",
-      "officialProfiles": {
-        "website": "https://app.uniswap.org/",
-        "x": "https://x.com/Uniswap"
-      },
-      "clueCapital": false,
-      "description": "Dexs 协议，TVL 约 $927M。"
-    },
-    {
-      "slug": "aave-v4",
-      "name": "Aave V4",
-      "tagline": "Lending 协议，TVL 约 $919M。",
-      "status": "potential",
-      "categoryText": "Lending",
-      "chains": [
-        "Ethereum",
-        "Arc",
-        "Avalanche"
-      ],
-      "sourceType": "third_party",
-      "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Aave%20V4",
-      "officialUrl": "https://aave.com/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Aave V4",
-      "officialHost": "aave.com",
-      "officialProfiles": {
-        "website": "https://aave.com/",
-        "x": "https://x.com/aave"
-      },
-      "clueCapital": false,
-      "description": "Lending 协议，TVL 约 $919M。"
-    },
-    {
-      "slug": "jupiter-lend",
-      "name": "Jupiter Lend",
-      "tagline": "Lending 协议，TVL 约 $895M。",
-      "status": "potential",
-      "categoryText": "Lending",
-      "chains": [
-        "Solana"
-      ],
-      "sourceType": "third_party",
-      "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Jupiter%20Lend",
-      "officialUrl": "https://jup.ag/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Jupiter Lend",
-      "officialHost": "jup.ag",
-      "officialProfiles": {
-        "website": "https://jup.ag/",
-        "x": "https://x.com/JupiterExchange"
-      },
-      "clueCapital": false,
-      "description": "Lending 协议，TVL 约 $895M。"
-    },
-    {
-      "slug": "kamino-lend",
-      "name": "Kamino Lend",
-      "tagline": "Lending 协议，TVL 约 $892M。",
-      "status": "potential",
-      "categoryText": "Lending",
-      "chains": [
-        "Solana"
-      ],
-      "sourceType": "third_party",
-      "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Kamino%20Lend",
-      "officialUrl": "https://kamino.com/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Kamino Lend",
-      "officialHost": "kamino.com",
-      "officialProfiles": {
-        "website": "https://kamino.com/",
-        "x": "https://x.com/Kamino"
-      },
-      "clueCapital": false,
-      "description": "Lending 协议，TVL 约 $892M。"
-    },
-    {
-      "slug": "curve-dex",
-      "name": "Curve DEX",
-      "tagline": "Dexs 协议，TVL 约 $875M。",
-      "status": "potential",
-      "categoryText": "Dexs",
-      "chains": [
-        "Ethereum",
-        "Fraxtal",
-        "Etherlink"
-      ],
-      "sourceType": "third_party",
-      "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Curve%20DEX",
-      "officialUrl": "https://curve.finance/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Curve DEX",
-      "officialHost": "curve.finance",
-      "officialProfiles": {
-        "website": "https://curve.finance/",
-        "x": "https://x.com/CurveFinance"
-      },
-      "clueCapital": false,
-      "description": "Dexs 协议，TVL 约 $875M。"
+      "description": "Staking Pool 协议，TVL 约 $943M。"
     },
     {
       "slug": "grove-finance",
       "name": "Grove Finance",
-      "tagline": "Onchain Capital Allocator 协议，TVL 约 $872M。",
+      "tagline": "Onchain Capital Allocator 协议，TVL 约 $922M。",
       "status": "potential",
       "categoryText": "Onchain Capital Allocator",
       "chains": [
@@ -814,7 +668,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Grove%20Finance",
       "officialUrl": "https://data.grove.finance/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Grove Finance",
       "officialHost": "data.grove.finance",
       "officialProfiles": {
@@ -822,37 +676,158 @@
         "x": "https://x.com/grovedotfinance"
       },
       "clueCapital": false,
-      "description": "Onchain Capital Allocator 协议，TVL 约 $872M。"
+      "description": "Onchain Capital Allocator 协议，TVL 约 $922M。"
     },
     {
-      "slug": "portal",
-      "name": "Portal",
-      "tagline": "Bridge 协议，TVL 约 $870M。",
+      "slug": "compound-v3",
+      "name": "Compound V3",
+      "tagline": "Lending 协议，TVL 约 $908M。",
       "status": "potential",
-      "categoryText": "Bridge",
+      "categoryText": "Lending",
       "chains": [
         "Ethereum",
-        "Solana",
-        "Binance"
+        "Arbitrum",
+        "Base"
       ],
       "sourceType": "third_party",
       "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Portal",
-      "officialUrl": "https://portalbridge.com/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Portal",
-      "officialHost": "portalbridge.com",
+      "sourceUrl": "https://defillama.com/protocol/Compound%20V3",
+      "officialUrl": "https://www.compound.xyz/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Compound V3",
+      "officialHost": "www.compound.xyz",
       "officialProfiles": {
-        "website": "https://portalbridge.com/",
-        "x": "https://x.com/portalbridge_"
+        "website": "https://www.compound.xyz/",
+        "x": "https://x.com/Compound_xyz"
       },
       "clueCapital": false,
-      "description": "Bridge 协议，TVL 约 $870M。"
+      "description": "Lending 协议，TVL 约 $908M。"
+    },
+    {
+      "slug": "aave-v4",
+      "name": "Aave V4",
+      "tagline": "Lending 协议，TVL 约 $901M。",
+      "status": "potential",
+      "categoryText": "Lending",
+      "chains": [
+        "Ethereum",
+        "Arc",
+        "Avalanche"
+      ],
+      "sourceType": "third_party",
+      "sourceName": "DefiLlama",
+      "sourceUrl": "https://defillama.com/protocol/Aave%20V4",
+      "officialUrl": "https://aave.com/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Aave V4",
+      "officialHost": "aave.com",
+      "officialProfiles": {
+        "website": "https://aave.com/",
+        "x": "https://x.com/aave"
+      },
+      "clueCapital": false,
+      "description": "Lending 协议，TVL 约 $901M。"
+    },
+    {
+      "slug": "uniswap-v4",
+      "name": "Uniswap V4",
+      "tagline": "Dexs 协议，TVL 约 $899M。",
+      "status": "potential",
+      "categoryText": "Dexs",
+      "chains": [
+        "Ethereum",
+        "Robinhood Chain",
+        "Base"
+      ],
+      "sourceType": "third_party",
+      "sourceName": "DefiLlama",
+      "sourceUrl": "https://defillama.com/protocol/Uniswap%20V4",
+      "officialUrl": "https://app.uniswap.org/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Uniswap V4",
+      "officialHost": "app.uniswap.org",
+      "officialProfiles": {
+        "website": "https://app.uniswap.org/",
+        "x": "https://x.com/Uniswap"
+      },
+      "clueCapital": false,
+      "description": "Dexs 协议，TVL 约 $899M。"
+    },
+    {
+      "slug": "jupiter-lend",
+      "name": "Jupiter Lend",
+      "tagline": "Lending 协议，TVL 约 $881M。",
+      "status": "potential",
+      "categoryText": "Lending",
+      "chains": [
+        "Solana"
+      ],
+      "sourceType": "third_party",
+      "sourceName": "DefiLlama",
+      "sourceUrl": "https://defillama.com/protocol/Jupiter%20Lend",
+      "officialUrl": "https://jup.ag/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Jupiter Lend",
+      "officialHost": "jup.ag",
+      "officialProfiles": {
+        "website": "https://jup.ag/",
+        "x": "https://x.com/JupiterExchange"
+      },
+      "clueCapital": false,
+      "description": "Lending 协议，TVL 约 $881M。"
+    },
+    {
+      "slug": "kamino-lend",
+      "name": "Kamino Lend",
+      "tagline": "Lending 协议，TVL 约 $872M。",
+      "status": "potential",
+      "categoryText": "Lending",
+      "chains": [
+        "Solana"
+      ],
+      "sourceType": "third_party",
+      "sourceName": "DefiLlama",
+      "sourceUrl": "https://defillama.com/protocol/Kamino%20Lend",
+      "officialUrl": "https://kamino.com/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Kamino Lend",
+      "officialHost": "kamino.com",
+      "officialProfiles": {
+        "website": "https://kamino.com/",
+        "x": "https://x.com/Kamino"
+      },
+      "clueCapital": false,
+      "description": "Lending 协议，TVL 约 $872M。"
+    },
+    {
+      "slug": "curve-dex",
+      "name": "Curve DEX",
+      "tagline": "Dexs 协议，TVL 约 $860M。",
+      "status": "potential",
+      "categoryText": "Dexs",
+      "chains": [
+        "Ethereum",
+        "Fraxtal",
+        "Etherlink"
+      ],
+      "sourceType": "third_party",
+      "sourceName": "DefiLlama",
+      "sourceUrl": "https://defillama.com/protocol/Curve%20DEX",
+      "officialUrl": "https://curve.finance/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Curve DEX",
+      "officialHost": "curve.finance",
+      "officialProfiles": {
+        "website": "https://curve.finance/",
+        "x": "https://x.com/CurveFinance"
+      },
+      "clueCapital": false,
+      "description": "Dexs 协议，TVL 约 $860M。"
     },
     {
       "slug": "concrete",
       "name": "Concrete",
-      "tagline": "Onchain Capital Allocator 协议，TVL 约 $869M。",
+      "tagline": "Onchain Capital Allocator 协议，TVL 约 $835M。",
       "status": "potential",
       "categoryText": "Onchain Capital Allocator",
       "chains": [
@@ -864,7 +839,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Concrete",
       "officialUrl": "https://app.concrete.xyz/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Concrete",
       "officialHost": "app.concrete.xyz",
       "officialProfiles": {
@@ -872,12 +847,37 @@
         "x": "https://x.com/ConcreteXYZ"
       },
       "clueCapital": false,
-      "description": "Onchain Capital Allocator 协议，TVL 约 $869M。"
+      "description": "Onchain Capital Allocator 协议，TVL 约 $835M。"
+    },
+    {
+      "slug": "portal",
+      "name": "Portal",
+      "tagline": "Bridge 协议，TVL 约 $827M。",
+      "status": "potential",
+      "categoryText": "Bridge",
+      "chains": [
+        "Ethereum",
+        "Solana",
+        "Binance"
+      ],
+      "sourceType": "third_party",
+      "sourceName": "DefiLlama",
+      "sourceUrl": "https://defillama.com/protocol/Portal",
+      "officialUrl": "https://portalbridge.com/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Portal",
+      "officialHost": "portalbridge.com",
+      "officialProfiles": {
+        "website": "https://portalbridge.com/",
+        "x": "https://x.com/portalbridge_"
+      },
+      "clueCapital": false,
+      "description": "Bridge 协议，TVL 约 $827M。"
     },
     {
       "slug": "unit",
       "name": "Unit",
-      "tagline": "Bridge 协议，TVL 约 $836M。",
+      "tagline": "Bridge 协议，TVL 约 $794M。",
       "status": "potential",
       "categoryText": "Bridge",
       "chains": [
@@ -889,7 +889,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Unit",
       "officialUrl": "https://hyperunit.xyz/deposit",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Unit",
       "officialHost": "hyperunit.xyz",
       "officialProfiles": {
@@ -897,12 +897,12 @@
         "x": "https://x.com/unitxyz"
       },
       "clueCapital": false,
-      "description": "Bridge 协议，TVL 约 $836M。"
+      "description": "Bridge 协议，TVL 约 $794M。"
     },
     {
       "slug": "venus-core-pool",
       "name": "Venus Core Pool",
-      "tagline": "Lending 协议，TVL 约 $750M。",
+      "tagline": "Lending 协议，TVL 约 $721M。",
       "status": "potential",
       "categoryText": "Lending",
       "chains": [
@@ -914,7 +914,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Venus%20Core%20Pool",
       "officialUrl": "https://app.venus.io/#/core-pool",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Venus Core Pool",
       "officialHost": "app.venus.io",
       "officialProfiles": {
@@ -922,12 +922,12 @@
         "x": "https://x.com/VenusProtocol"
       },
       "clueCapital": false,
-      "description": "Lending 协议，TVL 约 $750M。"
+      "description": "Lending 协议，TVL 约 $721M。"
     },
     {
       "slug": "sanctum-validator-lsts",
       "name": "Sanctum Validator LSTs",
-      "tagline": "Liquid Staking 协议，TVL 约 $731M。",
+      "tagline": "Liquid Staking 协议，TVL 约 $710M。",
       "status": "potential",
       "categoryText": "Liquid Staking",
       "chains": [
@@ -937,7 +937,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Sanctum%20Validator%20LSTs",
       "officialUrl": "https://www.sanctum.so/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Sanctum Validator LSTs",
       "officialHost": "www.sanctum.so",
       "officialProfiles": {
@@ -945,35 +945,12 @@
         "x": "https://x.com/sanctumso"
       },
       "clueCapital": false,
-      "description": "Liquid Staking 协议，TVL 约 $731M。"
-    },
-    {
-      "slug": "rocket-pool",
-      "name": "Rocket Pool",
-      "tagline": "Liquid Staking 协议，TVL 约 $694M。",
-      "status": "potential",
-      "categoryText": "Liquid Staking",
-      "chains": [
-        "Ethereum"
-      ],
-      "sourceType": "third_party",
-      "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Rocket%20Pool",
-      "officialUrl": "https://rocketpool.net/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Rocket Pool",
-      "officialHost": "rocketpool.net",
-      "officialProfiles": {
-        "website": "https://rocketpool.net/",
-        "x": "https://x.com/Rocket_Pool"
-      },
-      "clueCapital": false,
-      "description": "Liquid Staking 协议，TVL 约 $694M。"
+      "description": "Liquid Staking 协议，TVL 约 $710M。"
     },
     {
       "slug": "tydro",
       "name": "Tydro",
-      "tagline": "Lending 协议，TVL 约 $665M。",
+      "tagline": "Lending 协议，TVL 约 $662M。",
       "status": "potential",
       "categoryText": "Lending",
       "chains": [
@@ -983,7 +960,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Tydro",
       "officialUrl": "https://tydro.com/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Tydro",
       "officialHost": "tydro.com",
       "officialProfiles": {
@@ -991,12 +968,35 @@
         "x": "https://x.com/tydrohq"
       },
       "clueCapital": false,
-      "description": "Lending 协议，TVL 约 $665M。"
+      "description": "Lending 协议，TVL 约 $662M。"
+    },
+    {
+      "slug": "rocket-pool",
+      "name": "Rocket Pool",
+      "tagline": "Liquid Staking 协议，TVL 约 $654M。",
+      "status": "potential",
+      "categoryText": "Liquid Staking",
+      "chains": [
+        "Ethereum"
+      ],
+      "sourceType": "third_party",
+      "sourceName": "DefiLlama",
+      "sourceUrl": "https://defillama.com/protocol/Rocket%20Pool",
+      "officialUrl": "https://rocketpool.net/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Rocket Pool",
+      "officialHost": "rocketpool.net",
+      "officialProfiles": {
+        "website": "https://rocketpool.net/",
+        "x": "https://x.com/Rocket_Pool"
+      },
+      "clueCapital": false,
+      "description": "Liquid Staking 协议，TVL 约 $654M。"
     },
     {
       "slug": "raydium-amm",
       "name": "Raydium AMM",
-      "tagline": "Dexs 协议，TVL 约 $652M。",
+      "tagline": "Dexs 协议，TVL 约 $628M。",
       "status": "potential",
       "categoryText": "Dexs",
       "chains": [
@@ -1006,7 +1006,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Raydium%20AMM",
       "officialUrl": "https://raydium.io/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Raydium AMM",
       "officialHost": "raydium.io",
       "officialProfiles": {
@@ -1014,12 +1014,12 @@
         "x": "https://x.com/RaydiumProtocol"
       },
       "clueCapital": false,
-      "description": "Dexs 协议，TVL 约 $652M。"
+      "description": "Dexs 协议，TVL 约 $628M。"
     },
     {
       "slug": "lista-lending",
       "name": "Lista Lending",
-      "tagline": "Lending 协议，TVL 约 $627M。",
+      "tagline": "Lending 协议，TVL 约 $598M。",
       "status": "potential",
       "categoryText": "Lending",
       "chains": [
@@ -1031,7 +1031,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Lista%20Lending",
       "officialUrl": "https://lista.org/lending",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Lista Lending",
       "officialHost": "lista.org",
       "officialProfiles": {
@@ -1039,12 +1039,12 @@
         "x": "https://x.com/LISTA_DAO"
       },
       "clueCapital": false,
-      "description": "Lending 协议，TVL 约 $627M。"
+      "description": "Lending 协议，TVL 约 $598M。"
     },
     {
       "slug": "upshift",
       "name": "Upshift",
-      "tagline": "Onchain Capital Allocator 协议，TVL 约 $604M。",
+      "tagline": "Onchain Capital Allocator 协议，TVL 约 $569M。",
       "status": "potential",
       "categoryText": "Onchain Capital Allocator",
       "chains": [
@@ -1056,7 +1056,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Upshift",
       "officialUrl": "https://app.upshift.finance/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Upshift",
       "officialHost": "app.upshift.finance",
       "officialProfiles": {
@@ -1064,57 +1064,7 @@
         "x": "https://x.com/upshift_fi"
       },
       "clueCapital": false,
-      "description": "Onchain Capital Allocator 协议，TVL 约 $604M。"
-    },
-    {
-      "slug": "uniswap-v2",
-      "name": "Uniswap V2",
-      "tagline": "Dexs 协议，TVL 约 $580M。",
-      "status": "potential",
-      "categoryText": "Dexs",
-      "chains": [
-        "Ethereum",
-        "Base",
-        "Polygon"
-      ],
-      "sourceType": "third_party",
-      "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Uniswap%20V2",
-      "officialUrl": "https://app.uniswap.org/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Uniswap V2",
-      "officialHost": "app.uniswap.org",
-      "officialProfiles": {
-        "website": "https://app.uniswap.org/",
-        "x": "https://x.com/Uniswap"
-      },
-      "clueCapital": false,
-      "description": "Dexs 协议，TVL 约 $580M。"
-    },
-    {
-      "slug": "pancakeswap-amm-v3",
-      "name": "PancakeSwap AMM V3",
-      "tagline": "Dexs 协议，TVL 约 $550M。",
-      "status": "potential",
-      "categoryText": "Dexs",
-      "chains": [
-        "Binance",
-        "Ethereum",
-        "Base"
-      ],
-      "sourceType": "third_party",
-      "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/PancakeSwap%20AMM%20V3",
-      "officialUrl": "https://pancakeswap.finance/swap",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "PancakeSwap AMM V3",
-      "officialHost": "pancakeswap.finance",
-      "officialProfiles": {
-        "website": "https://pancakeswap.finance/swap",
-        "x": "https://x.com/PancakeSwap"
-      },
-      "clueCapital": false,
-      "description": "Dexs 协议，TVL 约 $550M。"
+      "description": "Onchain Capital Allocator 协议，TVL 约 $569M。"
     },
     {
       "slug": "fluid-lending",
@@ -1131,7 +1081,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Fluid%20Lending",
       "officialUrl": "https://www.fluid.io/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Fluid Lending",
       "officialHost": "www.fluid.io",
       "officialProfiles": {
@@ -1142,9 +1092,59 @@
       "description": "Lending 协议，TVL 约 $548M。"
     },
     {
+      "slug": "uniswap-v2",
+      "name": "Uniswap V2",
+      "tagline": "Dexs 协议，TVL 约 $545M。",
+      "status": "potential",
+      "categoryText": "Dexs",
+      "chains": [
+        "Ethereum",
+        "Base",
+        "Polygon"
+      ],
+      "sourceType": "third_party",
+      "sourceName": "DefiLlama",
+      "sourceUrl": "https://defillama.com/protocol/Uniswap%20V2",
+      "officialUrl": "https://app.uniswap.org/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Uniswap V2",
+      "officialHost": "app.uniswap.org",
+      "officialProfiles": {
+        "website": "https://app.uniswap.org/",
+        "x": "https://x.com/Uniswap"
+      },
+      "clueCapital": false,
+      "description": "Dexs 协议，TVL 约 $545M。"
+    },
+    {
+      "slug": "pancakeswap-amm-v3",
+      "name": "PancakeSwap AMM V3",
+      "tagline": "Dexs 协议，TVL 约 $538M。",
+      "status": "potential",
+      "categoryText": "Dexs",
+      "chains": [
+        "Binance",
+        "Ethereum",
+        "Base"
+      ],
+      "sourceType": "third_party",
+      "sourceName": "DefiLlama",
+      "sourceUrl": "https://defillama.com/protocol/PancakeSwap%20AMM%20V3",
+      "officialUrl": "https://pancakeswap.finance/swap",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "PancakeSwap AMM V3",
+      "officialHost": "pancakeswap.finance",
+      "officialProfiles": {
+        "website": "https://pancakeswap.finance/swap",
+        "x": "https://x.com/PancakeSwap"
+      },
+      "clueCapital": false,
+      "description": "Dexs 协议，TVL 约 $538M。"
+    },
+    {
       "slug": "kinetiq-khype",
       "name": "Kinetiq kHYPE",
-      "tagline": "Liquid Staking 协议，TVL 约 $545M。",
+      "tagline": "Liquid Staking 协议，TVL 约 $527M。",
       "status": "potential",
       "categoryText": "Liquid Staking",
       "chains": [
@@ -1154,7 +1154,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Kinetiq%20kHYPE",
       "officialUrl": "https://kinetiq.xyz/stake",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Kinetiq kHYPE",
       "officialHost": "kinetiq.xyz",
       "officialProfiles": {
@@ -1162,12 +1162,12 @@
         "x": "https://x.com/kinetiq_xyz"
       },
       "clueCapital": false,
-      "description": "Liquid Staking 协议，TVL 约 $545M。"
+      "description": "Liquid Staking 协议，TVL 约 $527M。"
     },
     {
       "slug": "pendle-v2",
       "name": "Pendle V2",
-      "tagline": "Yield 协议，TVL 约 $522M。",
+      "tagline": "Yield 协议，TVL 约 $508M。",
       "status": "potential",
       "categoryText": "Yield",
       "chains": [
@@ -1179,7 +1179,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Pendle%20V2",
       "officialUrl": "https://pendle.finance/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Pendle V2",
       "officialHost": "pendle.finance",
       "officialProfiles": {
@@ -1187,12 +1187,35 @@
         "x": "https://x.com/pendle_fi"
       },
       "clueCapital": false,
-      "description": "Yield 协议，TVL 约 $522M。"
+      "description": "Yield 协议，TVL 约 $508M。"
+    },
+    {
+      "slug": "jupiter-perpetual-exchange",
+      "name": "Jupiter Perpetual Exchange",
+      "tagline": "Derivatives 协议，TVL 约 $507M。",
+      "status": "potential",
+      "categoryText": "Derivatives",
+      "chains": [
+        "Solana"
+      ],
+      "sourceType": "third_party",
+      "sourceName": "DefiLlama",
+      "sourceUrl": "https://defillama.com/protocol/Jupiter%20Perpetual%20Exchange",
+      "officialUrl": "https://jup.ag/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Jupiter Perpetual Exchange",
+      "officialHost": "jup.ag",
+      "officialProfiles": {
+        "website": "https://jup.ag/",
+        "x": "https://x.com/JupiterExchange"
+      },
+      "clueCapital": false,
+      "description": "Derivatives 协议，TVL 约 $507M。"
     },
     {
       "slug": "stakewise-v3",
       "name": "StakeWise V3",
-      "tagline": "Liquid Staking 协议，TVL 约 $519M。",
+      "tagline": "Liquid Staking 协议，TVL 约 $488M。",
       "status": "potential",
       "categoryText": "Liquid Staking",
       "chains": [
@@ -1203,7 +1226,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/StakeWise%20V3",
       "officialUrl": "https://stakewise.io/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "StakeWise V3",
       "officialHost": "stakewise.io",
       "officialProfiles": {
@@ -1211,35 +1234,12 @@
         "x": "https://x.com/stakewise_io"
       },
       "clueCapital": false,
-      "description": "Liquid Staking 协议，TVL 约 $519M。"
-    },
-    {
-      "slug": "jupiter-perpetual-exchange",
-      "name": "Jupiter Perpetual Exchange",
-      "tagline": "Derivatives 协议，TVL 约 $513M。",
-      "status": "potential",
-      "categoryText": "Derivatives",
-      "chains": [
-        "Solana"
-      ],
-      "sourceType": "third_party",
-      "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Jupiter%20Perpetual%20Exchange",
-      "officialUrl": "https://jup.ag/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Jupiter Perpetual Exchange",
-      "officialHost": "jup.ag",
-      "officialProfiles": {
-        "website": "https://jup.ag/",
-        "x": "https://x.com/JupiterExchange"
-      },
-      "clueCapital": false,
-      "description": "Derivatives 协议，TVL 约 $513M。"
+      "description": "Liquid Staking 协议，TVL 约 $488M。"
     },
     {
       "slug": "kelp",
       "name": "Kelp",
-      "tagline": "Liquid Restaking 协议，TVL 约 $449M。",
+      "tagline": "Liquid Restaking 协议，TVL 约 $423M。",
       "status": "potential",
       "categoryText": "Liquid Restaking",
       "chains": [
@@ -1249,7 +1249,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Kelp",
       "officialUrl": "https://kerneldao.com/kelp/restake/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Kelp",
       "officialHost": "kerneldao.com",
       "officialProfiles": {
@@ -1257,12 +1257,12 @@
         "x": "https://x.com/KelpDAO"
       },
       "clueCapital": false,
-      "description": "Liquid Restaking 协议，TVL 约 $449M。"
+      "description": "Liquid Restaking 协议，TVL 约 $423M。"
     },
     {
       "slug": "merlins-seal",
       "name": "Merlins Seal",
-      "tagline": "Bridge 协议，TVL 约 $435M。",
+      "tagline": "Bridge 协议，TVL 约 $414M。",
       "status": "potential",
       "categoryText": "Bridge",
       "chains": [
@@ -1274,7 +1274,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Merlins%20Seal",
       "officialUrl": "https://merlinchain.io/bridge/staking",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Merlins Seal",
       "officialHost": "merlinchain.io",
       "officialProfiles": {
@@ -1282,12 +1282,12 @@
         "x": "https://x.com/MerlinLayer2"
       },
       "clueCapital": false,
-      "description": "Bridge 协议，TVL 约 $435M。"
+      "description": "Bridge 协议，TVL 约 $414M。"
     },
     {
       "slug": "nonce-capital",
       "name": "Nonce Capital",
-      "tagline": "Risk Curators 协议，TVL 约 $428M。",
+      "tagline": "Risk Curators 协议，TVL 约 $413M。",
       "status": "potential",
       "categoryText": "Risk Curators",
       "chains": [
@@ -1298,7 +1298,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Nonce%20Capital",
       "officialUrl": "https://nonce-capital.xyz/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Nonce Capital",
       "officialHost": "nonce-capital.xyz",
       "officialProfiles": {
@@ -1306,12 +1306,12 @@
         "x": "https://x.com/noncecap"
       },
       "clueCapital": false,
-      "description": "Risk Curators 协议，TVL 约 $428M。"
+      "description": "Risk Curators 协议，TVL 约 $413M。"
     },
     {
       "slug": "tornado-cash",
       "name": "Tornado Cash",
-      "tagline": "Privacy 协议，TVL 约 $411M。",
+      "tagline": "Privacy 协议，TVL 约 $395M。",
       "status": "potential",
       "categoryText": "Privacy",
       "chains": [
@@ -1323,7 +1323,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Tornado%20Cash",
       "officialUrl": "https://tornadocash.eth.limo/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Tornado Cash",
       "officialHost": "tornadocash.eth.limo",
       "officialProfiles": {
@@ -1331,12 +1331,12 @@
         "x": "https://x.com/TornadoCash"
       },
       "clueCapital": false,
-      "description": "Privacy 协议，TVL 约 $411M。"
+      "description": "Privacy 协议，TVL 约 $395M。"
     },
     {
       "slug": "defi-saver-asset-management",
       "name": "Defi Saver Asset Management",
-      "tagline": "CDP Manager 协议，TVL 约 $406M。",
+      "tagline": "CDP Manager 协议，TVL 约 $384M。",
       "status": "potential",
       "categoryText": "CDP Manager",
       "chains": [
@@ -1348,7 +1348,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Defi%20Saver%20Asset%20Management",
       "officialUrl": "https://defisaver.com/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Defi Saver Asset Management",
       "officialHost": "defisaver.com",
       "officialProfiles": {
@@ -1356,12 +1356,12 @@
         "x": "https://x.com/DefiSaver"
       },
       "clueCapital": false,
-      "description": "CDP Manager 协议，TVL 约 $406M。"
+      "description": "CDP Manager 协议，TVL 约 $384M。"
     },
     {
       "slug": "liquid-collective",
       "name": "Liquid Collective",
-      "tagline": "Liquid Staking 协议，TVL 约 $402M。",
+      "tagline": "Liquid Staking 协议，TVL 约 $380M。",
       "status": "potential",
       "categoryText": "Liquid Staking",
       "chains": [
@@ -1371,7 +1371,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Liquid%20Collective",
       "officialUrl": "https://liquidcollective.io/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Liquid Collective",
       "officialHost": "liquidcollective.io",
       "officialProfiles": {
@@ -1379,7 +1379,7 @@
         "x": "https://x.com/liquid_col"
       },
       "clueCapital": false,
-      "description": "Liquid Staking 协议，TVL 约 $402M。"
+      "description": "Liquid Staking 协议，TVL 约 $380M。"
     },
     {
       "slug": "huma",
@@ -1396,7 +1396,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Huma",
       "officialUrl": "https://app.huma.finance/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Huma",
       "officialHost": "app.huma.finance",
       "officialProfiles": {
@@ -1420,7 +1420,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Ethena%20USDtb",
       "officialUrl": "https://usdtb.money/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Ethena USDtb",
       "officialHost": "usdtb.money",
       "officialProfiles": {
@@ -1433,7 +1433,7 @@
     {
       "slug": "meth-protocol",
       "name": "mETH Protocol",
-      "tagline": "Liquid Staking 协议，TVL 约 $334M。",
+      "tagline": "Liquid Staking 协议，TVL 约 $315M。",
       "status": "potential",
       "categoryText": "Liquid Staking",
       "chains": [
@@ -1443,7 +1443,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/mETH%20Protocol",
       "officialUrl": "https://www.methprotocol.xyz/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "mETH Protocol",
       "officialHost": "www.methprotocol.xyz",
       "officialProfiles": {
@@ -1451,12 +1451,12 @@
         "x": "https://x.com/mETHProtocol"
       },
       "clueCapital": false,
-      "description": "Liquid Staking 协议，TVL 约 $334M。"
+      "description": "Liquid Staking 协议，TVL 约 $315M。"
     },
     {
       "slug": "convex-finance",
       "name": "Convex Finance",
-      "tagline": "Yield 协议，TVL 约 $311M。",
+      "tagline": "Yield 协议，TVL 约 $301M。",
       "status": "potential",
       "categoryText": "Yield",
       "chains": [
@@ -1468,7 +1468,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Convex%20Finance",
       "officialUrl": "https://www.convexfinance.com/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Convex Finance",
       "officialHost": "www.convexfinance.com",
       "officialProfiles": {
@@ -1476,35 +1476,35 @@
         "x": "https://x.com/ConvexFinance"
       },
       "clueCapital": false,
-      "description": "Yield 协议，TVL 约 $311M。"
+      "description": "Yield 协议，TVL 约 $301M。"
     },
     {
-      "slug": "function-fbtc",
-      "name": "Function FBTC",
-      "tagline": "Bridge 协议，TVL 约 $297M。",
+      "slug": "polymarket-international",
+      "name": "Polymarket International",
+      "tagline": "Prediction Market 协议，TVL 约 $291M。",
       "status": "potential",
-      "categoryText": "Bridge",
+      "categoryText": "Prediction Market",
       "chains": [
-        "Bitcoin"
+        "Polygon"
       ],
       "sourceType": "third_party",
       "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Function%20FBTC",
-      "officialUrl": "https://www.fxn.xyz/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Function FBTC",
-      "officialHost": "www.fxn.xyz",
+      "sourceUrl": "https://defillama.com/protocol/Polymarket%20International",
+      "officialUrl": "https://polymarket.com/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Polymarket International",
+      "officialHost": "polymarket.com",
       "officialProfiles": {
-        "website": "https://www.fxn.xyz/",
-        "x": "https://x.com/FunctionBTC"
+        "website": "https://polymarket.com/",
+        "x": "https://x.com/Polymarket"
       },
       "clueCapital": false,
-      "description": "Bridge 协议，TVL 约 $297M。"
+      "description": "Prediction Market 协议，TVL 约 $291M。"
     },
     {
       "slug": "etherfi-borrowing-market",
       "name": "EtherFi Borrowing Market",
-      "tagline": "Lending 协议，TVL 约 $297M。",
+      "tagline": "Lending 协议，TVL 约 $288M。",
       "status": "potential",
       "categoryText": "Lending",
       "chains": [
@@ -1515,7 +1515,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/EtherFi%20Borrowing%20Market",
       "officialUrl": "https://www.ether.fi/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "EtherFi Borrowing Market",
       "officialHost": "www.ether.fi",
       "officialProfiles": {
@@ -1523,53 +1523,7 @@
         "x": "https://x.com/ether_fi"
       },
       "clueCapital": false,
-      "description": "Lending 协议，TVL 约 $297M。"
-    },
-    {
-      "slug": "lorenzo-enzobtc",
-      "name": "Lorenzo enzoBTC",
-      "tagline": "Bridge 协议，TVL 约 $290M。",
-      "status": "potential",
-      "categoryText": "Bridge",
-      "chains": [
-        "Bitcoin"
-      ],
-      "sourceType": "third_party",
-      "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Lorenzo%20enzoBTC",
-      "officialUrl": "https://www.lorenzo-protocol.xyz/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Lorenzo enzoBTC",
-      "officialHost": "www.lorenzo-protocol.xyz",
-      "officialProfiles": {
-        "website": "https://www.lorenzo-protocol.xyz/",
-        "x": "https://x.com/LorenzoProtocol"
-      },
-      "clueCapital": false,
-      "description": "Bridge 协议，TVL 约 $290M。"
-    },
-    {
-      "slug": "polymarket-international",
-      "name": "Polymarket International",
-      "tagline": "Prediction Market 协议，TVL 约 $289M。",
-      "status": "potential",
-      "categoryText": "Prediction Market",
-      "chains": [
-        "Polygon"
-      ],
-      "sourceType": "third_party",
-      "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Polymarket%20International",
-      "officialUrl": "https://polymarket.com/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Polymarket International",
-      "officialHost": "polymarket.com",
-      "officialProfiles": {
-        "website": "https://polymarket.com/",
-        "x": "https://x.com/Polymarket"
-      },
-      "clueCapital": false,
-      "description": "Prediction Market 协议，TVL 约 $289M。"
+      "description": "Lending 协议，TVL 约 $288M。"
     },
     {
       "slug": "m0",
@@ -1584,7 +1538,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/M0",
       "officialUrl": "https://www.m0.org/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "M0",
       "officialHost": "www.m0.org",
       "officialProfiles": {
@@ -1595,9 +1549,32 @@
       "description": "Stablecoin Issuer 协议，TVL 约 $288M。"
     },
     {
+      "slug": "function-fbtc",
+      "name": "Function FBTC",
+      "tagline": "Bridge 协议，TVL 约 $283M。",
+      "status": "potential",
+      "categoryText": "Bridge",
+      "chains": [
+        "Bitcoin"
+      ],
+      "sourceType": "third_party",
+      "sourceName": "DefiLlama",
+      "sourceUrl": "https://defillama.com/protocol/Function%20FBTC",
+      "officialUrl": "https://www.fxn.xyz/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Function FBTC",
+      "officialHost": "www.fxn.xyz",
+      "officialProfiles": {
+        "website": "https://www.fxn.xyz/",
+        "x": "https://x.com/FunctionBTC"
+      },
+      "clueCapital": false,
+      "description": "Bridge 协议，TVL 约 $283M。"
+    },
+    {
       "slug": "galaxy-curation",
       "name": "Galaxy Curation",
-      "tagline": "Risk Curators 协议，TVL 约 $283M。",
+      "tagline": "Risk Curators 协议，TVL 约 $282M。",
       "status": "potential",
       "categoryText": "Risk Curators",
       "chains": [
@@ -1609,7 +1586,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Galaxy%20Curation",
       "officialUrl": "https://www.galaxy.com/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Galaxy Curation",
       "officialHost": "www.galaxy.com",
       "officialProfiles": {
@@ -1617,37 +1594,35 @@
         "x": "https://x.com/galaxyhq"
       },
       "clueCapital": false,
-      "description": "Risk Curators 协议，TVL 约 $283M。"
+      "description": "Risk Curators 协议，TVL 约 $282M。"
     },
     {
-      "slug": "solvbtc",
-      "name": "SolvBTC",
-      "tagline": "Bridge 协议，TVL 约 $274M。",
+      "slug": "lorenzo-enzobtc",
+      "name": "Lorenzo enzoBTC",
+      "tagline": "Bridge 协议，TVL 约 $276M。",
       "status": "potential",
       "categoryText": "Bridge",
       "chains": [
-        "Bitcoin",
-        "Binance",
-        "Ethereum"
+        "Bitcoin"
       ],
       "sourceType": "third_party",
       "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/SolvBTC",
-      "officialUrl": "https://app.solv.finance/solvbtc",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "SolvBTC",
-      "officialHost": "app.solv.finance",
+      "sourceUrl": "https://defillama.com/protocol/Lorenzo%20enzoBTC",
+      "officialUrl": "https://www.lorenzo-protocol.xyz/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Lorenzo enzoBTC",
+      "officialHost": "www.lorenzo-protocol.xyz",
       "officialProfiles": {
-        "website": "https://app.solv.finance/solvbtc",
-        "x": "https://x.com/SolvProtocol"
+        "website": "https://www.lorenzo-protocol.xyz/",
+        "x": "https://x.com/LorenzoProtocol"
       },
       "clueCapital": false,
-      "description": "Bridge 协议，TVL 约 $274M。"
+      "description": "Bridge 协议，TVL 约 $276M。"
     },
     {
       "slug": "re",
       "name": "Re",
-      "tagline": "RWA 协议，TVL 约 $271M。",
+      "tagline": "RWA 协议，TVL 约 $270M。",
       "status": "potential",
       "categoryText": "RWA",
       "chains": [
@@ -1659,7 +1634,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Re",
       "officialUrl": "https://app.re.xyz/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Re",
       "officialHost": "app.re.xyz",
       "officialProfiles": {
@@ -1667,12 +1642,37 @@
         "x": "https://x.com/re"
       },
       "clueCapital": false,
-      "description": "RWA 协议，TVL 约 $271M。"
+      "description": "RWA 协议，TVL 约 $270M。"
+    },
+    {
+      "slug": "solvbtc",
+      "name": "SolvBTC",
+      "tagline": "Bridge 协议，TVL 约 $260M。",
+      "status": "potential",
+      "categoryText": "Bridge",
+      "chains": [
+        "Bitcoin",
+        "Binance",
+        "Ethereum"
+      ],
+      "sourceType": "third_party",
+      "sourceName": "DefiLlama",
+      "sourceUrl": "https://defillama.com/protocol/SolvBTC",
+      "officialUrl": "https://app.solv.finance/solvbtc",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "SolvBTC",
+      "officialHost": "app.solv.finance",
+      "officialProfiles": {
+        "website": "https://app.solv.finance/solvbtc",
+        "x": "https://x.com/SolvProtocol"
+      },
+      "clueCapital": false,
+      "description": "Bridge 协议，TVL 约 $260M。"
     },
     {
       "slug": "bittensor-dtao",
       "name": "Bittensor dTAO",
-      "tagline": "Dexs 协议，TVL 约 $255M。",
+      "tagline": "Dexs 协议，TVL 约 $248M。",
       "status": "potential",
       "categoryText": "Dexs",
       "chains": [
@@ -1682,7 +1682,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Bittensor%20dTAO",
       "officialUrl": "https://bittensor.com/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Bittensor dTAO",
       "officialHost": "bittensor.com",
       "officialProfiles": {
@@ -1690,12 +1690,12 @@
         "x": "https://x.com/opentensor"
       },
       "clueCapital": false,
-      "description": "Dexs 协议，TVL 约 $255M。"
+      "description": "Dexs 协议，TVL 约 $248M。"
     },
     {
       "slug": "cian-yield-layer",
       "name": "CIAN Yield Layer",
-      "tagline": "Yield Aggregator 协议，TVL 约 $252M。",
+      "tagline": "Yield Aggregator 协议，TVL 约 $247M。",
       "status": "potential",
       "categoryText": "Yield Aggregator",
       "chains": [
@@ -1707,7 +1707,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/CIAN%20Yield%20Layer",
       "officialUrl": "https://yieldlayer.cian.app/vaults/0xB13aa2d0345b0439b064f26B82D8dCf3f508775d?chainId=1",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "CIAN Yield Layer",
       "officialHost": "yieldlayer.cian.app",
       "officialProfiles": {
@@ -1715,36 +1715,12 @@
         "x": "https://x.com/CIAN_protocol"
       },
       "clueCapital": false,
-      "description": "Yield Aggregator 协议，TVL 约 $252M。"
-    },
-    {
-      "slug": "lombard-lbtc",
-      "name": "Lombard LBTC",
-      "tagline": "Restaked BTC 协议，TVL 约 $233M。",
-      "status": "potential",
-      "categoryText": "Restaked BTC",
-      "chains": [
-        "Bitcoin",
-        "Ethereum"
-      ],
-      "sourceType": "third_party",
-      "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Lombard%20LBTC",
-      "officialUrl": "https://www.lombard.finance/app/stake/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Lombard LBTC",
-      "officialHost": "www.lombard.finance",
-      "officialProfiles": {
-        "website": "https://www.lombard.finance/app/stake/",
-        "x": "https://x.com/Lombard_Finance"
-      },
-      "clueCapital": false,
-      "description": "Restaked BTC 协议，TVL 约 $233M。"
+      "description": "Yield Aggregator 协议，TVL 约 $247M。"
     },
     {
       "slug": "sunswap-v2",
       "name": "SUNSwap V2",
-      "tagline": "Dexs 协议，TVL 约 $228M。",
+      "tagline": "Dexs 协议，TVL 约 $229M。",
       "status": "potential",
       "categoryText": "Dexs",
       "chains": [
@@ -1754,7 +1730,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/SUNSwap%20V2",
       "officialUrl": "https://sunswap.com/#/home",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "SUNSwap V2",
       "officialHost": "sunswap.com",
       "officialProfiles": {
@@ -1762,7 +1738,7 @@
         "x": "https://x.com/OfficialSUNio"
       },
       "clueCapital": false,
-      "description": "Dexs 协议，TVL 约 $228M。"
+      "description": "Dexs 协议，TVL 约 $229M。"
     },
     {
       "slug": "aave-horizon-rwa",
@@ -1777,7 +1753,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Aave%20Horizon%20RWA",
       "officialUrl": "https://app.aave.com/markets/?marketName=proto_horizon_v3",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Aave Horizon RWA",
       "officialHost": "app.aave.com",
       "officialProfiles": {
@@ -1788,9 +1764,33 @@
       "description": "Lending 协议，TVL 约 $225M。"
     },
     {
+      "slug": "lombard-lbtc",
+      "name": "Lombard LBTC",
+      "tagline": "Restaked BTC 协议，TVL 约 $222M。",
+      "status": "potential",
+      "categoryText": "Restaked BTC",
+      "chains": [
+        "Bitcoin",
+        "Ethereum"
+      ],
+      "sourceType": "third_party",
+      "sourceName": "DefiLlama",
+      "sourceUrl": "https://defillama.com/protocol/Lombard%20LBTC",
+      "officialUrl": "https://www.lombard.finance/app/stake/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Lombard LBTC",
+      "officialHost": "www.lombard.finance",
+      "officialProfiles": {
+        "website": "https://www.lombard.finance/app/stake/",
+        "x": "https://x.com/Lombard_Finance"
+      },
+      "clueCapital": false,
+      "description": "Restaked BTC 协议，TVL 约 $222M。"
+    },
+    {
       "slug": "etherfi-cash-liquid",
       "name": "EtherFi Cash Liquid",
-      "tagline": "Crypto Card Issuer 协议，TVL 约 $221M。",
+      "tagline": "Crypto Card Issuer 协议，TVL 约 $216M。",
       "status": "potential",
       "categoryText": "Crypto Card Issuer",
       "chains": [
@@ -1801,7 +1801,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/EtherFi%20Cash%20Liquid",
       "officialUrl": "https://www.ether.fi/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "EtherFi Cash Liquid",
       "officialHost": "www.ether.fi",
       "officialProfiles": {
@@ -1809,59 +1809,12 @@
         "x": "https://x.com/ether_fi"
       },
       "clueCapital": false,
-      "description": "Crypto Card Issuer 协议，TVL 约 $221M。"
-    },
-    {
-      "slug": "pumpswap",
-      "name": "PumpSwap",
-      "tagline": "Dexs 协议，TVL 约 $204M。",
-      "status": "potential",
-      "categoryText": "Dexs",
-      "chains": [
-        "Solana"
-      ],
-      "sourceType": "third_party",
-      "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/PumpSwap",
-      "officialUrl": "https://swap.pump.fun/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "PumpSwap",
-      "officialHost": "swap.pump.fun",
-      "officialProfiles": {
-        "website": "https://swap.pump.fun/",
-        "x": "https://x.com/Pumpfun"
-      },
-      "clueCapital": false,
-      "description": "Dexs 协议，TVL 约 $204M。"
-    },
-    {
-      "slug": "morpho-midnight",
-      "name": "Morpho Midnight",
-      "tagline": "Lending 协议，TVL 约 $202M。",
-      "status": "potential",
-      "categoryText": "Lending",
-      "chains": [
-        "Ethereum",
-        "Base"
-      ],
-      "sourceType": "third_party",
-      "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Morpho%20Midnight",
-      "officialUrl": "https://app.morpho.org/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Morpho Midnight",
-      "officialHost": "app.morpho.org",
-      "officialProfiles": {
-        "website": "https://app.morpho.org/",
-        "x": "https://x.com/Morpho"
-      },
-      "clueCapital": false,
-      "description": "Lending 协议，TVL 约 $202M。"
+      "description": "Crypto Card Issuer 协议，TVL 约 $216M。"
     },
     {
       "slug": "orca-dex",
       "name": "Orca DEX",
-      "tagline": "Dexs 协议，TVL 约 $198M。",
+      "tagline": "Dexs 协议，TVL 约 $193M。",
       "status": "potential",
       "categoryText": "Dexs",
       "chains": [
@@ -1872,7 +1825,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Orca%20DEX",
       "officialUrl": "https://www.orca.so/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Orca DEX",
       "officialHost": "www.orca.so",
       "officialProfiles": {
@@ -1880,12 +1833,37 @@
         "x": "https://x.com/orca_so"
       },
       "clueCapital": false,
-      "description": "Dexs 协议，TVL 约 $198M。"
+      "description": "Dexs 协议，TVL 约 $193M。"
+    },
+    {
+      "slug": "kpk",
+      "name": "KPK",
+      "tagline": "Risk Curators 协议，TVL 约 $192M。",
+      "status": "potential",
+      "categoryText": "Risk Curators",
+      "chains": [
+        "Ethereum",
+        "XDai",
+        "Base"
+      ],
+      "sourceType": "third_party",
+      "sourceName": "DefiLlama",
+      "sourceUrl": "https://defillama.com/protocol/KPK",
+      "officialUrl": "https://kpk.io/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "KPK",
+      "officialHost": "kpk.io",
+      "officialProfiles": {
+        "website": "https://kpk.io/",
+        "x": "https://x.com/kpk_io"
+      },
+      "clueCapital": false,
+      "description": "Risk Curators 协议，TVL 约 $192M。"
     },
     {
       "slug": "rockawayx",
       "name": "RockawayX",
-      "tagline": "Risk Curators 协议，TVL 约 $197M。",
+      "tagline": "Risk Curators 协议，TVL 约 $192M。",
       "status": "potential",
       "categoryText": "Risk Curators",
       "chains": [
@@ -1897,7 +1875,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/RockawayX",
       "officialUrl": "https://rockawayx.com/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "RockawayX",
       "officialHost": "rockawayx.com",
       "officialProfiles": {
@@ -1905,12 +1883,37 @@
         "x": "https://x.com/Rockaway_X"
       },
       "clueCapital": false,
-      "description": "Risk Curators 协议，TVL 约 $197M。"
+      "description": "Risk Curators 协议，TVL 约 $192M。"
+    },
+    {
+      "slug": "morpho-midnight",
+      "name": "Morpho Midnight",
+      "tagline": "Lending 协议，TVL 约 $191M。",
+      "status": "potential",
+      "categoryText": "Lending",
+      "chains": [
+        "Ethereum",
+        "Base",
+        "Robinhood Chain"
+      ],
+      "sourceType": "third_party",
+      "sourceName": "DefiLlama",
+      "sourceUrl": "https://defillama.com/protocol/Morpho%20Midnight",
+      "officialUrl": "https://app.morpho.org/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Morpho Midnight",
+      "officialHost": "app.morpho.org",
+      "officialProfiles": {
+        "website": "https://app.morpho.org/",
+        "x": "https://x.com/Morpho"
+      },
+      "clueCapital": false,
+      "description": "Lending 协议，TVL 约 $191M。"
     },
     {
       "slug": "babylon-protocol",
       "name": "Babylon Protocol",
-      "tagline": "Restaking 协议，TVL 约 $196M。",
+      "tagline": "Restaking 协议，TVL 约 $187M。",
       "status": "potential",
       "categoryText": "Restaking",
       "chains": [
@@ -1920,7 +1923,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Babylon%20Protocol",
       "officialUrl": "https://babylonlabs.io/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Babylon Protocol",
       "officialHost": "babylonlabs.io",
       "officialProfiles": {
@@ -1928,32 +1931,7 @@
         "x": "https://x.com/babylonlabs_io"
       },
       "clueCapital": false,
-      "description": "Restaking 协议，TVL 约 $196M。"
-    },
-    {
-      "slug": "kpk",
-      "name": "KPK",
-      "tagline": "Risk Curators 协议，TVL 约 $195M。",
-      "status": "potential",
-      "categoryText": "Risk Curators",
-      "chains": [
-        "Ethereum",
-        "XDai",
-        "DYdX"
-      ],
-      "sourceType": "third_party",
-      "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/KPK",
-      "officialUrl": "https://kpk.io/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "KPK",
-      "officialHost": "kpk.io",
-      "officialProfiles": {
-        "website": "https://kpk.io/",
-        "x": "https://x.com/kpk_io"
-      },
-      "clueCapital": false,
-      "description": "Risk Curators 协议，TVL 约 $195M。"
+      "description": "Restaking 协议，TVL 约 $187M。"
     },
     {
       "slug": "solstice",
@@ -1968,7 +1946,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Solstice",
       "officialUrl": "https://solstice.finance/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Solstice",
       "officialHost": "solstice.finance",
       "officialProfiles": {
@@ -1979,9 +1957,32 @@
       "description": "Basis Trading 协议，TVL 约 $185M。"
     },
     {
+      "slug": "pumpswap",
+      "name": "PumpSwap",
+      "tagline": "Dexs 协议，TVL 约 $173M。",
+      "status": "potential",
+      "categoryText": "Dexs",
+      "chains": [
+        "Solana"
+      ],
+      "sourceType": "third_party",
+      "sourceName": "DefiLlama",
+      "sourceUrl": "https://defillama.com/protocol/PumpSwap",
+      "officialUrl": "https://swap.pump.fun/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "PumpSwap",
+      "officialHost": "swap.pump.fun",
+      "officialProfiles": {
+        "website": "https://swap.pump.fun/",
+        "x": "https://x.com/Pumpfun"
+      },
+      "clueCapital": false,
+      "description": "Dexs 协议，TVL 约 $173M。"
+    },
+    {
       "slug": "bitfi-basis",
       "name": "BitFi Basis",
-      "tagline": "Basis Trading 协议，TVL 约 $181M。",
+      "tagline": "Basis Trading 协议，TVL 约 $171M。",
       "status": "potential",
       "categoryText": "Basis Trading",
       "chains": [
@@ -1993,7 +1994,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/BitFi%20Basis",
       "officialUrl": "https://www.bitfi.one/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "BitFi Basis",
       "officialHost": "www.bitfi.one",
       "officialProfiles": {
@@ -2001,12 +2002,12 @@
         "x": "https://x.com/Bitfi_Org"
       },
       "clueCapital": false,
-      "description": "Basis Trading 协议，TVL 约 $181M。"
+      "description": "Basis Trading 协议，TVL 约 $171M。"
     },
     {
       "slug": "symbiotic",
       "name": "Symbiotic",
-      "tagline": "Collateral Markets 协议，TVL 约 $176M。",
+      "tagline": "Collateral Markets 协议，TVL 约 $168M。",
       "status": "potential",
       "categoryText": "Collateral Markets",
       "chains": [
@@ -2016,7 +2017,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Symbiotic",
       "officialUrl": "https://symbiotic.fi/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Symbiotic",
       "officialHost": "symbiotic.fi",
       "officialProfiles": {
@@ -2024,12 +2025,12 @@
         "x": "https://x.com/symbioticfi"
       },
       "clueCapital": false,
-      "description": "Collateral Markets 协议，TVL 约 $176M。"
+      "description": "Collateral Markets 协议，TVL 约 $168M。"
     },
     {
       "slug": "euler-v2",
       "name": "Euler V2",
-      "tagline": "Lending 协议，TVL 约 $169M。",
+      "tagline": "Lending 协议，TVL 约 $167M。",
       "status": "potential",
       "categoryText": "Lending",
       "chains": [
@@ -2041,7 +2042,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Euler%20V2",
       "officialUrl": "https://www.euler.finance/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Euler V2",
       "officialHost": "www.euler.finance",
       "officialProfiles": {
@@ -2049,12 +2050,12 @@
         "x": "https://x.com/eulerfinance"
       },
       "clueCapital": false,
-      "description": "Lending 协议，TVL 约 $169M。"
+      "description": "Lending 协议，TVL 约 $167M。"
     },
     {
       "slug": "cooler-loans",
       "name": "Cooler Loans",
-      "tagline": "Lending 协议，TVL 约 $169M。",
+      "tagline": "Lending 协议，TVL 约 $165M。",
       "status": "potential",
       "categoryText": "Lending",
       "chains": [
@@ -2064,7 +2065,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Cooler%20Loans",
       "officialUrl": "https://app.olympusdao.finance/#/lending/cooler",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Cooler Loans",
       "officialHost": "app.olympusdao.finance",
       "officialProfiles": {
@@ -2072,7 +2073,7 @@
         "x": "https://x.com/OlympusDAO"
       },
       "clueCapital": false,
-      "description": "Lending 协议，TVL 约 $169M。"
+      "description": "Lending 协议，TVL 约 $165M。"
     },
     {
       "slug": "avalon-superearn",
@@ -2088,7 +2089,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Avalon%20Superearn",
       "officialUrl": "https://app.avalonfinance.xyz/earn",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Avalon Superearn",
       "officialHost": "app.avalonfinance.xyz",
       "officialProfiles": {
@@ -2097,54 +2098,6 @@
       },
       "clueCapital": false,
       "description": "Yield 协议，TVL 约 $163M。"
-    },
-    {
-      "slug": "mellow-core",
-      "name": "Mellow Core",
-      "tagline": "Onchain Capital Allocator 协议，TVL 约 $163M。",
-      "status": "potential",
-      "categoryText": "Onchain Capital Allocator",
-      "chains": [
-        "Ethereum",
-        "Robinhood Chain",
-        "RSK"
-      ],
-      "sourceType": "third_party",
-      "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Mellow%20Core",
-      "officialUrl": "https://app.mellow.finance/vaults",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Mellow Core",
-      "officialHost": "app.mellow.finance",
-      "officialProfiles": {
-        "website": "https://app.mellow.finance/vaults",
-        "x": "https://x.com/mellowprotocol"
-      },
-      "clueCapital": false,
-      "description": "Onchain Capital Allocator 协议，TVL 约 $163M。"
-    },
-    {
-      "slug": "gtbtc",
-      "name": "GTBTC",
-      "tagline": "Restaked BTC 协议，TVL 约 $162M。",
-      "status": "potential",
-      "categoryText": "Restaked BTC",
-      "chains": [
-        "Bitcoin"
-      ],
-      "sourceType": "third_party",
-      "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/GTBTC",
-      "officialUrl": "https://www.gate.com/staking/BTC",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "GTBTC",
-      "officialHost": "www.gate.com",
-      "officialProfiles": {
-        "website": "https://www.gate.com/staking/BTC",
-        "x": "https://x.com/Gate"
-      },
-      "clueCapital": false,
-      "description": "Restaked BTC 协议，TVL 约 $162M。"
     },
     {
       "slug": "fraxtal",
@@ -2159,7 +2112,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Fraxtal",
       "officialUrl": "https://frax.com/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Fraxtal",
       "officialHost": "frax.com",
       "officialProfiles": {
@@ -2170,9 +2123,57 @@
       "description": "Chain 协议，TVL 约 $158M。"
     },
     {
+      "slug": "mellow-core",
+      "name": "Mellow Core",
+      "tagline": "Onchain Capital Allocator 协议，TVL 约 $157M。",
+      "status": "potential",
+      "categoryText": "Onchain Capital Allocator",
+      "chains": [
+        "Ethereum",
+        "Robinhood Chain",
+        "RSK"
+      ],
+      "sourceType": "third_party",
+      "sourceName": "DefiLlama",
+      "sourceUrl": "https://defillama.com/protocol/Mellow%20Core",
+      "officialUrl": "https://app.mellow.finance/vaults",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Mellow Core",
+      "officialHost": "app.mellow.finance",
+      "officialProfiles": {
+        "website": "https://app.mellow.finance/vaults",
+        "x": "https://x.com/mellowprotocol"
+      },
+      "clueCapital": false,
+      "description": "Onchain Capital Allocator 协议，TVL 约 $157M。"
+    },
+    {
+      "slug": "gtbtc",
+      "name": "GTBTC",
+      "tagline": "Restaked BTC 协议，TVL 约 $155M。",
+      "status": "potential",
+      "categoryText": "Restaked BTC",
+      "chains": [
+        "Bitcoin"
+      ],
+      "sourceType": "third_party",
+      "sourceName": "DefiLlama",
+      "sourceUrl": "https://defillama.com/protocol/GTBTC",
+      "officialUrl": "https://www.gate.com/staking/BTC",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "GTBTC",
+      "officialHost": "www.gate.com",
+      "officialProfiles": {
+        "website": "https://www.gate.com/staking/BTC",
+        "x": "https://x.com/Gate"
+      },
+      "clueCapital": false,
+      "description": "Restaked BTC 协议，TVL 约 $155M。"
+    },
+    {
       "slug": "fluid-dex",
       "name": "Fluid DEX",
-      "tagline": "Dexs 协议，TVL 约 $154M。",
+      "tagline": "Dexs 协议，TVL 约 $150M。",
       "status": "potential",
       "categoryText": "Dexs",
       "chains": [
@@ -2184,7 +2185,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Fluid%20DEX",
       "officialUrl": "https://www.fluid.io/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Fluid DEX",
       "officialHost": "www.fluid.io",
       "officialProfiles": {
@@ -2192,12 +2193,12 @@
         "x": "https://x.com/0xfluid"
       },
       "clueCapital": false,
-      "description": "Dexs 协议，TVL 约 $154M。"
+      "description": "Dexs 协议，TVL 约 $150M。"
     },
     {
       "slug": "derive-v3-options",
       "name": "Derive V3 Options",
-      "tagline": "Options 协议，TVL 约 $152M。",
+      "tagline": "Options 协议，TVL 约 $149M。",
       "status": "potential",
       "categoryText": "Options",
       "chains": [
@@ -2207,7 +2208,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Derive%20V3%20Options",
       "officialUrl": "https://app.derive.xyz/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Derive V3 Options",
       "officialHost": "app.derive.xyz",
       "officialProfiles": {
@@ -2215,12 +2216,12 @@
         "x": "https://x.com/derivexyz"
       },
       "clueCapital": false,
-      "description": "Options 协议，TVL 约 $152M。"
+      "description": "Options 协议，TVL 约 $149M。"
     },
     {
       "slug": "lagoon",
       "name": "Lagoon",
-      "tagline": "Onchain Capital Allocator 协议，TVL 约 $150M。",
+      "tagline": "Onchain Capital Allocator 协议，TVL 约 $148M。",
       "status": "potential",
       "categoryText": "Onchain Capital Allocator",
       "chains": [
@@ -2232,7 +2233,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Lagoon",
       "officialUrl": "https://lagoon.finance/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Lagoon",
       "officialHost": "lagoon.finance",
       "officialProfiles": {
@@ -2240,30 +2241,7 @@
         "x": "https://x.com/lagoon_finance"
       },
       "clueCapital": false,
-      "description": "Onchain Capital Allocator 协议，TVL 约 $150M。"
-    },
-    {
-      "slug": "circle-bitcoin",
-      "name": "Circle Bitcoin",
-      "tagline": "Bridge 协议，TVL 约 $148M。",
-      "status": "potential",
-      "categoryText": "Bridge",
-      "chains": [
-        "Bitcoin"
-      ],
-      "sourceType": "third_party",
-      "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Circle%20Bitcoin",
-      "officialUrl": "https://www.circle.com/cirbtc",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Circle Bitcoin",
-      "officialHost": "www.circle.com",
-      "officialProfiles": {
-        "website": "https://www.circle.com/cirbtc",
-        "x": "https://x.com/circle"
-      },
-      "clueCapital": false,
-      "description": "Bridge 协议，TVL 约 $148M。"
+      "description": "Onchain Capital Allocator 协议，TVL 约 $148M。"
     },
     {
       "slug": "sunswap-v4",
@@ -2278,7 +2256,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/SunSwap%20V4",
       "officialUrl": "https://sun.io/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "SunSwap V4",
       "officialHost": "sun.io",
       "officialProfiles": {
@@ -2291,7 +2269,7 @@
     {
       "slug": "hyperithm",
       "name": "Hyperithm",
-      "tagline": "Risk Curators 协议，TVL 约 $148M。",
+      "tagline": "Risk Curators 协议，TVL 约 $146M。",
       "status": "potential",
       "categoryText": "Risk Curators",
       "chains": [
@@ -2303,7 +2281,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Hyperithm",
       "officialUrl": "https://www.hyperithm.com/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Hyperithm",
       "officialHost": "www.hyperithm.com",
       "officialProfiles": {
@@ -2311,37 +2289,58 @@
         "x": "https://x.com/hyperithm"
       },
       "clueCapital": false,
-      "description": "Risk Curators 协议，TVL 约 $148M。"
+      "description": "Risk Curators 协议，TVL 约 $146M。"
     },
     {
-      "slug": "near-intents",
-      "name": "NEAR Intents",
-      "tagline": "Bridge 协议，TVL 约 $145M。",
+      "slug": "stellar-defi-hub",
+      "name": "Stellar DeFi Hub",
+      "tagline": "Farm 协议，TVL 约 $142M。",
       "status": "potential",
-      "categoryText": "Bridge",
+      "categoryText": "Farm",
       "chains": [
-        "Near",
-        "Ethereum",
-        "Tron"
+        "Stellar"
       ],
       "sourceType": "third_party",
       "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/NEAR%20Intents",
-      "officialUrl": "https://near.com/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "NEAR Intents",
-      "officialHost": "near.com",
+      "sourceUrl": "https://defillama.com/protocol/Stellar%20DeFi%20Hub",
+      "officialUrl": "https://stellardefihub.com/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Stellar DeFi Hub",
+      "officialHost": "stellardefihub.com",
       "officialProfiles": {
-        "website": "https://near.com/",
-        "x": "https://x.com/NEARProtocol"
+        "website": "https://stellardefihub.com/",
+        "x": "https://x.com/stellardefihub"
       },
       "clueCapital": false,
-      "description": "Bridge 协议，TVL 约 $145M。"
+      "description": "Farm 协议，TVL 约 $142M。"
+    },
+    {
+      "slug": "circle-bitcoin",
+      "name": "Circle Bitcoin",
+      "tagline": "Bridge 协议，TVL 约 $142M。",
+      "status": "potential",
+      "categoryText": "Bridge",
+      "chains": [
+        "Bitcoin"
+      ],
+      "sourceType": "third_party",
+      "sourceName": "DefiLlama",
+      "sourceUrl": "https://defillama.com/protocol/Circle%20Bitcoin",
+      "officialUrl": "https://www.circle.com/cirbtc",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Circle Bitcoin",
+      "officialHost": "www.circle.com",
+      "officialProfiles": {
+        "website": "https://www.circle.com/cirbtc",
+        "x": "https://x.com/circle"
+      },
+      "clueCapital": false,
+      "description": "Bridge 协议，TVL 约 $142M。"
     },
     {
       "slug": "gmx-evm",
       "name": "GMX EVM",
-      "tagline": "Derivatives 协议，TVL 约 $144M。",
+      "tagline": "Derivatives 协议，TVL 约 $140M。",
       "status": "potential",
       "categoryText": "Derivatives",
       "chains": [
@@ -2353,7 +2352,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/GMX%20EVM",
       "officialUrl": "https://gmx.io/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "GMX EVM",
       "officialHost": "gmx.io",
       "officialProfiles": {
@@ -2361,79 +2360,7 @@
         "x": "https://x.com/GMX_IO"
       },
       "clueCapital": false,
-      "description": "Derivatives 协议，TVL 约 $144M。"
-    },
-    {
-      "slug": "tbtc",
-      "name": "tBTC",
-      "tagline": "Decentralized BTC 协议，TVL 约 $140M。",
-      "status": "potential",
-      "categoryText": "Decentralized BTC",
-      "chains": [
-        "Bitcoin",
-        "Ethereum"
-      ],
-      "sourceType": "third_party",
-      "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/tBTC",
-      "officialUrl": "https://threshold.network/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "tBTC",
-      "officialHost": "threshold.network",
-      "officialProfiles": {
-        "website": "https://threshold.network/",
-        "x": "https://x.com/TheTNetwork"
-      },
-      "clueCapital": false,
-      "description": "Decentralized BTC 协议，TVL 约 $140M。"
-    },
-    {
-      "slug": "aera-v3",
-      "name": "Aera V3",
-      "tagline": "Onchain Capital Allocator 协议，TVL 约 $140M。",
-      "status": "potential",
-      "categoryText": "Onchain Capital Allocator",
-      "chains": [
-        "Base",
-        "Ethereum",
-        "Morph"
-      ],
-      "sourceType": "third_party",
-      "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Aera%20V3",
-      "officialUrl": "https://www.aera.finance/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Aera V3",
-      "officialHost": "www.aera.finance",
-      "officialProfiles": {
-        "website": "https://www.aera.finance/",
-        "x": "https://x.com/aerafinance"
-      },
-      "clueCapital": false,
-      "description": "Onchain Capital Allocator 协议，TVL 约 $140M。"
-    },
-    {
-      "slug": "marinade-native",
-      "name": "Marinade Native",
-      "tagline": "Staking Pool 协议，TVL 约 $139M。",
-      "status": "potential",
-      "categoryText": "Staking Pool",
-      "chains": [
-        "Solana"
-      ],
-      "sourceType": "third_party",
-      "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Marinade%20Native",
-      "officialUrl": "https://app.marinade.finance/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Marinade Native",
-      "officialHost": "app.marinade.finance",
-      "officialProfiles": {
-        "website": "https://app.marinade.finance/",
-        "x": "https://x.com/MarinadeFinance"
-      },
-      "clueCapital": false,
-      "description": "Staking Pool 协议，TVL 约 $139M。"
+      "description": "Derivatives 协议，TVL 约 $140M。"
     },
     {
       "slug": "hyperliquid-hlp",
@@ -2448,7 +2375,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Hyperliquid%20HLP",
       "officialUrl": "https://app.hyperliquid.xyz/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Hyperliquid HLP",
       "officialHost": "app.hyperliquid.xyz",
       "officialProfiles": {
@@ -2459,95 +2386,149 @@
       "description": "Derivatives 协议，TVL 约 $138M。"
     },
     {
-      "slug": "lightning-network",
-      "name": "Lightning Network",
-      "tagline": "Payments 协议，TVL 约 $138M。",
+      "slug": "aera-v3",
+      "name": "Aera V3",
+      "tagline": "Onchain Capital Allocator 协议，TVL 约 $138M。",
       "status": "potential",
-      "categoryText": "Payments",
+      "categoryText": "Onchain Capital Allocator",
       "chains": [
-        "Bitcoin"
+        "Base",
+        "Ethereum",
+        "Morph"
       ],
       "sourceType": "third_party",
       "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Lightning%20Network",
-      "officialUrl": "https://lightning.network/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Lightning Network",
-      "officialHost": "lightning.network",
+      "sourceUrl": "https://defillama.com/protocol/Aera%20V3",
+      "officialUrl": "https://www.aera.finance/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Aera V3",
+      "officialHost": "www.aera.finance",
       "officialProfiles": {
-        "website": "https://lightning.network/"
+        "website": "https://www.aera.finance/",
+        "x": "https://x.com/aerafinance"
       },
       "clueCapital": false,
-      "description": "Payments 协议，TVL 约 $138M。"
+      "description": "Onchain Capital Allocator 协议，TVL 约 $138M。"
     },
     {
-      "slug": "hive-protocol",
-      "name": "Hive Protocol",
-      "tagline": "Chain 协议，TVL 约 $137M。",
+      "slug": "near-intents",
+      "name": "NEAR Intents",
+      "tagline": "Bridge 协议，TVL 约 $137M。",
       "status": "potential",
-      "categoryText": "Chain",
+      "categoryText": "Bridge",
       "chains": [
-        "BSquared"
+        "Near",
+        "Ethereum",
+        "Tron"
       ],
       "sourceType": "third_party",
       "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Hive%20Protocol",
-      "officialUrl": "https://hive.bsquared.network/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Hive Protocol",
-      "officialHost": "hive.bsquared.network",
+      "sourceUrl": "https://defillama.com/protocol/NEAR%20Intents",
+      "officialUrl": "https://near.com/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "NEAR Intents",
+      "officialHost": "near.com",
       "officialProfiles": {
-        "website": "https://hive.bsquared.network/",
-        "x": "https://x.com/BsquaredNetwork"
+        "website": "https://near.com/",
+        "x": "https://x.com/NEARProtocol"
       },
       "clueCapital": false,
-      "description": "Chain 协议，TVL 约 $137M。"
+      "description": "Bridge 协议，TVL 约 $137M。"
     },
     {
-      "slug": "usd-ai",
-      "name": "USD AI",
-      "tagline": "RWA 协议，TVL 约 $133M。",
+      "slug": "marinade-native",
+      "name": "Marinade Native",
+      "tagline": "Staking Pool 协议，TVL 约 $136M。",
       "status": "potential",
-      "categoryText": "RWA",
+      "categoryText": "Staking Pool",
       "chains": [
-        "Arbitrum"
+        "Solana"
       ],
       "sourceType": "third_party",
       "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/USD%20AI",
-      "officialUrl": "https://usd.ai/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "USD AI",
-      "officialHost": "usd.ai",
+      "sourceUrl": "https://defillama.com/protocol/Marinade%20Native",
+      "officialUrl": "https://app.marinade.finance/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Marinade Native",
+      "officialHost": "app.marinade.finance",
       "officialProfiles": {
-        "website": "https://usd.ai/",
-        "x": "https://x.com/USDai_Official"
+        "website": "https://app.marinade.finance/",
+        "x": "https://x.com/MarinadeFinance"
       },
       "clueCapital": false,
-      "description": "RWA 协议，TVL 约 $133M。"
+      "description": "Staking Pool 协议，TVL 约 $136M。"
     },
     {
-      "slug": "fluid-lite",
-      "name": "Fluid Lite",
-      "tagline": "Yield Aggregator 协议，TVL 约 $131M。",
+      "slug": "tbtc",
+      "name": "tBTC",
+      "tagline": "Decentralized BTC 协议，TVL 约 $134M。",
       "status": "potential",
-      "categoryText": "Yield Aggregator",
+      "categoryText": "Decentralized BTC",
       "chains": [
+        "Bitcoin",
         "Ethereum"
       ],
       "sourceType": "third_party",
       "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Fluid%20Lite",
-      "officialUrl": "https://www.fluid.io/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Fluid Lite",
-      "officialHost": "www.fluid.io",
+      "sourceUrl": "https://defillama.com/protocol/tBTC",
+      "officialUrl": "https://threshold.network/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "tBTC",
+      "officialHost": "threshold.network",
       "officialProfiles": {
-        "website": "https://www.fluid.io/",
-        "x": "https://x.com/0xfluid"
+        "website": "https://threshold.network/",
+        "x": "https://x.com/TheTNetwork"
       },
       "clueCapital": false,
-      "description": "Yield Aggregator 协议，TVL 约 $131M。"
+      "description": "Decentralized BTC 协议，TVL 约 $134M。"
+    },
+    {
+      "slug": "saturn",
+      "name": "Saturn",
+      "tagline": "Stablecoin Wrapper 协议，TVL 约 $134M。",
+      "status": "potential",
+      "categoryText": "Stablecoin Wrapper",
+      "chains": [
+        "Ethereum",
+        "X Layer",
+        "Binance"
+      ],
+      "sourceType": "third_party",
+      "sourceName": "DefiLlama",
+      "sourceUrl": "https://defillama.com/protocol/Saturn",
+      "officialUrl": "https://app.saturn.credit/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Saturn",
+      "officialHost": "app.saturn.credit",
+      "officialProfiles": {
+        "website": "https://app.saturn.credit/",
+        "x": "https://x.com/saturn_credit"
+      },
+      "clueCapital": false,
+      "description": "Stablecoin Wrapper 协议，TVL 约 $134M。"
+    },
+    {
+      "slug": "figure-markets-exchange",
+      "name": "Figure Markets Exchange",
+      "tagline": "OTC Marketplace 协议，TVL 约 $132M。",
+      "status": "potential",
+      "categoryText": "OTC Marketplace",
+      "chains": [
+        "Provenance"
+      ],
+      "sourceType": "third_party",
+      "sourceName": "DefiLlama",
+      "sourceUrl": "https://defillama.com/protocol/Figure%20Markets%20Exchange",
+      "officialUrl": "https://www.figuremarkets.com/crypto-exchange/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Figure Markets Exchange",
+      "officialHost": "www.figuremarkets.com",
+      "officialProfiles": {
+        "website": "https://www.figuremarkets.com/crypto-exchange/",
+        "x": "https://x.com/figuremarkets"
+      },
+      "clueCapital": false,
+      "description": "OTC Marketplace 协议，TVL 约 $132M。"
     },
     {
       "slug": "sthype",
@@ -2562,7 +2543,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/stHYPE",
       "officialUrl": "https://app.valantis.xyz/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "stHYPE",
       "officialHost": "app.valantis.xyz",
       "officialProfiles": {
@@ -2573,34 +2554,54 @@
       "description": "Liquid Staking 协议，TVL 约 $131M。"
     },
     {
-      "slug": "saturn",
-      "name": "Saturn",
-      "tagline": "Stablecoin Wrapper 协议，TVL 约 $131M。",
+      "slug": "lightning-network",
+      "name": "Lightning Network",
+      "tagline": "Payments 协议，TVL 约 $131M。",
       "status": "potential",
-      "categoryText": "Stablecoin Wrapper",
+      "categoryText": "Payments",
       "chains": [
-        "Ethereum",
-        "X Layer",
-        "Binance"
+        "Bitcoin"
       ],
       "sourceType": "third_party",
       "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Saturn",
-      "officialUrl": "https://app.saturn.credit/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Saturn",
-      "officialHost": "app.saturn.credit",
+      "sourceUrl": "https://defillama.com/protocol/Lightning%20Network",
+      "officialUrl": "https://lightning.network/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Lightning Network",
+      "officialHost": "lightning.network",
       "officialProfiles": {
-        "website": "https://app.saturn.credit/",
-        "x": "https://x.com/saturn_credit"
+        "website": "https://lightning.network/"
       },
       "clueCapital": false,
-      "description": "Stablecoin Wrapper 协议，TVL 约 $131M。"
+      "description": "Payments 协议，TVL 约 $131M。"
+    },
+    {
+      "slug": "hive-protocol",
+      "name": "Hive Protocol",
+      "tagline": "Chain 协议，TVL 约 $130M。",
+      "status": "potential",
+      "categoryText": "Chain",
+      "chains": [
+        "BSquared"
+      ],
+      "sourceType": "third_party",
+      "sourceName": "DefiLlama",
+      "sourceUrl": "https://defillama.com/protocol/Hive%20Protocol",
+      "officialUrl": "https://hive.bsquared.network/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Hive Protocol",
+      "officialHost": "hive.bsquared.network",
+      "officialProfiles": {
+        "website": "https://hive.bsquared.network/",
+        "x": "https://x.com/BsquaredNetwork"
+      },
+      "clueCapital": false,
+      "description": "Chain 协议，TVL 约 $130M。"
     },
     {
       "slug": "hyperliquid-spot-orderbook",
       "name": "Hyperliquid Spot Orderbook",
-      "tagline": "Dexs 协议，TVL 约 $131M。",
+      "tagline": "Dexs 协议，TVL 约 $130M。",
       "status": "potential",
       "categoryText": "Dexs",
       "chains": [
@@ -2610,7 +2611,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Hyperliquid%20Spot%20Orderbook",
       "officialUrl": "https://app.hyperliquid.xyz/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Hyperliquid Spot Orderbook",
       "officialHost": "app.hyperliquid.xyz",
       "officialProfiles": {
@@ -2618,30 +2619,7 @@
         "x": "https://x.com/HyperliquidX"
       },
       "clueCapital": false,
-      "description": "Dexs 协议，TVL 约 $131M。"
-    },
-    {
-      "slug": "theo-network-thusd",
-      "name": "Theo Network thUSD",
-      "tagline": "RWA 协议，TVL 约 $128M。",
-      "status": "potential",
-      "categoryText": "RWA",
-      "chains": [
-        "Ethereum"
-      ],
-      "sourceType": "third_party",
-      "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Theo%20Network%20thUSD",
-      "officialUrl": "https://app.theo.xyz/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Theo Network thUSD",
-      "officialHost": "app.theo.xyz",
-      "officialProfiles": {
-        "website": "https://app.theo.xyz/",
-        "x": "https://x.com/Theo_Network"
-      },
-      "clueCapital": false,
-      "description": "RWA 协议，TVL 约 $128M。"
+      "description": "Dexs 协议，TVL 约 $130M。"
     },
     {
       "slug": "curvance",
@@ -2656,7 +2634,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Curvance",
       "officialUrl": "https://app.curvance.com/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Curvance",
       "officialHost": "app.curvance.com",
       "officialProfiles": {
@@ -2667,32 +2645,55 @@
       "description": "Lending 协议，TVL 约 $128M。"
     },
     {
-      "slug": "stellar-defi-hub",
-      "name": "Stellar DeFi Hub",
-      "tagline": "Farm 协议，TVL 约 $127M。",
+      "slug": "theo-network-thusd",
+      "name": "Theo Network thUSD",
+      "tagline": "RWA 协议，TVL 约 $128M。",
       "status": "potential",
-      "categoryText": "Farm",
+      "categoryText": "RWA",
       "chains": [
-        "Stellar"
+        "Ethereum"
       ],
       "sourceType": "third_party",
       "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Stellar%20DeFi%20Hub",
-      "officialUrl": "https://stellardefihub.com/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Stellar DeFi Hub",
-      "officialHost": "stellardefihub.com",
+      "sourceUrl": "https://defillama.com/protocol/Theo%20Network%20thUSD",
+      "officialUrl": "https://app.theo.xyz/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Theo Network thUSD",
+      "officialHost": "app.theo.xyz",
       "officialProfiles": {
-        "website": "https://stellardefihub.com/",
-        "x": "https://x.com/stellardefihub"
+        "website": "https://app.theo.xyz/",
+        "x": "https://x.com/Theo_Network"
       },
       "clueCapital": false,
-      "description": "Farm 协议，TVL 约 $127M。"
+      "description": "RWA 协议，TVL 约 $128M。"
+    },
+    {
+      "slug": "fluid-lite",
+      "name": "Fluid Lite",
+      "tagline": "Yield Aggregator 协议，TVL 约 $125M。",
+      "status": "potential",
+      "categoryText": "Yield Aggregator",
+      "chains": [
+        "Ethereum"
+      ],
+      "sourceType": "third_party",
+      "sourceName": "DefiLlama",
+      "sourceUrl": "https://defillama.com/protocol/Fluid%20Lite",
+      "officialUrl": "https://www.fluid.io/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Fluid Lite",
+      "officialHost": "www.fluid.io",
+      "officialProfiles": {
+        "website": "https://www.fluid.io/",
+        "x": "https://x.com/0xfluid"
+      },
+      "clueCapital": false,
+      "description": "Yield Aggregator 协议，TVL 约 $125M。"
     },
     {
       "slug": "yearn-finance",
       "name": "Yearn Finance",
-      "tagline": "Yield Aggregator 协议，TVL 约 $126M。",
+      "tagline": "Yield Aggregator 协议，TVL 约 $124M。",
       "status": "potential",
       "categoryText": "Yield Aggregator",
       "chains": [
@@ -2704,7 +2705,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Yearn%20Finance",
       "officialUrl": "https://yearn.fi/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Yearn Finance",
       "officialHost": "yearn.fi",
       "officialProfiles": {
@@ -2712,7 +2713,7 @@
         "x": "https://x.com/yearnfi"
       },
       "clueCapital": false,
-      "description": "Yield Aggregator 协议，TVL 约 $126M。"
+      "description": "Yield Aggregator 协议，TVL 约 $124M。"
     },
     {
       "slug": "aster-usdf",
@@ -2727,7 +2728,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Aster%20USDF",
       "officialUrl": "https://www.asterdex.com/en/usdf",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Aster USDF",
       "officialHost": "www.asterdex.com",
       "officialProfiles": {
@@ -2738,80 +2739,9 @@
       "description": "Basis Trading 协议，TVL 约 $121M。"
     },
     {
-      "slug": "solv-basis-trading",
-      "name": "Solv Basis Trading",
-      "tagline": "Basis Trading 协议，TVL 约 $118M。",
-      "status": "potential",
-      "categoryText": "Basis Trading",
-      "chains": [
-        "Binance",
-        "Arbitrum",
-        "Ethereum"
-      ],
-      "sourceType": "third_party",
-      "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Solv%20Basis%20Trading",
-      "officialUrl": "https://solv.finance/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Solv Basis Trading",
-      "officialHost": "solv.finance",
-      "officialProfiles": {
-        "website": "https://solv.finance/",
-        "x": "https://x.com/SolvProtocol"
-      },
-      "clueCapital": false,
-      "description": "Basis Trading 协议，TVL 约 $118M。"
-    },
-    {
-      "slug": "tonstakers-lsd",
-      "name": "Tonstakers LSD",
-      "tagline": "Liquid Staking 协议，TVL 约 $118M。",
-      "status": "potential",
-      "categoryText": "Liquid Staking",
-      "chains": [
-        "TON"
-      ],
-      "sourceType": "third_party",
-      "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Tonstakers%20LSD",
-      "officialUrl": "https://tonstakers.com/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Tonstakers LSD",
-      "officialHost": "tonstakers.com",
-      "officialProfiles": {
-        "website": "https://tonstakers.com/",
-        "x": "https://x.com/tonstakers"
-      },
-      "clueCapital": false,
-      "description": "Liquid Staking 协议，TVL 约 $118M。"
-    },
-    {
-      "slug": "cap",
-      "name": "cap",
-      "tagline": "Lending 协议，TVL 约 $118M。",
-      "status": "potential",
-      "categoryText": "Lending",
-      "chains": [
-        "Ethereum"
-      ],
-      "sourceType": "third_party",
-      "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/cap",
-      "officialUrl": "https://cap.app/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "cap",
-      "officialHost": "cap.app",
-      "officialProfiles": {
-        "website": "https://cap.app/",
-        "x": "https://x.com/CapApp"
-      },
-      "clueCapital": false,
-      "description": "Lending 协议，TVL 约 $118M。"
-    },
-    {
       "slug": "clearstar",
       "name": "Clearstar",
-      "tagline": "Risk Curators 协议，TVL 约 $117M。",
+      "tagline": "Risk Curators 协议，TVL 约 $115M。",
       "status": "potential",
       "categoryText": "Risk Curators",
       "chains": [
@@ -2823,7 +2753,7 @@
       "sourceName": "DefiLlama",
       "sourceUrl": "https://defillama.com/protocol/Clearstar",
       "officialUrl": "https://clearstar.xyz/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
       "rawTitle": "Clearstar",
       "officialHost": "clearstar.xyz",
       "officialProfiles": {
@@ -2831,56 +2761,125 @@
         "x": "https://x.com/ClearstarLabs"
       },
       "clueCapital": false,
-      "description": "Risk Curators 协议，TVL 约 $117M。"
+      "description": "Risk Curators 协议，TVL 约 $115M。"
     },
     {
-      "slug": "aero-slipstream",
-      "name": "Aero Slipstream",
-      "tagline": "Dexs 协议，TVL 约 $116M。",
+      "slug": "tonstakers-lsd",
+      "name": "Tonstakers LSD",
+      "tagline": "Liquid Staking 协议，TVL 约 $112M。",
       "status": "potential",
-      "categoryText": "Dexs",
+      "categoryText": "Liquid Staking",
       "chains": [
-        "Base",
-        "Ethereum",
-        "Arbitrum"
+        "TON"
       ],
       "sourceType": "third_party",
       "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/Aero%20Slipstream",
-      "officialUrl": "https://aero.xyz/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "Aero Slipstream",
-      "officialHost": "aero.xyz",
+      "sourceUrl": "https://defillama.com/protocol/Tonstakers%20LSD",
+      "officialUrl": "https://tonstakers.com/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Tonstakers LSD",
+      "officialHost": "tonstakers.com",
       "officialProfiles": {
-        "website": "https://aero.xyz/",
-        "x": "https://x.com/aeroxyz"
+        "website": "https://tonstakers.com/",
+        "x": "https://x.com/tonstakers"
       },
       "clueCapital": false,
-      "description": "Dexs 协议，TVL 约 $116M。"
+      "description": "Liquid Staking 协议，TVL 约 $112M。"
     },
     {
-      "slug": "fassets",
-      "name": "FAssets",
-      "tagline": "Bridge 协议，TVL 约 $111M。",
+      "slug": "cap",
+      "name": "cap",
+      "tagline": "Lending 协议，TVL 约 $112M。",
+      "status": "potential",
+      "categoryText": "Lending",
+      "chains": [
+        "Ethereum"
+      ],
+      "sourceType": "third_party",
+      "sourceName": "DefiLlama",
+      "sourceUrl": "https://defillama.com/protocol/cap",
+      "officialUrl": "https://cap.app/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "cap",
+      "officialHost": "cap.app",
+      "officialProfiles": {
+        "website": "https://cap.app/",
+        "x": "https://x.com/CapApp"
+      },
+      "clueCapital": false,
+      "description": "Lending 协议，TVL 约 $112M。"
+    },
+    {
+      "slug": "solv-basis-trading",
+      "name": "Solv Basis Trading",
+      "tagline": "Basis Trading 协议，TVL 约 $111M。",
+      "status": "potential",
+      "categoryText": "Basis Trading",
+      "chains": [
+        "Binance",
+        "Arbitrum",
+        "Ethereum"
+      ],
+      "sourceType": "third_party",
+      "sourceName": "DefiLlama",
+      "sourceUrl": "https://defillama.com/protocol/Solv%20Basis%20Trading",
+      "officialUrl": "https://solv.finance/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Solv Basis Trading",
+      "officialHost": "solv.finance",
+      "officialProfiles": {
+        "website": "https://solv.finance/",
+        "x": "https://x.com/SolvProtocol"
+      },
+      "clueCapital": false,
+      "description": "Basis Trading 协议，TVL 约 $111M。"
+    },
+    {
+      "slug": "r25",
+      "name": "R25",
+      "tagline": "RWA 协议，TVL 约 $111M。",
+      "status": "potential",
+      "categoryText": "RWA",
+      "chains": [
+        "Pharos",
+        "Sui"
+      ],
+      "sourceType": "third_party",
+      "sourceName": "DefiLlama",
+      "sourceUrl": "https://defillama.com/protocol/R25",
+      "officialUrl": "https://www.r25.xyz/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "R25",
+      "officialHost": "www.r25.xyz",
+      "officialProfiles": {
+        "website": "https://www.r25.xyz/",
+        "x": "https://x.com/R25Official"
+      },
+      "clueCapital": false,
+      "description": "RWA 协议，TVL 约 $111M。"
+    },
+    {
+      "slug": "nexus-btc",
+      "name": "Nexus BTC",
+      "tagline": "Bridge 协议，TVL 约 $109M。",
       "status": "potential",
       "categoryText": "Bridge",
       "chains": [
-        "Ripple",
-        "Flare"
+        "Bitcoin"
       ],
       "sourceType": "third_party",
       "sourceName": "DefiLlama",
-      "sourceUrl": "https://defillama.com/protocol/FAssets",
-      "officialUrl": "https://fassets.au.cc/",
-      "fetchedAt": "2026-12-14T13:49:18.555Z",
-      "rawTitle": "FAssets",
-      "officialHost": "fassets.au.cc",
+      "sourceUrl": "https://defillama.com/protocol/Nexus%20BTC",
+      "officialUrl": "https://www.bit.com/",
+      "fetchedAt": "2026-12-15T11:00:31.677Z",
+      "rawTitle": "Nexus BTC",
+      "officialHost": "www.bit.com",
       "officialProfiles": {
-        "website": "https://fassets.au.cc/",
-        "x": "https://x.com/FlareNetworks"
+        "website": "https://www.bit.com/",
+        "x": "https://x.com/Matrixport_EN"
       },
       "clueCapital": false,
-      "description": "Bridge 协议，TVL 约 $111M。"
+      "description": "Bridge 协议，TVL 约 $109M。"
     }
   ]
 }
