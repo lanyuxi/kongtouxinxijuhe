@@ -1,7 +1,7 @@
 {
   "_comment": "项目官方 logo 映射（由 scripts/logo/fetch-logos.mjs 生成）。图标文件位于 public/logos/，随仓库发布，前端不依赖任何外部图床。",
-  "updated_at": "2026-12-15T11:00:32.178Z",
-  "total": 221,
+  "updated_at": "2026-12-16T04:59:36.539Z",
+  "total": 222,
   "logos": {
     "aave-horizon-rwa": "logos/aave-horizon-rwa.png",
     "aave-v3": "logos/aave-v3.png",
@@ -110,6 +110,7 @@
     "layerzero": "logos/layerzero.png",
     "layerzero-v2": "logos/layerzero-v2.png",
     "lido": "logos/lido.png",
+    "lighter-llp": "logos/lighter-llp.webp",
     "lightning-network": "logos/lightning-network.png",
     "limitless-prediction-markets": "logos/limitless-prediction-markets.svg",
     "liquid-collective": "logos/liquid-collective.png",
@@ -541,6 +542,7 @@
     "sunswap-v4": "https://www.faviconextractor.com/favicon/sun.io?larger=true",
     "aero-slipstream": "https://icons.llamao.fi/icons/protocols/aero-slipstream",
     "stellar-defi-hub": "https://icons.llamao.fi/icons/protocols/stellar-defi-hub",
-    "tenet": "https://icons.llamao.fi/icons/protocols/tenet"
+    "tenet": "https://icons.llamao.fi/icons/protocols/tenet",
+    "lighter-llp": "https://icons.llamao.fi/icons/protocols/lighter-llp"
   }
 }
