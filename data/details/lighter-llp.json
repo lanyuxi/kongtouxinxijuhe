@@ -26,7 +26,7 @@
       "type": "third_party",
       "name": "DefiLlama",
       "url": "https://defillama.com/protocol/Lighter%20LLP",
-      "fetched_at": "2026-12-18T16:46:35.919Z"
+      "fetched_at": "2026-12-18T20:51:39.771Z"
     }
   ],
   "evidence": [
@@ -259,7 +259,7 @@
     "basis": {
       "method": "source_text",
       "source_url": "https://defillama.com/protocol/Lighter%20LLP",
-      "checked_at": "2026-12-18T16:46:35.919Z",
+      "checked_at": "2026-12-18T20:51:39.771Z",
       "note": "来源未给出可核实的成本金额"
     }
   },
@@ -358,7 +358,7 @@
   ],
   "created_at": "2026-12-16T04:59:36.051Z",
   "discovered_at": "2026-12-16T04:59:36.051Z",
-  "last_checked_at": "2026-12-18T16:46:35.919Z",
+  "last_checked_at": "2026-12-18T20:51:39.771Z",
   "last_changed_at": "2026-12-18T05:00:25.259Z",
   "sourcedDescription": "Derivatives 协议，TVL 约 $115M。",
   "guide_version": "58e132dadbe9d9404fd3adc5fd9f61c7c7a18aec4a3cbcc658c9f9681a45c60e",
