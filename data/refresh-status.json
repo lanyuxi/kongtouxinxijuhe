@@ -1,20 +1,20 @@
 {
   "state": "success",
-  "started_at": "2026-12-19T00:00:05.869Z",
-  "finished_at": "2026-12-19T00:00:08.298Z",
+  "started_at": "2026-12-19T04:55:30.799Z",
+  "finished_at": "2026-12-19T04:55:33.052Z",
   "sources": 3,
   "ok_sources": 1,
-  "updated_at": "2026-12-19T00:00:05.869Z",
+  "updated_at": "2026-12-19T04:55:30.799Z",
   "data_changed": true,
-  "change_summary": "变更 42 个：Aave V3 内容有更新；Babylon Protocol 内容有更新；BitFi Basis 内容有更新",
+  "change_summary": "变更 47 个：Aave V3 内容有更新；Aera V3 内容有更新；Babylon Protocol 内容有更新",
   "change_details": [
     "Aave V3 内容有更新",
+    "Aera V3 内容有更新",
     "Babylon Protocol 内容有更新",
     "BitFi Basis 内容有更新",
-    "Concrete 内容有更新",
-    "Defi Saver Asset Management 内容有更新"
+    "CIAN Yield Layer 内容有更新"
   ],
   "added": 0,
-  "modified": 42,
+  "modified": 47,
   "removed": 0
 }
