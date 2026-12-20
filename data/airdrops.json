@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:53:27.889Z",
+  "updated_at": "2026-12-20T17:40:28.199Z",
   "new_today": 0,
   "projects": [
     {
@@ -30,7 +30,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Aave%20Horizon%20RWA",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -51,7 +51,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Aave%20Horizon%20RWA",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -97,14 +97,14 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-02T02:32:50.846Z"
     },
     {
       "id": "aave-v3",
       "name": "Aave V3",
       "slug": "aave-v3",
-      "tagline": "Lending 协议，TVL 约 $12659M。",
+      "tagline": "Lending 协议，TVL 约 $12582M。",
       "category": "DeFi",
       "chains": [
         "Ethereum",
@@ -131,7 +131,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Aave%20V3",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -152,7 +152,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Aave%20V3",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -198,8 +198,8 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T12:53:29.930Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.439Z"
     },
     {
       "id": "aave-v4",
@@ -231,7 +231,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Aave%20V4",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -252,7 +252,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Aave%20V4",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -298,7 +298,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-02T02:32:50.846Z"
     },
     {
@@ -331,7 +331,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Aera%20V3",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -352,7 +352,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Aera%20V3",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -398,7 +398,7 @@
       "created_at": "2026-10-22T19:59:52.672Z",
       "first_seen_at": "2026-10-22T19:59:52.672Z",
       "discovered_at": "2026-10-22T19:59:52.672Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-20T06:39:28.635Z"
     },
     {
@@ -432,7 +432,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Aero%20Slipstream",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -453,7 +453,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Aero%20Slipstream",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -499,7 +499,7 @@
       "created_at": "2026-12-12T04:12:40.446Z",
       "first_seen_at": "2026-12-12T04:12:40.446Z",
       "discovered_at": "2026-12-12T04:12:40.446Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-14T13:49:18.744Z"
     },
     {
@@ -530,7 +530,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Aster%20USDF",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -551,7 +551,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Aster%20USDF",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -597,7 +597,7 @@
       "created_at": "2026-12-04T19:15:22.812Z",
       "first_seen_at": "2026-12-04T19:15:22.812Z",
       "discovered_at": "2026-12-04T19:15:22.812Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-16T15:54:13.725Z"
     },
     {
@@ -629,7 +629,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Avalon%20Superearn",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -650,7 +650,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Avalon%20Superearn",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -696,14 +696,14 @@
       "created_at": "2026-11-14T23:49:02.094Z",
       "first_seen_at": "2026-11-14T23:49:02.094Z",
       "discovered_at": "2026-11-14T23:49:02.094Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-11-14T23:49:02.094Z"
     },
     {
       "id": "babylon-protocol",
       "name": "Babylon Protocol",
       "slug": "babylon-protocol",
-      "tagline": "Restaking 协议，TVL 约 $190M。",
+      "tagline": "Restaking 协议，TVL 约 $189M。",
       "category": "DeFi",
       "chains": [
         "Bitcoin"
@@ -727,7 +727,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Babylon%20Protocol",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -748,7 +748,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Babylon%20Protocol",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -794,8 +794,8 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T06:39:28.637Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.441Z"
     },
     {
       "id": "bitfi-basis",
@@ -828,7 +828,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/BitFi%20Basis",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -849,7 +849,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/BitFi%20Basis",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -895,7 +895,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-20T06:39:28.638Z"
     },
     {
@@ -926,7 +926,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Bittensor%20dTAO",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -947,7 +947,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Bittensor%20dTAO",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -993,7 +993,7 @@
       "created_at": "2026-09-19T04:02:15.467Z",
       "first_seen_at": "2026-09-19T04:02:15.467Z",
       "discovered_at": "2026-09-19T04:02:15.467Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-02T02:32:50.846Z"
     },
     {
@@ -1026,7 +1026,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/CCIP",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -1047,7 +1047,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/CCIP",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -1093,7 +1093,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-02T02:32:50.846Z"
     },
     {
@@ -1127,7 +1127,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/CIAN%20Yield%20Layer",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -1148,7 +1148,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/CIAN%20Yield%20Layer",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -1194,7 +1194,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-20T12:53:29.934Z"
     },
     {
@@ -1225,7 +1225,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Circle%20Bitcoin",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -1246,7 +1246,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Circle%20Bitcoin",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -1292,7 +1292,7 @@
       "created_at": "2026-11-23T20:11:52.614Z",
       "first_seen_at": "2026-11-23T20:11:52.614Z",
       "discovered_at": "2026-11-23T20:11:52.614Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-11-23T20:11:52.614Z"
     },
     {
@@ -1325,7 +1325,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Compound%20V3",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -1346,7 +1346,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Compound%20V3",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -1392,14 +1392,14 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-02T02:32:50.846Z"
     },
     {
       "id": "concrete",
       "name": "Concrete",
       "slug": "concrete",
-      "tagline": "Onchain Capital Allocator 协议，TVL 约 $905M。",
+      "tagline": "Onchain Capital Allocator 协议，TVL 约 $900M。",
       "category": "DeFi",
       "chains": [
         "Ethereum",
@@ -1427,7 +1427,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Concrete",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         },
         {
           "type": "airdrop_aggregator",
@@ -1454,7 +1454,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Concrete",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "完整来源描述或教程提到资金 / 链上操作，未核实具体金额"
         }
       },
@@ -1550,8 +1550,8 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T12:53:29.935Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.444Z"
     },
     {
       "id": "convex-finance",
@@ -1583,7 +1583,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Convex%20Finance",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -1604,7 +1604,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Convex%20Finance",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -1650,7 +1650,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-02T02:32:50.846Z"
     },
     {
@@ -1681,7 +1681,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Cooler%20Loans",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -1702,7 +1702,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Cooler%20Loans",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -1748,7 +1748,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-02T02:32:50.846Z"
     },
     {
@@ -1779,7 +1779,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Curvance",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -1800,7 +1800,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Curvance",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -1846,7 +1846,7 @@
       "created_at": "2026-11-19T23:55:07.586Z",
       "first_seen_at": "2026-11-19T23:55:07.586Z",
       "discovered_at": "2026-11-19T23:55:07.586Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-11-19T23:55:07.586Z"
     },
     {
@@ -1882,7 +1882,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Curve%20DEX",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -1903,7 +1903,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Curve%20DEX",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -1949,14 +1949,14 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-30T00:48:48.969Z"
     },
     {
       "id": "defi-saver-asset-management",
       "name": "Defi Saver Asset Management",
       "slug": "defi-saver-asset-management",
-      "tagline": "CDP Manager 协议，TVL 约 $429M。",
+      "tagline": "CDP Manager 协议，TVL 约 $427M。",
       "category": "DeFi",
       "chains": [
         "Ethereum",
@@ -1982,7 +1982,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Defi%20Saver%20Asset%20Management",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -2003,7 +2003,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Defi%20Saver%20Asset%20Management",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -2049,8 +2049,8 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T06:39:28.641Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.444Z"
     },
     {
       "id": "derive-v3-options",
@@ -2080,7 +2080,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Derive%20V3%20Options",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -2101,7 +2101,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Derive%20V3%20Options",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -2147,14 +2147,14 @@
       "created_at": "2026-10-15T14:38:19.305Z",
       "first_seen_at": "2026-10-15T14:38:19.305Z",
       "discovered_at": "2026-10-15T14:38:19.305Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-15T14:38:19.305Z"
     },
     {
       "id": "eigencloud",
       "name": "EigenCloud",
       "slug": "eigencloud",
-      "tagline": "Restaking 协议，TVL 约 $3244M。",
+      "tagline": "Restaking 协议，TVL 约 $3222M。",
       "category": "DeFi",
       "chains": [
         "Ethereum"
@@ -2178,7 +2178,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/EigenCloud",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -2199,7 +2199,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/EigenCloud",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -2245,14 +2245,14 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T12:53:29.936Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.445Z"
     },
     {
       "id": "ethena-usde",
       "name": "Ethena USDe",
       "slug": "ethena-usde",
-      "tagline": "Basis Trading 协议，TVL 约 $4808M。",
+      "tagline": "Basis Trading 协议，TVL 约 $4830M。",
       "category": "DeFi",
       "chains": [
         "Ethereum"
@@ -2276,7 +2276,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Ethena%20USDe",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -2297,7 +2297,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Ethena%20USDe",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -2343,8 +2343,8 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T12:53:29.936Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.445Z"
     },
     {
       "id": "ethena-usdtb",
@@ -2375,7 +2375,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Ethena%20USDtb",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -2396,7 +2396,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Ethena%20USDtb",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -2442,7 +2442,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-13T23:55:15.295Z"
     },
     {
@@ -2474,7 +2474,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/EtherFi%20Borrowing%20Market",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -2495,7 +2495,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/EtherFi%20Borrowing%20Market",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -2541,7 +2541,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-02T02:32:50.846Z"
     },
     {
@@ -2573,7 +2573,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/EtherFi%20Cash%20Liquid",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -2594,7 +2594,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/EtherFi%20Cash%20Liquid",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -2640,7 +2640,7 @@
       "created_at": "2026-09-16T01:37:46.776Z",
       "first_seen_at": "2026-09-16T01:37:46.776Z",
       "discovered_at": "2026-09-16T01:37:46.776Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-20T12:53:29.937Z"
     },
     {
@@ -2673,7 +2673,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Euler%20V2",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -2694,7 +2694,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Euler%20V2",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -2740,14 +2740,14 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-09T06:46:14.633Z"
     },
     {
       "id": "falcon-finance",
       "name": "Falcon Finance",
       "slug": "falcon-finance",
-      "tagline": "Basis Trading 协议，TVL 约 $1458M。",
+      "tagline": "Basis Trading 协议，TVL 约 $1457M。",
       "category": "DeFi",
       "chains": [
         "Ethereum"
@@ -2771,7 +2771,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Falcon%20Finance",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -2792,7 +2792,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Falcon%20Finance",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -2838,8 +2838,8 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T12:53:29.937Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.446Z"
     },
     {
       "id": "fassets",
@@ -2870,7 +2870,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/FAssets",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -2891,7 +2891,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/FAssets",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -2937,14 +2937,14 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-02T02:32:50.846Z"
     },
     {
       "id": "figure-markets-exchange",
       "name": "Figure Markets Exchange",
       "slug": "figure-markets-exchange",
-      "tagline": "OTC Marketplace 协议，TVL 约 $163M。",
+      "tagline": "OTC Marketplace 协议，TVL 约 $162M。",
       "category": "NFT",
       "chains": [
         "Provenance"
@@ -2968,7 +2968,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Figure%20Markets%20Exchange",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -2989,7 +2989,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Figure%20Markets%20Exchange",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -3035,8 +3035,8 @@
       "created_at": "2026-11-12T19:13:17.597Z",
       "first_seen_at": "2026-11-12T19:13:17.597Z",
       "discovered_at": "2026-11-12T19:13:17.597Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T06:39:28.644Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.447Z"
     },
     {
       "id": "fluid-dex",
@@ -3069,7 +3069,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Fluid%20DEX",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -3090,7 +3090,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Fluid%20DEX",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -3136,7 +3136,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-11-03T08:08:17.120Z"
     },
     {
@@ -3170,7 +3170,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Fluid%20Lending",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -3191,7 +3191,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Fluid%20Lending",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -3237,14 +3237,14 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-11-26T01:57:18.857Z"
     },
     {
       "id": "fluid-lite",
       "name": "Fluid Lite",
       "slug": "fluid-lite",
-      "tagline": "Yield Aggregator 协议，TVL 约 $136M。",
+      "tagline": "Yield Aggregator 协议，TVL 约 $134M。",
       "category": "DeFi",
       "chains": [
         "Ethereum"
@@ -3268,7 +3268,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Fluid%20Lite",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -3289,7 +3289,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Fluid%20Lite",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -3335,8 +3335,8 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T12:53:29.938Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.447Z"
     },
     {
       "id": "fraxtal",
@@ -3366,7 +3366,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Fraxtal",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -3387,7 +3387,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Fraxtal",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -3433,7 +3433,7 @@
       "created_at": "2026-11-02T18:45:47.033Z",
       "first_seen_at": "2026-11-02T18:45:47.033Z",
       "discovered_at": "2026-11-02T18:45:47.033Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-11-02T18:45:47.033Z"
     },
     {
@@ -3464,7 +3464,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Function%20FBTC",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -3485,7 +3485,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Function%20FBTC",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -3531,14 +3531,14 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-02T02:32:50.846Z"
     },
     {
       "id": "galaxy-curation",
       "name": "Galaxy Curation",
       "slug": "galaxy-curation",
-      "tagline": "Risk Curators 协议，TVL 约 $307M。",
+      "tagline": "Risk Curators 协议，TVL 约 $306M。",
       "category": "Infra",
       "chains": [
         "Arc",
@@ -3565,7 +3565,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Galaxy%20Curation",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -3586,7 +3586,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Galaxy%20Curation",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -3632,14 +3632,14 @@
       "created_at": "2026-11-24T15:21:41.957Z",
       "first_seen_at": "2026-11-24T15:21:41.957Z",
       "discovered_at": "2026-11-24T15:21:41.957Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-19T00:00:08.176Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.448Z"
     },
     {
       "id": "gauntlet",
       "name": "Gauntlet",
       "slug": "gauntlet",
-      "tagline": "Risk Curators 协议，TVL 约 $1297M。",
+      "tagline": "Risk Curators 协议，TVL 约 $1298M。",
       "category": "Infra",
       "chains": [
         "Base",
@@ -3665,7 +3665,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Gauntlet",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -3686,7 +3686,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Gauntlet",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -3732,8 +3732,8 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T06:39:28.645Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.448Z"
     },
     {
       "id": "gmx-evm",
@@ -3765,7 +3765,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/GMX%20EVM",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -3786,7 +3786,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/GMX%20EVM",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -3832,7 +3832,7 @@
       "created_at": "2026-10-16T13:57:10.110Z",
       "first_seen_at": "2026-10-16T13:57:10.110Z",
       "discovered_at": "2026-10-16T13:57:10.110Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-20T06:39:28.646Z"
     },
     {
@@ -3866,7 +3866,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Grove%20Finance",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -3887,7 +3887,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Grove%20Finance",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "完整来源描述或教程提到资金 / 链上操作，未核实具体金额"
         }
       },
@@ -3933,14 +3933,14 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-19T00:00:08.177Z"
     },
     {
       "id": "gtbtc",
       "name": "GTBTC",
       "slug": "gtbtc",
-      "tagline": "Restaked BTC 协议，TVL 约 $160M。",
+      "tagline": "Restaked BTC 协议，TVL 约 $161M。",
       "category": "DeFi",
       "chains": [
         "Bitcoin"
@@ -3965,7 +3965,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/GTBTC",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -3986,7 +3986,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/GTBTC",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "完整来源描述或教程提到资金 / 链上操作，未核实具体金额"
         }
       },
@@ -4032,8 +4032,8 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T12:53:29.939Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.448Z"
     },
     {
       "id": "hive-protocol",
@@ -4063,7 +4063,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Hive%20Protocol",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -4084,7 +4084,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Hive%20Protocol",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -4130,7 +4130,7 @@
       "created_at": "2026-10-21T15:31:48.329Z",
       "first_seen_at": "2026-10-21T15:31:48.329Z",
       "discovered_at": "2026-10-21T15:31:48.329Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-21T15:31:48.329Z"
     },
     {
@@ -4163,7 +4163,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Huma",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -4184,7 +4184,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Huma",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -4230,7 +4230,7 @@
       "created_at": "2026-10-01T15:44:33.862Z",
       "first_seen_at": "2026-10-01T15:44:33.862Z",
       "discovered_at": "2026-10-01T15:44:33.862Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-02T02:32:50.846Z"
     },
     {
@@ -4263,7 +4263,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Hyperithm",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -4284,7 +4284,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Hyperithm",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -4330,7 +4330,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-19T22:21:59.700Z"
     },
     {
@@ -4361,7 +4361,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Hyperliquid%20Earn",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -4382,7 +4382,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Hyperliquid%20Earn",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -4428,7 +4428,7 @@
       "created_at": "2026-10-21T15:31:48.329Z",
       "first_seen_at": "2026-10-21T15:31:48.329Z",
       "discovered_at": "2026-10-21T15:31:48.329Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-21T15:31:48.329Z"
     },
     {
@@ -4459,7 +4459,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Hyperliquid%20HLP",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -4480,7 +4480,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Hyperliquid%20HLP",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -4526,7 +4526,7 @@
       "created_at": "2026-10-24T17:41:49.774Z",
       "first_seen_at": "2026-10-24T17:41:49.774Z",
       "discovered_at": "2026-10-24T17:41:49.774Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-20T01:14:55.677Z"
     },
     {
@@ -4557,7 +4557,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Hyperliquid%20Spot%20Orderbook",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -4578,7 +4578,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Hyperliquid%20Spot%20Orderbook",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -4624,7 +4624,7 @@
       "created_at": "2026-12-05T01:56:14.528Z",
       "first_seen_at": "2026-12-05T01:56:14.528Z",
       "discovered_at": "2026-12-05T01:56:14.528Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-05T01:56:14.528Z"
     },
     {
@@ -4655,7 +4655,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Jupiter%20Lend",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -4676,7 +4676,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Jupiter%20Lend",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -4722,7 +4722,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-02T02:32:50.846Z"
     },
     {
@@ -4753,7 +4753,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Jupiter%20Perpetual%20Exchange",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -4774,7 +4774,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Jupiter%20Perpetual%20Exchange",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -4820,7 +4820,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-20T12:53:29.940Z"
     },
     {
@@ -4851,7 +4851,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/JustCryptos",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -4872,7 +4872,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/JustCryptos",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -4918,14 +4918,14 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-02T02:32:50.846Z"
     },
     {
       "id": "justlend-strx",
       "name": "JustLend sTRX",
       "slug": "justlend-strx",
-      "tagline": "Liquid Staking 协议，TVL 约 $2794M。",
+      "tagline": "Liquid Staking 协议，TVL 约 $2776M。",
       "category": "DeFi",
       "chains": [
         "Tron"
@@ -4949,7 +4949,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/JustLend%20sTRX",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -4970,7 +4970,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/JustLend%20sTRX",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -5016,8 +5016,8 @@
       "created_at": "2026-10-01T15:44:33.862Z",
       "first_seen_at": "2026-10-01T15:44:33.862Z",
       "discovered_at": "2026-10-01T15:44:33.862Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T12:53:29.940Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.450Z"
     },
     {
       "id": "justlend-v1",
@@ -5047,7 +5047,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/JustLend%20V1",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -5068,7 +5068,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/JustLend%20V1",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -5114,7 +5114,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-02T02:32:50.846Z"
     },
     {
@@ -5145,7 +5145,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Kamino%20Lend",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -5166,7 +5166,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Kamino%20Lend",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -5212,14 +5212,14 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-02T02:32:50.846Z"
     },
     {
       "id": "kelp",
       "name": "Kelp",
       "slug": "kelp",
-      "tagline": "Liquid Restaking 协议，TVL 约 $435M。",
+      "tagline": "Liquid Restaking 协议，TVL 约 $431M。",
       "category": "DeFi",
       "chains": [
         "Ethereum"
@@ -5243,7 +5243,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Kelp",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -5264,7 +5264,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Kelp",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -5310,14 +5310,14 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T12:53:29.940Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.450Z"
     },
     {
       "id": "kinetiq-khype",
       "name": "Kinetiq kHYPE",
       "slug": "kinetiq-khype",
-      "tagline": "Liquid Staking 协议，TVL 约 $580M。",
+      "tagline": "Liquid Staking 协议，TVL 约 $577M。",
       "category": "DeFi",
       "chains": [
         "Hyperliquid L1"
@@ -5341,7 +5341,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Kinetiq%20kHYPE",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -5362,7 +5362,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Kinetiq%20kHYPE",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -5408,14 +5408,14 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T12:53:29.940Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.451Z"
     },
     {
       "id": "kpk",
       "name": "KPK",
       "slug": "kpk",
-      "tagline": "Risk Curators 协议，TVL 约 $204M。",
+      "tagline": "Risk Curators 协议，TVL 约 $203M。",
       "category": "Infra",
       "chains": [
         "Ethereum",
@@ -5443,7 +5443,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/KPK",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -5464,7 +5464,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/KPK",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -5510,8 +5510,8 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-19T22:21:59.702Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.451Z"
     },
     {
       "id": "lagoon",
@@ -5543,7 +5543,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Lagoon",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -5564,7 +5564,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Lagoon",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -5610,7 +5610,7 @@
       "created_at": "2026-11-14T19:55:29.785Z",
       "first_seen_at": "2026-11-14T19:55:29.785Z",
       "discovered_at": "2026-11-14T19:55:29.785Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-19T04:55:32.941Z"
     },
     {
@@ -5647,7 +5647,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/LayerZero%20V2",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -5668,7 +5668,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/LayerZero%20V2",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -5714,7 +5714,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-06T00:52:02.278Z"
     },
     {
@@ -5745,7 +5745,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Lighter%20LLP",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -5766,7 +5766,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Lighter%20LLP",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -5812,7 +5812,7 @@
       "created_at": "2026-12-16T04:59:36.051Z",
       "first_seen_at": "2026-12-16T04:59:36.051Z",
       "discovered_at": "2026-12-16T04:59:36.051Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-18T05:00:25.259Z"
     },
     {
@@ -5841,7 +5841,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Lightning%20Network",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -5862,7 +5862,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Lightning%20Network",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -5908,14 +5908,14 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-02T02:32:50.846Z"
     },
     {
       "id": "liquid-collective",
       "name": "Liquid Collective",
       "slug": "liquid-collective",
-      "tagline": "Liquid Staking 协议，TVL 约 $429M。",
+      "tagline": "Liquid Staking 协议，TVL 约 $426M。",
       "category": "DeFi",
       "chains": [
         "Ethereum"
@@ -5939,7 +5939,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Liquid%20Collective",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -5960,7 +5960,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Liquid%20Collective",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -6006,8 +6006,8 @@
       "created_at": "2026-09-16T01:37:46.776Z",
       "first_seen_at": "2026-09-16T01:37:46.776Z",
       "discovered_at": "2026-09-16T01:37:46.776Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T12:53:29.942Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.452Z"
     },
     {
       "id": "lista-lending",
@@ -6039,7 +6039,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Lista%20Lending",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -6060,7 +6060,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Lista%20Lending",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -6106,7 +6106,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-11-18T10:23:43.460Z"
     },
     {
@@ -6139,7 +6139,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Lombard%20LBTC",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -6160,7 +6160,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Lombard%20LBTC",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "完整来源描述或教程提到资金 / 链上操作，未核实具体金额"
         }
       },
@@ -6206,7 +6206,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-20T12:53:29.942Z"
     },
     {
@@ -6237,7 +6237,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Lorenzo%20enzoBTC",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -6258,7 +6258,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Lorenzo%20enzoBTC",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -6304,14 +6304,14 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-02T02:32:50.846Z"
     },
     {
       "id": "m0",
       "name": "M0",
       "slug": "m0",
-      "tagline": "Stablecoin Issuer 协议，TVL 约 $292M。",
+      "tagline": "Stablecoin Issuer 协议，TVL 约 $293M。",
       "category": "DeFi",
       "chains": [
         "Ethereum"
@@ -6335,7 +6335,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/M0",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -6356,7 +6356,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/M0",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -6402,8 +6402,8 @@
       "created_at": "2026-10-07T16:19:36.787Z",
       "first_seen_at": "2026-10-07T16:19:36.787Z",
       "discovered_at": "2026-10-07T16:19:36.787Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T01:14:55.680Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.452Z"
     },
     {
       "id": "maple",
@@ -6436,7 +6436,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Maple",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -6457,7 +6457,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Maple",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -6503,14 +6503,14 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-27T22:07:08.143Z"
     },
     {
       "id": "marinade-native",
       "name": "Marinade Native",
       "slug": "marinade-native",
-      "tagline": "Staking Pool 协议，TVL 约 $147M。",
+      "tagline": "Staking Pool 协议，TVL 约 $148M。",
       "category": "DeFi",
       "chains": [
         "Solana"
@@ -6534,7 +6534,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Marinade%20Native",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -6555,7 +6555,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Marinade%20Native",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -6601,14 +6601,14 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T12:53:29.942Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.453Z"
     },
     {
       "id": "mellow-core",
       "name": "Mellow Core",
       "slug": "mellow-core",
-      "tagline": "Onchain Capital Allocator 协议，TVL 约 $172M。",
+      "tagline": "Onchain Capital Allocator 协议，TVL 约 $171M。",
       "category": "DeFi",
       "chains": [
         "Ethereum",
@@ -6636,7 +6636,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Mellow%20Core",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -6657,7 +6657,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Mellow%20Core",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "完整来源描述或教程提到资金 / 链上操作，未核实具体金额"
         }
       },
@@ -6703,8 +6703,8 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T12:53:29.942Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.453Z"
     },
     {
       "id": "merlins-seal",
@@ -6737,7 +6737,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Merlins%20Seal",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -6758,7 +6758,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Merlins%20Seal",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -6804,14 +6804,112 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-02T02:32:50.846Z"
+    },
+    {
+      "id": "meteora-dlmm",
+      "name": "Meteora DLMM",
+      "slug": "meteora-dlmm",
+      "tagline": "Dexs 协议，TVL 约 $109M。",
+      "category": "DeFi",
+      "chains": [
+        "Solana"
+      ],
+      "status": "potential",
+      "official": {
+        "website": "https://app.meteora.ag/",
+        "x": "https://x.com/MeteoraAG"
+      },
+      "meta": {},
+      "tasks": [
+        "核对活动公告",
+        "核对资格与期限"
+      ],
+      "requirements": [
+        "钱包",
+        "X 账号"
+      ],
+      "sources": [
+        {
+          "type": "third_party",
+          "name": "DefiLlama",
+          "url": "https://defillama.com/protocol/Meteora%20DLMM",
+          "fetched_at": "2026-12-20T17:40:30.264Z"
+        }
+      ],
+      "scores": {
+        "authenticity": 18,
+        "value": 37,
+        "risk": "medium",
+        "grade": "D"
+      },
+      "cost": {
+        "capital_min_usd": null,
+        "capital_max_usd": null,
+        "gas_estimate_usd": null,
+        "time_minutes": 0,
+        "long_term": false,
+        "summary": "本金要求待核实。手续费待核实。信息不完整，暂不判断为新手友好。",
+        "capital_required": false,
+        "gas_required": false,
+        "basis": {
+          "method": "source_text",
+          "source_url": "https://defillama.com/protocol/Meteora%20DLMM",
+          "checked_at": "2026-12-20T17:40:30.264Z",
+          "note": "来源未给出可核实的成本金额"
+        }
+      },
+      "recommendation": {
+        "grade": "D",
+        "action": "observe",
+        "summary": "活动、成本或步骤要求尚未核实，暂不建议投入资金，请先核对来源。"
+      },
+      "guide": [
+        {
+          "id": "5ba33072dd4c8c510342c239dd80f7f0fa252cf23c901e450bf6d96a41f17fec",
+          "step": 1,
+          "title": "核对项目与活动公告",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        },
+        {
+          "id": "947014ad20b7dbe6c52e8fbcc78587869f0bbd7e2db8d1740a9136e781f512af",
+          "step": 2,
+          "title": "核对资格、期限与成本",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        },
+        {
+          "id": "403f336fb4dbbb46551301c9450d1e2e102768f26194df9207a386d6a19f725f",
+          "step": 3,
+          "title": "查找并核对活动教程",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        }
+      ],
+      "guide_source": "template",
+      "guide_version": "f35b88ae3fb1aae36fe22adb2f277a7ce11d60e2f74dfa359c7c256339af4bfe",
+      "created_at": "2026-12-05T01:56:14.528Z",
+      "first_seen_at": "2026-12-05T01:56:14.528Z",
+      "discovered_at": "2026-12-05T01:56:14.528Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-05T01:56:14.528Z"
     },
     {
       "id": "meth-protocol",
       "name": "mETH Protocol",
       "slug": "meth-protocol",
-      "tagline": "Liquid Staking 协议，TVL 约 $346M。",
+      "tagline": "Liquid Staking 协议，TVL 约 $344M。",
       "category": "DeFi",
       "chains": [
         "Ethereum"
@@ -6835,7 +6933,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/mETH%20Protocol",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -6856,7 +6954,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/mETH%20Protocol",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -6902,8 +7000,8 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T06:39:28.652Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.453Z"
     },
     {
       "id": "morpho-blue",
@@ -6935,7 +7033,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Morpho%20Blue",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -6956,7 +7054,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Morpho%20Blue",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -7002,7 +7100,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-11-18T10:23:43.462Z"
     },
     {
@@ -7035,7 +7133,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Morpho%20Midnight",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -7056,7 +7154,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Morpho%20Midnight",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -7102,7 +7200,7 @@
       "created_at": "2026-11-05T22:53:08.918Z",
       "first_seen_at": "2026-11-05T22:53:08.918Z",
       "discovered_at": "2026-11-05T22:53:08.918Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-15T11:00:31.876Z"
     },
     {
@@ -7137,7 +7235,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/NEAR%20Intents",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -7158,7 +7256,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/NEAR%20Intents",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -7204,14 +7302,14 @@
       "created_at": "2026-09-22T11:51:43.153Z",
       "first_seen_at": "2026-09-22T11:51:43.153Z",
       "discovered_at": "2026-09-22T11:51:43.153Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-28T19:26:33.266Z"
     },
     {
       "id": "nonce-capital",
       "name": "Nonce Capital",
       "slug": "nonce-capital",
-      "tagline": "Risk Curators 协议，TVL 约 $449M。",
+      "tagline": "Risk Curators 协议，TVL 约 $447M。",
       "category": "Infra",
       "chains": [
         "Ethereum",
@@ -7236,7 +7334,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Nonce%20Capital",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -7257,7 +7355,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Nonce%20Capital",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -7303,14 +7401,14 @@
       "created_at": "2026-10-01T15:44:33.862Z",
       "first_seen_at": "2026-10-01T15:44:33.862Z",
       "discovered_at": "2026-10-01T15:44:33.862Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T12:53:29.944Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.455Z"
     },
     {
       "id": "obol",
       "name": "Obol",
       "slug": "obol",
-      "tagline": "Staking Pool 协议，TVL 约 $1113M。",
+      "tagline": "Staking Pool 协议，TVL 约 $1106M。",
       "category": "DeFi",
       "chains": [
         "Ethereum"
@@ -7334,7 +7432,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Obol",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -7355,7 +7453,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Obol",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -7401,8 +7499,8 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T12:53:29.945Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.456Z"
     },
     {
       "id": "orca-dex",
@@ -7433,7 +7531,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Orca%20DEX",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -7454,7 +7552,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Orca%20DEX",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -7500,7 +7598,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-02T02:32:50.846Z"
     },
     {
@@ -7534,7 +7632,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/PancakeSwap%20AMM",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -7555,7 +7653,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/PancakeSwap%20AMM",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -7601,7 +7699,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-11-21T18:14:33.928Z"
     },
     {
@@ -7634,7 +7732,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/PancakeSwap%20AMM%20V3",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -7655,7 +7753,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/PancakeSwap%20AMM%20V3",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -7701,7 +7799,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-02T02:32:50.846Z"
     },
     {
@@ -7735,7 +7833,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Pendle%20V2",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -7756,7 +7854,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Pendle%20V2",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -7802,14 +7900,14 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-27T06:09:33.287Z"
     },
     {
       "id": "pinksale",
       "name": "PinkSale",
       "slug": "pinksale",
-      "tagline": "Launchpad 协议，TVL 约 $111M。",
+      "tagline": "Launchpad 协议，TVL 约 $113M。",
       "category": "Other",
       "chains": [
         "Binance",
@@ -7835,7 +7933,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/PinkSale",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -7856,7 +7954,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/PinkSale",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -7902,14 +8000,14 @@
       "created_at": "2026-12-04T19:15:22.812Z",
       "first_seen_at": "2026-12-04T19:15:22.812Z",
       "discovered_at": "2026-12-04T19:15:22.812Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T12:53:29.946Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.457Z"
     },
     {
       "id": "polymarket-international",
       "name": "Polymarket International",
       "slug": "polymarket-international",
-      "tagline": "Prediction Market 协议，TVL 约 $292M。",
+      "tagline": "Prediction Market 协议，TVL 约 $289M。",
       "category": "DeFi",
       "chains": [
         "Polygon"
@@ -7933,7 +8031,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Polymarket%20International",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -7954,7 +8052,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Polymarket%20International",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -8000,8 +8098,8 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T12:53:29.946Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.457Z"
     },
     {
       "id": "portal",
@@ -8034,7 +8132,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Portal",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -8055,7 +8153,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Portal",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -8101,7 +8199,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-04T20:10:30.121Z"
     },
     {
@@ -8132,7 +8230,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/PumpSwap",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -8153,7 +8251,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/PumpSwap",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -8199,7 +8297,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-02T02:32:50.846Z"
     },
     {
@@ -8230,7 +8328,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Raydium%20AMM",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -8251,7 +8349,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Raydium%20AMM",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -8297,7 +8395,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-02T02:32:50.846Z"
     },
     {
@@ -8330,7 +8428,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Re",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -8351,7 +8449,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Re",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -8397,7 +8495,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-02T02:32:50.846Z"
     },
     {
@@ -8432,7 +8530,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/RockawayX",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -8453,7 +8551,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/RockawayX",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -8499,14 +8597,14 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-20T12:53:29.947Z"
     },
     {
       "id": "rocket-pool",
       "name": "Rocket Pool",
       "slug": "rocket-pool",
-      "tagline": "Liquid Staking 协议，TVL 约 $734M。",
+      "tagline": "Liquid Staking 协议，TVL 约 $727M。",
       "category": "DeFi",
       "chains": [
         "Ethereum"
@@ -8530,7 +8628,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Rocket%20Pool",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -8551,7 +8649,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Rocket%20Pool",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -8597,14 +8695,14 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T12:53:29.947Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.459Z"
     },
     {
       "id": "sanctum-validator-lsts",
       "name": "Sanctum Validator LSTs",
       "slug": "sanctum-validator-lsts",
-      "tagline": "Liquid Staking 协议，TVL 约 $771M。",
+      "tagline": "Liquid Staking 协议，TVL 约 $773M。",
       "category": "DeFi",
       "chains": [
         "Solana"
@@ -8628,7 +8726,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Sanctum%20Validator%20LSTs",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -8649,7 +8747,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Sanctum%20Validator%20LSTs",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -8695,8 +8793,8 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T12:53:29.947Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.459Z"
     },
     {
       "id": "saturn",
@@ -8729,7 +8827,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Saturn",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -8750,7 +8848,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Saturn",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -8796,14 +8894,14 @@
       "created_at": "2026-11-13T00:34:17.553Z",
       "first_seen_at": "2026-11-13T00:34:17.553Z",
       "discovered_at": "2026-11-13T00:34:17.553Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-20T12:53:29.948Z"
     },
     {
       "id": "sentora-curator",
       "name": "Sentora Curator",
       "slug": "sentora-curator",
-      "tagline": "Risk Curators 协议，TVL 约 $2606M。",
+      "tagline": "Risk Curators 协议，TVL 约 $2610M。",
       "category": "Infra",
       "chains": [
         "Ethereum",
@@ -8829,7 +8927,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Sentora%20Curator",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -8850,7 +8948,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Sentora%20Curator",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -8896,8 +8994,8 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T12:53:29.948Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.459Z"
     },
     {
       "id": "sky-lending",
@@ -8927,7 +9025,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Sky%20Lending",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -8948,7 +9046,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Sky%20Lending",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -8994,7 +9092,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-02T02:32:50.846Z"
     },
     {
@@ -9032,7 +9130,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Solstice",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -9099,7 +9197,7 @@
       "created_at": "2026-09-12T06:08:39.056Z",
       "first_seen_at": "2026-09-12T06:08:39.056Z",
       "discovered_at": "2026-09-12T06:08:39.056Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-09T02:27:16.458Z"
     },
     {
@@ -9133,7 +9231,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Solv%20Basis%20Trading",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -9154,7 +9252,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Solv%20Basis%20Trading",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -9200,7 +9298,7 @@
       "created_at": "2026-09-16T01:15:52.637Z",
       "first_seen_at": "2026-09-16T01:15:52.637Z",
       "discovered_at": "2026-09-16T01:15:52.637Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-20T01:14:55.686Z"
     },
     {
@@ -9234,7 +9332,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/SolvBTC",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -9255,7 +9353,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/SolvBTC",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -9301,7 +9399,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-09T00:40:06.889Z"
     },
     {
@@ -9336,7 +9434,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Spark%20Liquidity%20Layer",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -9357,7 +9455,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Spark%20Liquidity%20Layer",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "完整来源描述或教程提到资金 / 链上操作，未核实具体金额"
         }
       },
@@ -9403,7 +9501,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-20T12:53:29.948Z"
     },
     {
@@ -9437,7 +9535,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Spark%20Savings",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -9458,7 +9556,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Spark%20Savings",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -9504,7 +9602,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-14T09:45:11.893Z"
     },
     {
@@ -9536,7 +9634,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/SparkLend",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -9557,7 +9655,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/SparkLend",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -9603,14 +9701,14 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-02T02:32:50.846Z"
     },
     {
       "id": "ssv-network",
       "name": "SSV Network",
       "slug": "ssv-network",
-      "tagline": "Staking Pool 协议，TVL 约 $8241M。",
+      "tagline": "Staking Pool 协议，TVL 约 $8120M。",
       "category": "DeFi",
       "chains": [
         "Ethereum"
@@ -9634,7 +9732,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/SSV%20Network",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -9655,7 +9753,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/SSV%20Network",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -9701,14 +9799,14 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T12:53:29.949Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.460Z"
     },
     {
       "id": "stakewise-v3",
       "name": "StakeWise V3",
       "slug": "stakewise-v3",
-      "tagline": "Liquid Staking 协议，TVL 约 $543M。",
+      "tagline": "Liquid Staking 协议，TVL 约 $539M。",
       "category": "DeFi",
       "chains": [
         "Ethereum",
@@ -9733,7 +9831,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/StakeWise%20V3",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -9754,7 +9852,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/StakeWise%20V3",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -9800,14 +9898,14 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T06:39:28.660Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.461Z"
     },
     {
       "id": "steakhouse-financial",
       "name": "Steakhouse Financial",
       "slug": "steakhouse-financial",
-      "tagline": "Risk Curators 协议，TVL 约 $2224M。",
+      "tagline": "Risk Curators 协议，TVL 约 $2225M。",
       "category": "Infra",
       "chains": [
         "Base",
@@ -9833,7 +9931,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Steakhouse%20Financial",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -9854,7 +9952,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Steakhouse%20Financial",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -9900,8 +9998,8 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T12:53:29.949Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.461Z"
     },
     {
       "id": "stellar-defi-hub",
@@ -9931,7 +10029,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Stellar%20DeFi%20Hub",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -9952,7 +10050,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Stellar%20DeFi%20Hub",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -9998,7 +10096,7 @@
       "created_at": "2026-12-12T04:12:40.446Z",
       "first_seen_at": "2026-12-12T04:12:40.446Z",
       "discovered_at": "2026-12-12T04:12:40.446Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-12T04:12:40.446Z"
     },
     {
@@ -10029,7 +10127,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/stHYPE",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -10050,7 +10148,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/stHYPE",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -10096,7 +10194,7 @@
       "created_at": "2026-10-26T21:48:12.035Z",
       "first_seen_at": "2026-10-26T21:48:12.035Z",
       "discovered_at": "2026-10-26T21:48:12.035Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-20T06:39:28.661Z"
     },
     {
@@ -10127,7 +10225,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/SUNSwap%20V2",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -10148,7 +10246,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/SUNSwap%20V2",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -10194,7 +10292,7 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-02T02:32:50.846Z"
     },
     {
@@ -10225,7 +10323,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/SunSwap%20V4",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -10246,7 +10344,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/SunSwap%20V4",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -10292,14 +10390,14 @@
       "created_at": "2026-12-05T18:53:59.989Z",
       "first_seen_at": "2026-12-05T18:53:59.989Z",
       "discovered_at": "2026-12-05T18:53:59.989Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-05T18:53:59.989Z"
     },
     {
       "id": "symbiotic",
       "name": "Symbiotic",
       "slug": "symbiotic",
-      "tagline": "Collateral Markets 协议，TVL 约 $187M。",
+      "tagline": "Collateral Markets 协议，TVL 约 $189M。",
       "category": "DeFi",
       "chains": [
         "Ethereum"
@@ -10323,7 +10421,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Symbiotic",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -10344,7 +10442,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Symbiotic",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -10390,14 +10488,14 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T12:53:29.950Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.462Z"
     },
     {
       "id": "tbtc",
       "name": "tBTC",
       "slug": "tbtc",
-      "tagline": "Decentralized BTC 协议，TVL 约 $130M。",
+      "tagline": "Decentralized BTC 协议，TVL 约 $131M。",
       "category": "DeFi",
       "chains": [
         "Bitcoin",
@@ -10422,7 +10520,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/tBTC",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -10443,7 +10541,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/tBTC",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -10489,8 +10587,8 @@
       "created_at": "2026-09-12T06:08:55.635Z",
       "first_seen_at": "2026-09-12T06:08:55.635Z",
       "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T12:53:29.950Z"
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.462Z"
     },
     {
       "id": "tenet",
@@ -10520,7 +10618,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/TENET",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -10541,7 +10639,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/TENET",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -10587,7 +10685,7 @@
       "created_at": "2026-12-12T04:12:40.446Z",
       "first_seen_at": "2026-12-12T04:12:40.446Z",
       "discovered_at": "2026-12-12T04:12:40.446Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-12T04:12:40.446Z"
     },
     {
@@ -10618,7 +10716,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Theo%20Network%20thUSD",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -10639,7 +10737,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Theo%20Network%20thUSD",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -10685,7 +10783,7 @@
       "created_at": "2026-11-20T22:37:37.400Z",
       "first_seen_at": "2026-11-20T22:37:37.400Z",
       "discovered_at": "2026-11-20T22:37:37.400Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-11-20T22:37:37.400Z"
     },
     {
@@ -10716,7 +10814,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Tonstakers%20LSD",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -10737,7 +10835,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Tonstakers%20LSD",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -10783,7 +10881,7 @@
       "created_at": "2026-10-13T20:37:13.753Z",
       "first_seen_at": "2026-10-13T20:37:13.753Z",
       "discovered_at": "2026-10-13T20:37:13.753Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-12-20T12:53:29.951Z"
     },
     {
@@ -10816,7 +10914,7 @@
           "type": "third_party",
           "name": "DefiLlama",
           "url": "https://defillama.com/protocol/Tornado%20Cash",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
+          "fetched_at": "2026-12-20T17:40:30.264Z"
         }
       ],
       "scores": {
@@ -10837,7 +10935,7 @@
         "basis": {
           "method": "source_text",
           "source_url": "https://defillama.com/protocol/Tornado%20Cash",
-          "checked_at": "2026-12-20T12:53:29.792Z",
+          "checked_at": "2026-12-20T17:40:30.264Z",
           "note": "来源未给出可核实的成本金额"
         }
       },
@@ -10883,8 +10981,1014 @@
       "created_at": "2026-10-01T15:44:33.862Z",
       "first_seen_at": "2026-10-01T15:44:33.862Z",
       "discovered_at": "2026-10-01T15:44:33.862Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
       "last_changed_at": "2026-10-02T02:32:50.846Z"
+    },
+    {
+      "id": "uniswap-v2",
+      "name": "Uniswap V2",
+      "slug": "uniswap-v2",
+      "tagline": "Dexs 协议，TVL 约 $986M。",
+      "category": "DeFi",
+      "chains": [
+        "Ethereum",
+        "Base",
+        "Polygon"
+      ],
+      "status": "potential",
+      "official": {
+        "website": "https://app.uniswap.org/",
+        "x": "https://x.com/Uniswap"
+      },
+      "meta": {},
+      "tasks": [
+        "核对活动公告",
+        "核对资格与期限"
+      ],
+      "requirements": [
+        "钱包",
+        "X 账号"
+      ],
+      "sources": [
+        {
+          "type": "third_party",
+          "name": "DefiLlama",
+          "url": "https://defillama.com/protocol/Uniswap%20V2",
+          "fetched_at": "2026-12-20T17:40:30.264Z"
+        }
+      ],
+      "scores": {
+        "authenticity": 21,
+        "value": 40,
+        "risk": "medium",
+        "grade": "D"
+      },
+      "cost": {
+        "capital_min_usd": null,
+        "capital_max_usd": null,
+        "gas_estimate_usd": null,
+        "time_minutes": 0,
+        "long_term": false,
+        "summary": "本金要求待核实。手续费待核实。信息不完整，暂不判断为新手友好。",
+        "capital_required": false,
+        "gas_required": false,
+        "basis": {
+          "method": "source_text",
+          "source_url": "https://defillama.com/protocol/Uniswap%20V2",
+          "checked_at": "2026-12-20T17:40:30.264Z",
+          "note": "来源未给出可核实的成本金额"
+        }
+      },
+      "recommendation": {
+        "grade": "D",
+        "action": "observe",
+        "summary": "活动、成本或步骤要求尚未核实，暂不建议投入资金，请先核对来源。"
+      },
+      "guide": [
+        {
+          "id": "d3229bdf70c7251ad100342b602b4e4773d7a9e697db6e15d353cbd9d000aeba",
+          "step": 1,
+          "title": "核对项目与活动公告",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        },
+        {
+          "id": "579e5ca379a8bbda0520fea7c9b018676d5515f4f2fe31d0237483e438e419d9",
+          "step": 2,
+          "title": "核对资格、期限与成本",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        },
+        {
+          "id": "31f600e6edbbd8c79221ff929cc2e464d3f734d33a36b310186786b402a2956c",
+          "step": 3,
+          "title": "查找并核对活动教程",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        }
+      ],
+      "guide_source": "template",
+      "guide_version": "289d2995c209cca7756a944d66eb2b3bc86ce596667c388186f5e100171973ea",
+      "created_at": "2026-09-12T06:08:55.635Z",
+      "first_seen_at": "2026-09-12T06:08:55.635Z",
+      "discovered_at": "2026-09-12T06:08:55.635Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-10-02T02:32:50.846Z"
+    },
+    {
+      "id": "uniswap-v3",
+      "name": "Uniswap V3",
+      "slug": "uniswap-v3",
+      "tagline": "Dexs 协议，TVL 约 $1589M。",
+      "category": "DeFi",
+      "chains": [
+        "Ethereum",
+        "Base",
+        "Arbitrum"
+      ],
+      "status": "potential",
+      "official": {
+        "website": "https://app.uniswap.org/",
+        "x": "https://x.com/Uniswap"
+      },
+      "meta": {},
+      "tasks": [
+        "核对活动公告",
+        "核对资格与期限"
+      ],
+      "requirements": [
+        "钱包",
+        "X 账号"
+      ],
+      "sources": [
+        {
+          "type": "third_party",
+          "name": "DefiLlama",
+          "url": "https://defillama.com/protocol/Uniswap%20V3",
+          "fetched_at": "2026-12-20T17:40:30.264Z"
+        }
+      ],
+      "scores": {
+        "authenticity": 24,
+        "value": 40,
+        "risk": "medium",
+        "grade": "D"
+      },
+      "cost": {
+        "capital_min_usd": null,
+        "capital_max_usd": null,
+        "gas_estimate_usd": null,
+        "time_minutes": 0,
+        "long_term": false,
+        "summary": "本金要求待核实。手续费待核实。信息不完整，暂不判断为新手友好。",
+        "capital_required": false,
+        "gas_required": false,
+        "basis": {
+          "method": "source_text",
+          "source_url": "https://defillama.com/protocol/Uniswap%20V3",
+          "checked_at": "2026-12-20T17:40:30.264Z",
+          "note": "来源未给出可核实的成本金额"
+        }
+      },
+      "recommendation": {
+        "grade": "D",
+        "action": "observe",
+        "summary": "活动、成本或步骤要求尚未核实，暂不建议投入资金，请先核对来源。"
+      },
+      "guide": [
+        {
+          "id": "d3229bdf70c7251ad100342b602b4e4773d7a9e697db6e15d353cbd9d000aeba",
+          "step": 1,
+          "title": "核对项目与活动公告",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        },
+        {
+          "id": "579e5ca379a8bbda0520fea7c9b018676d5515f4f2fe31d0237483e438e419d9",
+          "step": 2,
+          "title": "核对资格、期限与成本",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        },
+        {
+          "id": "31f600e6edbbd8c79221ff929cc2e464d3f734d33a36b310186786b402a2956c",
+          "step": 3,
+          "title": "查找并核对活动教程",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        }
+      ],
+      "guide_source": "template",
+      "guide_version": "289d2995c209cca7756a944d66eb2b3bc86ce596667c388186f5e100171973ea",
+      "created_at": "2026-09-12T06:08:55.635Z",
+      "first_seen_at": "2026-09-12T06:08:55.635Z",
+      "discovered_at": "2026-09-12T06:08:55.635Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-10-02T02:32:50.846Z"
+    },
+    {
+      "id": "uniswap-v4",
+      "name": "Uniswap V4",
+      "slug": "uniswap-v4",
+      "tagline": "Dexs 协议，TVL 约 $1097M。",
+      "category": "DeFi",
+      "chains": [
+        "Ethereum",
+        "Robinhood Chain",
+        "Binance",
+        "Arc",
+        "Base"
+      ],
+      "status": "potential",
+      "official": {
+        "website": "https://app.uniswap.org/",
+        "x": "https://x.com/Uniswap"
+      },
+      "meta": {},
+      "tasks": [
+        "核对活动公告",
+        "核对资格与期限"
+      ],
+      "requirements": [
+        "钱包",
+        "X 账号"
+      ],
+      "sources": [
+        {
+          "type": "third_party",
+          "name": "DefiLlama",
+          "url": "https://defillama.com/protocol/Uniswap%20V4",
+          "fetched_at": "2026-12-20T17:40:30.264Z"
+        }
+      ],
+      "scores": {
+        "authenticity": 24,
+        "value": 40,
+        "risk": "medium",
+        "grade": "D"
+      },
+      "cost": {
+        "capital_min_usd": null,
+        "capital_max_usd": null,
+        "gas_estimate_usd": null,
+        "time_minutes": 0,
+        "long_term": false,
+        "summary": "本金要求待核实。手续费待核实。信息不完整，暂不判断为新手友好。",
+        "capital_required": false,
+        "gas_required": false,
+        "basis": {
+          "method": "source_text",
+          "source_url": "https://defillama.com/protocol/Uniswap%20V4",
+          "checked_at": "2026-12-20T17:40:30.264Z",
+          "note": "来源未给出可核实的成本金额"
+        }
+      },
+      "recommendation": {
+        "grade": "D",
+        "action": "observe",
+        "summary": "活动、成本或步骤要求尚未核实，暂不建议投入资金，请先核对来源。"
+      },
+      "guide": [
+        {
+          "id": "d3229bdf70c7251ad100342b602b4e4773d7a9e697db6e15d353cbd9d000aeba",
+          "step": 1,
+          "title": "核对项目与活动公告",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        },
+        {
+          "id": "579e5ca379a8bbda0520fea7c9b018676d5515f4f2fe31d0237483e438e419d9",
+          "step": 2,
+          "title": "核对资格、期限与成本",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        },
+        {
+          "id": "31f600e6edbbd8c79221ff929cc2e464d3f734d33a36b310186786b402a2956c",
+          "step": 3,
+          "title": "查找并核对活动教程",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        }
+      ],
+      "guide_source": "template",
+      "guide_version": "289d2995c209cca7756a944d66eb2b3bc86ce596667c388186f5e100171973ea",
+      "created_at": "2026-09-12T06:08:55.635Z",
+      "first_seen_at": "2026-09-12T06:08:55.635Z",
+      "discovered_at": "2026-09-12T06:08:55.635Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-10-26T17:28:01.044Z"
+    },
+    {
+      "id": "unit",
+      "name": "Unit",
+      "slug": "unit",
+      "tagline": "Bridge 协议，TVL 约 $703M。",
+      "category": "DeFi",
+      "chains": [
+        "Bitcoin",
+        "Ethereum",
+        "Solana",
+        "Zcash"
+      ],
+      "status": "potential",
+      "official": {
+        "website": "https://hyperunit.xyz/deposit",
+        "x": "https://x.com/unitxyz"
+      },
+      "meta": {},
+      "tasks": [
+        "核对活动公告",
+        "核对资格与期限"
+      ],
+      "requirements": [
+        "钱包",
+        "X 账号"
+      ],
+      "sources": [
+        {
+          "type": "third_party",
+          "name": "DefiLlama",
+          "url": "https://defillama.com/protocol/Unit",
+          "fetched_at": "2026-12-20T17:40:30.264Z"
+        }
+      ],
+      "scores": {
+        "authenticity": 21,
+        "value": 40,
+        "risk": "medium",
+        "grade": "D"
+      },
+      "cost": {
+        "capital_min_usd": null,
+        "capital_max_usd": null,
+        "gas_estimate_usd": null,
+        "time_minutes": 0,
+        "long_term": false,
+        "summary": "本金要求待核实。手续费待核实。信息不完整，暂不判断为新手友好。",
+        "capital_required": false,
+        "gas_required": false,
+        "basis": {
+          "method": "source_text",
+          "source_url": "https://defillama.com/protocol/Unit",
+          "checked_at": "2026-12-20T17:40:30.264Z",
+          "note": "来源未给出可核实的成本金额"
+        }
+      },
+      "recommendation": {
+        "grade": "D",
+        "action": "observe",
+        "summary": "活动、成本或步骤要求尚未核实，暂不建议投入资金，请先核对来源。"
+      },
+      "guide": [
+        {
+          "id": "c977d758412886098932090298007dd3c34499b51b56ecb9a97a332b709adee6",
+          "step": 1,
+          "title": "核对项目与活动公告",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        },
+        {
+          "id": "d86c10b52f23c532106357e2139b8ea61884c0dae6ea1e93e35bf62fd15fb4c9",
+          "step": 2,
+          "title": "核对资格、期限与成本",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        },
+        {
+          "id": "e737eb1c7ecfbfffee074fc603043dea6bc259a76adf971b7e4cf38c9bbe2879",
+          "step": 3,
+          "title": "查找并核对活动教程",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        }
+      ],
+      "guide_source": "template",
+      "guide_version": "1769e8a0b2ae50680f4ef98416063f4930bc71e13bbf849f8c2dcc3ecf4f6923",
+      "created_at": "2026-09-12T06:08:55.635Z",
+      "first_seen_at": "2026-09-12T06:08:55.635Z",
+      "discovered_at": "2026-09-12T06:08:55.635Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-10-02T02:32:50.846Z"
+    },
+    {
+      "id": "upshift",
+      "name": "Upshift",
+      "slug": "upshift",
+      "tagline": "Onchain Capital Allocator 协议，TVL 约 $617M。",
+      "category": "DeFi",
+      "chains": [
+        "Ethereum",
+        "Flare",
+        "Monad",
+        "Stellar",
+        "Avalanche"
+      ],
+      "status": "potential",
+      "official": {
+        "website": "https://app.upshift.finance/",
+        "x": "https://x.com/upshift_fi"
+      },
+      "meta": {},
+      "tasks": [
+        "核对活动公告",
+        "核对资格与期限"
+      ],
+      "requirements": [
+        "钱包",
+        "X 账号",
+        "主网 Gas"
+      ],
+      "sources": [
+        {
+          "type": "third_party",
+          "name": "DefiLlama",
+          "url": "https://defillama.com/protocol/Upshift",
+          "fetched_at": "2026-12-20T17:40:30.264Z"
+        }
+      ],
+      "scores": {
+        "authenticity": 21,
+        "value": 40,
+        "risk": "medium",
+        "grade": "D"
+      },
+      "cost": {
+        "capital_min_usd": null,
+        "capital_max_usd": null,
+        "gas_estimate_usd": null,
+        "time_minutes": 0,
+        "long_term": false,
+        "summary": "本金要求待核实。需要手续费，金额待核实。信息不完整，暂不判断为新手友好。",
+        "capital_required": false,
+        "gas_required": true,
+        "basis": {
+          "method": "source_text",
+          "source_url": "https://defillama.com/protocol/Upshift",
+          "checked_at": "2026-12-20T17:40:30.264Z",
+          "note": "完整来源描述或教程提到资金 / 链上操作，未核实具体金额"
+        }
+      },
+      "recommendation": {
+        "grade": "D",
+        "action": "observe",
+        "summary": "活动、成本或步骤要求尚未核实，暂不建议投入资金，请先核对来源。"
+      },
+      "guide": [
+        {
+          "id": "3a1bc8e6986f24090470a464f2d7e745ec2d182fd764cd037a66bf3f8a1c52c0",
+          "step": 1,
+          "title": "核对项目与活动公告",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        },
+        {
+          "id": "00b9a9ae3ea3c3321e6311430d6e292cf310e6a5f5b55d9ec11800fe2003a938",
+          "step": 2,
+          "title": "核对资格、期限与成本",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        },
+        {
+          "id": "bfbe3fd6fbb9c0d650e8e91bb7aeafab88209588d5c013e5c91cf578b07ae4b9",
+          "step": 3,
+          "title": "查找并核对活动教程",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        }
+      ],
+      "guide_source": "template",
+      "guide_version": "f01e9effe8b3079882db73189085f2b63712221bd8ae9d7c0bf22c4d47f5cf50",
+      "created_at": "2026-09-12T06:08:55.635Z",
+      "first_seen_at": "2026-09-12T06:08:55.635Z",
+      "discovered_at": "2026-09-12T06:08:55.635Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T12:53:29.951Z"
+    },
+    {
+      "id": "usdd",
+      "name": "USDD",
+      "slug": "usdd",
+      "tagline": "CDP 协议，TVL 约 $825M。",
+      "category": "DeFi",
+      "chains": [
+        "Tron",
+        "Ethereum",
+        "Binance"
+      ],
+      "status": "potential",
+      "official": {
+        "website": "https://usdd.io/",
+        "x": "https://x.com/usddio"
+      },
+      "meta": {},
+      "tasks": [
+        "核对活动公告",
+        "核对资格与期限"
+      ],
+      "requirements": [
+        "钱包",
+        "X 账号"
+      ],
+      "sources": [
+        {
+          "type": "third_party",
+          "name": "DefiLlama",
+          "url": "https://defillama.com/protocol/USDD",
+          "fetched_at": "2026-12-20T17:40:30.264Z"
+        }
+      ],
+      "scores": {
+        "authenticity": 21,
+        "value": 40,
+        "risk": "medium",
+        "grade": "D"
+      },
+      "cost": {
+        "capital_min_usd": null,
+        "capital_max_usd": null,
+        "gas_estimate_usd": null,
+        "time_minutes": 0,
+        "long_term": false,
+        "summary": "本金要求待核实。手续费待核实。信息不完整，暂不判断为新手友好。",
+        "capital_required": false,
+        "gas_required": false,
+        "basis": {
+          "method": "source_text",
+          "source_url": "https://defillama.com/protocol/USDD",
+          "checked_at": "2026-12-20T17:40:30.264Z",
+          "note": "来源未给出可核实的成本金额"
+        }
+      },
+      "recommendation": {
+        "grade": "D",
+        "action": "observe",
+        "summary": "活动、成本或步骤要求尚未核实，暂不建议投入资金，请先核对来源。"
+      },
+      "guide": [
+        {
+          "id": "92bdea4ec69a95e91002945d2ce152fc238ea4abc7a62b6ff6a6522fc4db47fc",
+          "step": 1,
+          "title": "核对项目与活动公告",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        },
+        {
+          "id": "999d5105cbc0083753e1c143429d85e3b9b4b579d29505fd433ea7294d847aa7",
+          "step": 2,
+          "title": "核对资格、期限与成本",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        },
+        {
+          "id": "7aafc21819570e947f79e87d5bc43c96e167dae25164e5676316d66337d2239f",
+          "step": 3,
+          "title": "查找并核对活动教程",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        }
+      ],
+      "guide_source": "template",
+      "guide_version": "ad3d0a85896950e2aeb5c1c8bc519a8f02d6c0e2aa7857156c104c339a475c35",
+      "created_at": "2026-09-12T06:08:55.635Z",
+      "first_seen_at": "2026-09-12T06:08:55.635Z",
+      "discovered_at": "2026-09-12T06:08:55.635Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-10-02T02:32:50.846Z"
+    },
+    {
+      "id": "veda",
+      "name": "Veda",
+      "slug": "veda",
+      "tagline": "Onchain Capital Allocator 协议，TVL 约 $1284M。",
+      "category": "DeFi",
+      "chains": [
+        "Ink",
+        "Ethereum",
+        "Optimism"
+      ],
+      "status": "potential",
+      "official": {
+        "website": "https://veda.tech/",
+        "x": "https://x.com/veda_labs"
+      },
+      "meta": {},
+      "tasks": [
+        "核对活动公告",
+        "核对资格与期限"
+      ],
+      "requirements": [
+        "钱包",
+        "X 账号",
+        "主网 Gas"
+      ],
+      "sources": [
+        {
+          "type": "third_party",
+          "name": "DefiLlama",
+          "url": "https://defillama.com/protocol/Veda",
+          "fetched_at": "2026-12-20T17:40:30.264Z"
+        }
+      ],
+      "scores": {
+        "authenticity": 24,
+        "value": 40,
+        "risk": "medium",
+        "grade": "D"
+      },
+      "cost": {
+        "capital_min_usd": null,
+        "capital_max_usd": null,
+        "gas_estimate_usd": null,
+        "time_minutes": 0,
+        "long_term": false,
+        "summary": "本金要求待核实。需要手续费，金额待核实。信息不完整，暂不判断为新手友好。",
+        "capital_required": false,
+        "gas_required": true,
+        "basis": {
+          "method": "source_text",
+          "source_url": "https://defillama.com/protocol/Veda",
+          "checked_at": "2026-12-20T17:40:30.264Z",
+          "note": "完整来源描述或教程提到资金 / 链上操作，未核实具体金额"
+        }
+      },
+      "recommendation": {
+        "grade": "D",
+        "action": "observe",
+        "summary": "活动、成本或步骤要求尚未核实，暂不建议投入资金，请先核对来源。"
+      },
+      "guide": [
+        {
+          "id": "7aea1ee16ffc134426f53a97cbe3af6e299c861e97be0e6759611712f0f5dfa6",
+          "step": 1,
+          "title": "核对项目与活动公告",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        },
+        {
+          "id": "4f4d80792feeb8ce322f17429c7aeee332ff7bdd70b8259c4c45e30859a61c4a",
+          "step": 2,
+          "title": "核对资格、期限与成本",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        },
+        {
+          "id": "779273e1a6f3ae8205fbc779ec698e7c0c7f92fbae91f41b00b3aae715fef431",
+          "step": 3,
+          "title": "查找并核对活动教程",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        }
+      ],
+      "guide_source": "template",
+      "guide_version": "5ed214154f2cfdbee2c0ec230c0118c077b24dad60a03fa60bacb06095e80126",
+      "created_at": "2026-09-12T06:08:55.635Z",
+      "first_seen_at": "2026-09-12T06:08:55.635Z",
+      "discovered_at": "2026-09-12T06:08:55.635Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-20T17:40:30.464Z"
+    },
+    {
+      "id": "venus-core-pool",
+      "name": "Venus Core Pool",
+      "slug": "venus-core-pool",
+      "tagline": "Lending 协议，TVL 约 $1269M。",
+      "category": "DeFi",
+      "chains": [
+        "Binance",
+        "Ethereum",
+        "Arbitrum"
+      ],
+      "status": "potential",
+      "official": {
+        "website": "https://app.venus.io/#/core-pool",
+        "x": "https://x.com/VenusProtocol"
+      },
+      "meta": {},
+      "tasks": [
+        "核对活动公告",
+        "核对资格与期限"
+      ],
+      "requirements": [
+        "钱包",
+        "X 账号"
+      ],
+      "sources": [
+        {
+          "type": "third_party",
+          "name": "DefiLlama",
+          "url": "https://defillama.com/protocol/Venus%20Core%20Pool",
+          "fetched_at": "2026-12-20T17:40:30.264Z"
+        }
+      ],
+      "scores": {
+        "authenticity": 24,
+        "value": 40,
+        "risk": "medium",
+        "grade": "D"
+      },
+      "cost": {
+        "capital_min_usd": null,
+        "capital_max_usd": null,
+        "gas_estimate_usd": null,
+        "time_minutes": 0,
+        "long_term": false,
+        "summary": "本金要求待核实。手续费待核实。信息不完整，暂不判断为新手友好。",
+        "capital_required": false,
+        "gas_required": false,
+        "basis": {
+          "method": "source_text",
+          "source_url": "https://defillama.com/protocol/Venus%20Core%20Pool",
+          "checked_at": "2026-12-20T17:40:30.264Z",
+          "note": "来源未给出可核实的成本金额"
+        }
+      },
+      "recommendation": {
+        "grade": "D",
+        "action": "observe",
+        "summary": "活动、成本或步骤要求尚未核实，暂不建议投入资金，请先核对来源。"
+      },
+      "guide": [
+        {
+          "id": "d5823281f92fc840b55b257ab6d7f16bbafd679ec8233a77456d50ce7040e6db",
+          "step": 1,
+          "title": "核对项目与活动公告",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        },
+        {
+          "id": "e5f794ee00c95037cbb5e1480309e14158f6c408479f40c9110de78a22ea15e9",
+          "step": 2,
+          "title": "核对资格、期限与成本",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        },
+        {
+          "id": "70745ac7b56dfa7fafe49abd58179c446e91027a94eb5b6009652e42676c4999",
+          "step": 3,
+          "title": "查找并核对活动教程",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        }
+      ],
+      "guide_source": "template",
+      "guide_version": "73ce476258225d92d2b03fff28d63d3267b787d68a70005040d6b4f94eb860a0",
+      "created_at": "2026-09-12T06:08:55.635Z",
+      "first_seen_at": "2026-09-12T06:08:55.635Z",
+      "discovered_at": "2026-09-12T06:08:55.635Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-10-02T02:32:50.846Z"
+    },
+    {
+      "id": "wbtc",
+      "name": "WBTC",
+      "slug": "wbtc",
+      "tagline": "Bridge 协议，TVL 约 $8997M。",
+      "category": "DeFi",
+      "chains": [
+        "Bitcoin"
+      ],
+      "status": "potential",
+      "official": {
+        "website": "https://wbtc.network/",
+        "x": "https://x.com/WrappedBTC"
+      },
+      "meta": {},
+      "tasks": [
+        "核对活动公告",
+        "核对资格与期限"
+      ],
+      "requirements": [
+        "钱包",
+        "X 账号"
+      ],
+      "sources": [
+        {
+          "type": "third_party",
+          "name": "DefiLlama",
+          "url": "https://defillama.com/protocol/WBTC",
+          "fetched_at": "2026-12-20T17:40:30.264Z"
+        }
+      ],
+      "scores": {
+        "authenticity": 28,
+        "value": 46,
+        "risk": "medium",
+        "grade": "C"
+      },
+      "cost": {
+        "capital_min_usd": null,
+        "capital_max_usd": null,
+        "gas_estimate_usd": null,
+        "time_minutes": 0,
+        "long_term": false,
+        "summary": "本金要求待核实。手续费待核实。信息不完整，暂不判断为新手友好。",
+        "capital_required": false,
+        "gas_required": false,
+        "basis": {
+          "method": "source_text",
+          "source_url": "https://defillama.com/protocol/WBTC",
+          "checked_at": "2026-12-20T17:40:30.264Z",
+          "note": "来源未给出可核实的成本金额"
+        }
+      },
+      "recommendation": {
+        "grade": "C",
+        "action": "observe",
+        "summary": "活动、成本或步骤要求尚未核实，暂不建议投入资金，请先核对来源。"
+      },
+      "guide": [
+        {
+          "id": "27b05e0859cf3d451c1461a02c9d4510d47e6ba6fd03c2c8654ed440dbccb679",
+          "step": 1,
+          "title": "核对项目与活动公告",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        },
+        {
+          "id": "413fcea474cd9a879cae09b2b1ea36b9519be55fde98da56da77886bbfa56ab8",
+          "step": 2,
+          "title": "核对资格、期限与成本",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        },
+        {
+          "id": "63d999cd9bff0921eda4b393143ec1f700fd69c20d6dcda76ddbf4b03896d4af",
+          "step": 3,
+          "title": "查找并核对活动教程",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        }
+      ],
+      "guide_source": "template",
+      "guide_version": "1b2a12f4399fd85076ce5332cff622753df6ed541d01039d5804e1bebaa6d148",
+      "created_at": "2026-09-12T06:08:55.635Z",
+      "first_seen_at": "2026-09-12T06:08:55.635Z",
+      "discovered_at": "2026-09-12T06:08:55.635Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-10-02T02:32:50.846Z"
+    },
+    {
+      "id": "yearn-finance",
+      "name": "Yearn Finance",
+      "slug": "yearn-finance",
+      "tagline": "Yield Aggregator 协议，TVL 约 $129M。",
+      "category": "DeFi",
+      "chains": [
+        "Ethereum",
+        "Katana",
+        "Optimism",
+        "Base"
+      ],
+      "status": "potential",
+      "official": {
+        "website": "https://yearn.fi/",
+        "x": "https://x.com/yearnfi"
+      },
+      "meta": {},
+      "tasks": [
+        "核对活动公告",
+        "核对资格与期限"
+      ],
+      "requirements": [
+        "钱包",
+        "X 账号"
+      ],
+      "sources": [
+        {
+          "type": "third_party",
+          "name": "DefiLlama",
+          "url": "https://defillama.com/protocol/Yearn%20Finance",
+          "fetched_at": "2026-12-20T17:40:30.264Z"
+        }
+      ],
+      "scores": {
+        "authenticity": 18,
+        "value": 37,
+        "risk": "medium",
+        "grade": "D"
+      },
+      "cost": {
+        "capital_min_usd": null,
+        "capital_max_usd": null,
+        "gas_estimate_usd": null,
+        "time_minutes": 0,
+        "long_term": false,
+        "summary": "本金要求待核实。手续费待核实。信息不完整，暂不判断为新手友好。",
+        "capital_required": false,
+        "gas_required": false,
+        "basis": {
+          "method": "source_text",
+          "source_url": "https://defillama.com/protocol/Yearn%20Finance",
+          "checked_at": "2026-12-20T17:40:30.264Z",
+          "note": "来源未给出可核实的成本金额"
+        }
+      },
+      "recommendation": {
+        "grade": "D",
+        "action": "observe",
+        "summary": "活动、成本或步骤要求尚未核实，暂不建议投入资金，请先核对来源。"
+      },
+      "guide": [
+        {
+          "id": "839b9f2b2f54e02812b950ba3bf71d5a66867fd4b585f89de963caed1d46d219",
+          "step": 1,
+          "title": "核对项目与活动公告",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        },
+        {
+          "id": "d9882502ad77ecacf8ef0e41edaf64f410e980ec6fd56e879356191313c242aa",
+          "step": 2,
+          "title": "核对资格、期限与成本",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        },
+        {
+          "id": "602d85cc9b72e16d2485b9b7c86550245c4e413c8f752c7dcfac4fb53ec796f9",
+          "step": 3,
+          "title": "查找并核对活动教程",
+          "minutes": 0,
+          "needs_wallet": false,
+          "needs_signature": false,
+          "risk": "unknown",
+          "content_status": "ready"
+        }
+      ],
+      "guide_source": "template",
+      "guide_version": "d0030aba965e531acdbe5ff30ad88bac42c2274ccd42804b3e611862211dd37c",
+      "created_at": "2026-10-12T01:51:33.972Z",
+      "first_seen_at": "2026-10-12T01:51:33.972Z",
+      "discovered_at": "2026-10-12T01:51:33.972Z",
+      "last_checked_at": "2026-12-20T17:40:30.264Z",
+      "last_changed_at": "2026-12-19T04:55:32.957Z"
     },
     {
       "id": "tydro",
@@ -10983,1012 +12087,6 @@
       "discovered_at": "2026-11-16T20:16:08.721Z",
       "last_checked_at": "2026-12-20T12:53:29.792Z",
       "last_changed_at": "2026-11-16T20:16:08.721Z"
-    },
-    {
-      "id": "uniswap-v2",
-      "name": "Uniswap V2",
-      "slug": "uniswap-v2",
-      "tagline": "Dexs 协议，TVL 约 $986M。",
-      "category": "DeFi",
-      "chains": [
-        "Ethereum",
-        "Base",
-        "Polygon"
-      ],
-      "status": "potential",
-      "official": {
-        "website": "https://app.uniswap.org/",
-        "x": "https://x.com/Uniswap"
-      },
-      "meta": {},
-      "tasks": [
-        "核对活动公告",
-        "核对资格与期限"
-      ],
-      "requirements": [
-        "钱包",
-        "X 账号"
-      ],
-      "sources": [
-        {
-          "type": "third_party",
-          "name": "DefiLlama",
-          "url": "https://defillama.com/protocol/Uniswap%20V2",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
-        }
-      ],
-      "scores": {
-        "authenticity": 21,
-        "value": 40,
-        "risk": "medium",
-        "grade": "D"
-      },
-      "cost": {
-        "capital_min_usd": null,
-        "capital_max_usd": null,
-        "gas_estimate_usd": null,
-        "time_minutes": 0,
-        "long_term": false,
-        "summary": "本金要求待核实。手续费待核实。信息不完整，暂不判断为新手友好。",
-        "capital_required": false,
-        "gas_required": false,
-        "basis": {
-          "method": "source_text",
-          "source_url": "https://defillama.com/protocol/Uniswap%20V2",
-          "checked_at": "2026-12-20T12:53:29.792Z",
-          "note": "来源未给出可核实的成本金额"
-        }
-      },
-      "recommendation": {
-        "grade": "D",
-        "action": "observe",
-        "summary": "活动、成本或步骤要求尚未核实，暂不建议投入资金，请先核对来源。"
-      },
-      "guide": [
-        {
-          "id": "d3229bdf70c7251ad100342b602b4e4773d7a9e697db6e15d353cbd9d000aeba",
-          "step": 1,
-          "title": "核对项目与活动公告",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        },
-        {
-          "id": "579e5ca379a8bbda0520fea7c9b018676d5515f4f2fe31d0237483e438e419d9",
-          "step": 2,
-          "title": "核对资格、期限与成本",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        },
-        {
-          "id": "31f600e6edbbd8c79221ff929cc2e464d3f734d33a36b310186786b402a2956c",
-          "step": 3,
-          "title": "查找并核对活动教程",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        }
-      ],
-      "guide_source": "template",
-      "guide_version": "289d2995c209cca7756a944d66eb2b3bc86ce596667c388186f5e100171973ea",
-      "created_at": "2026-09-12T06:08:55.635Z",
-      "first_seen_at": "2026-09-12T06:08:55.635Z",
-      "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-10-02T02:32:50.846Z"
-    },
-    {
-      "id": "uniswap-v3",
-      "name": "Uniswap V3",
-      "slug": "uniswap-v3",
-      "tagline": "Dexs 协议，TVL 约 $1589M。",
-      "category": "DeFi",
-      "chains": [
-        "Ethereum",
-        "Base",
-        "Arbitrum"
-      ],
-      "status": "potential",
-      "official": {
-        "website": "https://app.uniswap.org/",
-        "x": "https://x.com/Uniswap"
-      },
-      "meta": {},
-      "tasks": [
-        "核对活动公告",
-        "核对资格与期限"
-      ],
-      "requirements": [
-        "钱包",
-        "X 账号"
-      ],
-      "sources": [
-        {
-          "type": "third_party",
-          "name": "DefiLlama",
-          "url": "https://defillama.com/protocol/Uniswap%20V3",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
-        }
-      ],
-      "scores": {
-        "authenticity": 24,
-        "value": 40,
-        "risk": "medium",
-        "grade": "D"
-      },
-      "cost": {
-        "capital_min_usd": null,
-        "capital_max_usd": null,
-        "gas_estimate_usd": null,
-        "time_minutes": 0,
-        "long_term": false,
-        "summary": "本金要求待核实。手续费待核实。信息不完整，暂不判断为新手友好。",
-        "capital_required": false,
-        "gas_required": false,
-        "basis": {
-          "method": "source_text",
-          "source_url": "https://defillama.com/protocol/Uniswap%20V3",
-          "checked_at": "2026-12-20T12:53:29.792Z",
-          "note": "来源未给出可核实的成本金额"
-        }
-      },
-      "recommendation": {
-        "grade": "D",
-        "action": "observe",
-        "summary": "活动、成本或步骤要求尚未核实，暂不建议投入资金，请先核对来源。"
-      },
-      "guide": [
-        {
-          "id": "d3229bdf70c7251ad100342b602b4e4773d7a9e697db6e15d353cbd9d000aeba",
-          "step": 1,
-          "title": "核对项目与活动公告",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        },
-        {
-          "id": "579e5ca379a8bbda0520fea7c9b018676d5515f4f2fe31d0237483e438e419d9",
-          "step": 2,
-          "title": "核对资格、期限与成本",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        },
-        {
-          "id": "31f600e6edbbd8c79221ff929cc2e464d3f734d33a36b310186786b402a2956c",
-          "step": 3,
-          "title": "查找并核对活动教程",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        }
-      ],
-      "guide_source": "template",
-      "guide_version": "289d2995c209cca7756a944d66eb2b3bc86ce596667c388186f5e100171973ea",
-      "created_at": "2026-09-12T06:08:55.635Z",
-      "first_seen_at": "2026-09-12T06:08:55.635Z",
-      "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-10-02T02:32:50.846Z"
-    },
-    {
-      "id": "uniswap-v4",
-      "name": "Uniswap V4",
-      "slug": "uniswap-v4",
-      "tagline": "Dexs 协议，TVL 约 $1097M。",
-      "category": "DeFi",
-      "chains": [
-        "Ethereum",
-        "Robinhood Chain",
-        "Binance",
-        "Arc",
-        "Base"
-      ],
-      "status": "potential",
-      "official": {
-        "website": "https://app.uniswap.org/",
-        "x": "https://x.com/Uniswap"
-      },
-      "meta": {},
-      "tasks": [
-        "核对活动公告",
-        "核对资格与期限"
-      ],
-      "requirements": [
-        "钱包",
-        "X 账号"
-      ],
-      "sources": [
-        {
-          "type": "third_party",
-          "name": "DefiLlama",
-          "url": "https://defillama.com/protocol/Uniswap%20V4",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
-        }
-      ],
-      "scores": {
-        "authenticity": 24,
-        "value": 40,
-        "risk": "medium",
-        "grade": "D"
-      },
-      "cost": {
-        "capital_min_usd": null,
-        "capital_max_usd": null,
-        "gas_estimate_usd": null,
-        "time_minutes": 0,
-        "long_term": false,
-        "summary": "本金要求待核实。手续费待核实。信息不完整，暂不判断为新手友好。",
-        "capital_required": false,
-        "gas_required": false,
-        "basis": {
-          "method": "source_text",
-          "source_url": "https://defillama.com/protocol/Uniswap%20V4",
-          "checked_at": "2026-12-20T12:53:29.792Z",
-          "note": "来源未给出可核实的成本金额"
-        }
-      },
-      "recommendation": {
-        "grade": "D",
-        "action": "observe",
-        "summary": "活动、成本或步骤要求尚未核实，暂不建议投入资金，请先核对来源。"
-      },
-      "guide": [
-        {
-          "id": "d3229bdf70c7251ad100342b602b4e4773d7a9e697db6e15d353cbd9d000aeba",
-          "step": 1,
-          "title": "核对项目与活动公告",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        },
-        {
-          "id": "579e5ca379a8bbda0520fea7c9b018676d5515f4f2fe31d0237483e438e419d9",
-          "step": 2,
-          "title": "核对资格、期限与成本",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        },
-        {
-          "id": "31f600e6edbbd8c79221ff929cc2e464d3f734d33a36b310186786b402a2956c",
-          "step": 3,
-          "title": "查找并核对活动教程",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        }
-      ],
-      "guide_source": "template",
-      "guide_version": "289d2995c209cca7756a944d66eb2b3bc86ce596667c388186f5e100171973ea",
-      "created_at": "2026-09-12T06:08:55.635Z",
-      "first_seen_at": "2026-09-12T06:08:55.635Z",
-      "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-10-26T17:28:01.044Z"
-    },
-    {
-      "id": "unit",
-      "name": "Unit",
-      "slug": "unit",
-      "tagline": "Bridge 协议，TVL 约 $703M。",
-      "category": "DeFi",
-      "chains": [
-        "Bitcoin",
-        "Ethereum",
-        "Solana",
-        "Zcash"
-      ],
-      "status": "potential",
-      "official": {
-        "website": "https://hyperunit.xyz/deposit",
-        "x": "https://x.com/unitxyz"
-      },
-      "meta": {},
-      "tasks": [
-        "核对活动公告",
-        "核对资格与期限"
-      ],
-      "requirements": [
-        "钱包",
-        "X 账号"
-      ],
-      "sources": [
-        {
-          "type": "third_party",
-          "name": "DefiLlama",
-          "url": "https://defillama.com/protocol/Unit",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
-        }
-      ],
-      "scores": {
-        "authenticity": 21,
-        "value": 40,
-        "risk": "medium",
-        "grade": "D"
-      },
-      "cost": {
-        "capital_min_usd": null,
-        "capital_max_usd": null,
-        "gas_estimate_usd": null,
-        "time_minutes": 0,
-        "long_term": false,
-        "summary": "本金要求待核实。手续费待核实。信息不完整，暂不判断为新手友好。",
-        "capital_required": false,
-        "gas_required": false,
-        "basis": {
-          "method": "source_text",
-          "source_url": "https://defillama.com/protocol/Unit",
-          "checked_at": "2026-12-20T12:53:29.792Z",
-          "note": "来源未给出可核实的成本金额"
-        }
-      },
-      "recommendation": {
-        "grade": "D",
-        "action": "observe",
-        "summary": "活动、成本或步骤要求尚未核实，暂不建议投入资金，请先核对来源。"
-      },
-      "guide": [
-        {
-          "id": "c977d758412886098932090298007dd3c34499b51b56ecb9a97a332b709adee6",
-          "step": 1,
-          "title": "核对项目与活动公告",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        },
-        {
-          "id": "d86c10b52f23c532106357e2139b8ea61884c0dae6ea1e93e35bf62fd15fb4c9",
-          "step": 2,
-          "title": "核对资格、期限与成本",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        },
-        {
-          "id": "e737eb1c7ecfbfffee074fc603043dea6bc259a76adf971b7e4cf38c9bbe2879",
-          "step": 3,
-          "title": "查找并核对活动教程",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        }
-      ],
-      "guide_source": "template",
-      "guide_version": "1769e8a0b2ae50680f4ef98416063f4930bc71e13bbf849f8c2dcc3ecf4f6923",
-      "created_at": "2026-09-12T06:08:55.635Z",
-      "first_seen_at": "2026-09-12T06:08:55.635Z",
-      "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-10-02T02:32:50.846Z"
-    },
-    {
-      "id": "upshift",
-      "name": "Upshift",
-      "slug": "upshift",
-      "tagline": "Onchain Capital Allocator 协议，TVL 约 $617M。",
-      "category": "DeFi",
-      "chains": [
-        "Ethereum",
-        "Flare",
-        "Monad",
-        "Stellar",
-        "Avalanche"
-      ],
-      "status": "potential",
-      "official": {
-        "website": "https://app.upshift.finance/",
-        "x": "https://x.com/upshift_fi"
-      },
-      "meta": {},
-      "tasks": [
-        "核对活动公告",
-        "核对资格与期限"
-      ],
-      "requirements": [
-        "钱包",
-        "X 账号",
-        "主网 Gas"
-      ],
-      "sources": [
-        {
-          "type": "third_party",
-          "name": "DefiLlama",
-          "url": "https://defillama.com/protocol/Upshift",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
-        }
-      ],
-      "scores": {
-        "authenticity": 21,
-        "value": 40,
-        "risk": "medium",
-        "grade": "D"
-      },
-      "cost": {
-        "capital_min_usd": null,
-        "capital_max_usd": null,
-        "gas_estimate_usd": null,
-        "time_minutes": 0,
-        "long_term": false,
-        "summary": "本金要求待核实。需要手续费，金额待核实。信息不完整，暂不判断为新手友好。",
-        "capital_required": false,
-        "gas_required": true,
-        "basis": {
-          "method": "source_text",
-          "source_url": "https://defillama.com/protocol/Upshift",
-          "checked_at": "2026-12-20T12:53:29.792Z",
-          "note": "完整来源描述或教程提到资金 / 链上操作，未核实具体金额"
-        }
-      },
-      "recommendation": {
-        "grade": "D",
-        "action": "observe",
-        "summary": "活动、成本或步骤要求尚未核实，暂不建议投入资金，请先核对来源。"
-      },
-      "guide": [
-        {
-          "id": "3a1bc8e6986f24090470a464f2d7e745ec2d182fd764cd037a66bf3f8a1c52c0",
-          "step": 1,
-          "title": "核对项目与活动公告",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        },
-        {
-          "id": "00b9a9ae3ea3c3321e6311430d6e292cf310e6a5f5b55d9ec11800fe2003a938",
-          "step": 2,
-          "title": "核对资格、期限与成本",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        },
-        {
-          "id": "bfbe3fd6fbb9c0d650e8e91bb7aeafab88209588d5c013e5c91cf578b07ae4b9",
-          "step": 3,
-          "title": "查找并核对活动教程",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        }
-      ],
-      "guide_source": "template",
-      "guide_version": "f01e9effe8b3079882db73189085f2b63712221bd8ae9d7c0bf22c4d47f5cf50",
-      "created_at": "2026-09-12T06:08:55.635Z",
-      "first_seen_at": "2026-09-12T06:08:55.635Z",
-      "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T12:53:29.951Z"
-    },
-    {
-      "id": "usdd",
-      "name": "USDD",
-      "slug": "usdd",
-      "tagline": "CDP 协议，TVL 约 $825M。",
-      "category": "DeFi",
-      "chains": [
-        "Tron",
-        "Ethereum",
-        "Binance"
-      ],
-      "status": "potential",
-      "official": {
-        "website": "https://usdd.io/",
-        "x": "https://x.com/usddio"
-      },
-      "meta": {},
-      "tasks": [
-        "核对活动公告",
-        "核对资格与期限"
-      ],
-      "requirements": [
-        "钱包",
-        "X 账号"
-      ],
-      "sources": [
-        {
-          "type": "third_party",
-          "name": "DefiLlama",
-          "url": "https://defillama.com/protocol/USDD",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
-        }
-      ],
-      "scores": {
-        "authenticity": 21,
-        "value": 40,
-        "risk": "medium",
-        "grade": "D"
-      },
-      "cost": {
-        "capital_min_usd": null,
-        "capital_max_usd": null,
-        "gas_estimate_usd": null,
-        "time_minutes": 0,
-        "long_term": false,
-        "summary": "本金要求待核实。手续费待核实。信息不完整，暂不判断为新手友好。",
-        "capital_required": false,
-        "gas_required": false,
-        "basis": {
-          "method": "source_text",
-          "source_url": "https://defillama.com/protocol/USDD",
-          "checked_at": "2026-12-20T12:53:29.792Z",
-          "note": "来源未给出可核实的成本金额"
-        }
-      },
-      "recommendation": {
-        "grade": "D",
-        "action": "observe",
-        "summary": "活动、成本或步骤要求尚未核实，暂不建议投入资金，请先核对来源。"
-      },
-      "guide": [
-        {
-          "id": "92bdea4ec69a95e91002945d2ce152fc238ea4abc7a62b6ff6a6522fc4db47fc",
-          "step": 1,
-          "title": "核对项目与活动公告",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        },
-        {
-          "id": "999d5105cbc0083753e1c143429d85e3b9b4b579d29505fd433ea7294d847aa7",
-          "step": 2,
-          "title": "核对资格、期限与成本",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        },
-        {
-          "id": "7aafc21819570e947f79e87d5bc43c96e167dae25164e5676316d66337d2239f",
-          "step": 3,
-          "title": "查找并核对活动教程",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        }
-      ],
-      "guide_source": "template",
-      "guide_version": "ad3d0a85896950e2aeb5c1c8bc519a8f02d6c0e2aa7857156c104c339a475c35",
-      "created_at": "2026-09-12T06:08:55.635Z",
-      "first_seen_at": "2026-09-12T06:08:55.635Z",
-      "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-10-02T02:32:50.846Z"
-    },
-    {
-      "id": "veda",
-      "name": "Veda",
-      "slug": "veda",
-      "tagline": "Onchain Capital Allocator 协议，TVL 约 $1282M。",
-      "category": "DeFi",
-      "chains": [
-        "Ink",
-        "Ethereum",
-        "Optimism"
-      ],
-      "status": "potential",
-      "official": {
-        "website": "https://veda.tech/",
-        "x": "https://x.com/veda_labs"
-      },
-      "meta": {},
-      "tasks": [
-        "核对活动公告",
-        "核对资格与期限"
-      ],
-      "requirements": [
-        "钱包",
-        "X 账号",
-        "主网 Gas"
-      ],
-      "sources": [
-        {
-          "type": "third_party",
-          "name": "DefiLlama",
-          "url": "https://defillama.com/protocol/Veda",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
-        }
-      ],
-      "scores": {
-        "authenticity": 24,
-        "value": 40,
-        "risk": "medium",
-        "grade": "D"
-      },
-      "cost": {
-        "capital_min_usd": null,
-        "capital_max_usd": null,
-        "gas_estimate_usd": null,
-        "time_minutes": 0,
-        "long_term": false,
-        "summary": "本金要求待核实。需要手续费，金额待核实。信息不完整，暂不判断为新手友好。",
-        "capital_required": false,
-        "gas_required": true,
-        "basis": {
-          "method": "source_text",
-          "source_url": "https://defillama.com/protocol/Veda",
-          "checked_at": "2026-12-20T12:53:29.792Z",
-          "note": "完整来源描述或教程提到资金 / 链上操作，未核实具体金额"
-        }
-      },
-      "recommendation": {
-        "grade": "D",
-        "action": "observe",
-        "summary": "活动、成本或步骤要求尚未核实，暂不建议投入资金，请先核对来源。"
-      },
-      "guide": [
-        {
-          "id": "7aea1ee16ffc134426f53a97cbe3af6e299c861e97be0e6759611712f0f5dfa6",
-          "step": 1,
-          "title": "核对项目与活动公告",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        },
-        {
-          "id": "4f4d80792feeb8ce322f17429c7aeee332ff7bdd70b8259c4c45e30859a61c4a",
-          "step": 2,
-          "title": "核对资格、期限与成本",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        },
-        {
-          "id": "779273e1a6f3ae8205fbc779ec698e7c0c7f92fbae91f41b00b3aae715fef431",
-          "step": 3,
-          "title": "查找并核对活动教程",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        }
-      ],
-      "guide_source": "template",
-      "guide_version": "5ed214154f2cfdbee2c0ec230c0118c077b24dad60a03fa60bacb06095e80126",
-      "created_at": "2026-09-12T06:08:55.635Z",
-      "first_seen_at": "2026-09-12T06:08:55.635Z",
-      "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-20T12:53:29.952Z"
-    },
-    {
-      "id": "venus-core-pool",
-      "name": "Venus Core Pool",
-      "slug": "venus-core-pool",
-      "tagline": "Lending 协议，TVL 约 $1269M。",
-      "category": "DeFi",
-      "chains": [
-        "Binance",
-        "Ethereum",
-        "Arbitrum"
-      ],
-      "status": "potential",
-      "official": {
-        "website": "https://app.venus.io/#/core-pool",
-        "x": "https://x.com/VenusProtocol"
-      },
-      "meta": {},
-      "tasks": [
-        "核对活动公告",
-        "核对资格与期限"
-      ],
-      "requirements": [
-        "钱包",
-        "X 账号"
-      ],
-      "sources": [
-        {
-          "type": "third_party",
-          "name": "DefiLlama",
-          "url": "https://defillama.com/protocol/Venus%20Core%20Pool",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
-        }
-      ],
-      "scores": {
-        "authenticity": 24,
-        "value": 40,
-        "risk": "medium",
-        "grade": "D"
-      },
-      "cost": {
-        "capital_min_usd": null,
-        "capital_max_usd": null,
-        "gas_estimate_usd": null,
-        "time_minutes": 0,
-        "long_term": false,
-        "summary": "本金要求待核实。手续费待核实。信息不完整，暂不判断为新手友好。",
-        "capital_required": false,
-        "gas_required": false,
-        "basis": {
-          "method": "source_text",
-          "source_url": "https://defillama.com/protocol/Venus%20Core%20Pool",
-          "checked_at": "2026-12-20T12:53:29.792Z",
-          "note": "来源未给出可核实的成本金额"
-        }
-      },
-      "recommendation": {
-        "grade": "D",
-        "action": "observe",
-        "summary": "活动、成本或步骤要求尚未核实，暂不建议投入资金，请先核对来源。"
-      },
-      "guide": [
-        {
-          "id": "d5823281f92fc840b55b257ab6d7f16bbafd679ec8233a77456d50ce7040e6db",
-          "step": 1,
-          "title": "核对项目与活动公告",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        },
-        {
-          "id": "e5f794ee00c95037cbb5e1480309e14158f6c408479f40c9110de78a22ea15e9",
-          "step": 2,
-          "title": "核对资格、期限与成本",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        },
-        {
-          "id": "70745ac7b56dfa7fafe49abd58179c446e91027a94eb5b6009652e42676c4999",
-          "step": 3,
-          "title": "查找并核对活动教程",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        }
-      ],
-      "guide_source": "template",
-      "guide_version": "73ce476258225d92d2b03fff28d63d3267b787d68a70005040d6b4f94eb860a0",
-      "created_at": "2026-09-12T06:08:55.635Z",
-      "first_seen_at": "2026-09-12T06:08:55.635Z",
-      "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-10-02T02:32:50.846Z"
-    },
-    {
-      "id": "wbtc",
-      "name": "WBTC",
-      "slug": "wbtc",
-      "tagline": "Bridge 协议，TVL 约 $8997M。",
-      "category": "DeFi",
-      "chains": [
-        "Bitcoin"
-      ],
-      "status": "potential",
-      "official": {
-        "website": "https://wbtc.network/",
-        "x": "https://x.com/WrappedBTC"
-      },
-      "meta": {},
-      "tasks": [
-        "核对活动公告",
-        "核对资格与期限"
-      ],
-      "requirements": [
-        "钱包",
-        "X 账号"
-      ],
-      "sources": [
-        {
-          "type": "third_party",
-          "name": "DefiLlama",
-          "url": "https://defillama.com/protocol/WBTC",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
-        }
-      ],
-      "scores": {
-        "authenticity": 28,
-        "value": 46,
-        "risk": "medium",
-        "grade": "C"
-      },
-      "cost": {
-        "capital_min_usd": null,
-        "capital_max_usd": null,
-        "gas_estimate_usd": null,
-        "time_minutes": 0,
-        "long_term": false,
-        "summary": "本金要求待核实。手续费待核实。信息不完整，暂不判断为新手友好。",
-        "capital_required": false,
-        "gas_required": false,
-        "basis": {
-          "method": "source_text",
-          "source_url": "https://defillama.com/protocol/WBTC",
-          "checked_at": "2026-12-20T12:53:29.792Z",
-          "note": "来源未给出可核实的成本金额"
-        }
-      },
-      "recommendation": {
-        "grade": "C",
-        "action": "observe",
-        "summary": "活动、成本或步骤要求尚未核实，暂不建议投入资金，请先核对来源。"
-      },
-      "guide": [
-        {
-          "id": "27b05e0859cf3d451c1461a02c9d4510d47e6ba6fd03c2c8654ed440dbccb679",
-          "step": 1,
-          "title": "核对项目与活动公告",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        },
-        {
-          "id": "413fcea474cd9a879cae09b2b1ea36b9519be55fde98da56da77886bbfa56ab8",
-          "step": 2,
-          "title": "核对资格、期限与成本",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        },
-        {
-          "id": "63d999cd9bff0921eda4b393143ec1f700fd69c20d6dcda76ddbf4b03896d4af",
-          "step": 3,
-          "title": "查找并核对活动教程",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        }
-      ],
-      "guide_source": "template",
-      "guide_version": "1b2a12f4399fd85076ce5332cff622753df6ed541d01039d5804e1bebaa6d148",
-      "created_at": "2026-09-12T06:08:55.635Z",
-      "first_seen_at": "2026-09-12T06:08:55.635Z",
-      "discovered_at": "2026-09-12T06:08:55.635Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-10-02T02:32:50.846Z"
-    },
-    {
-      "id": "yearn-finance",
-      "name": "Yearn Finance",
-      "slug": "yearn-finance",
-      "tagline": "Yield Aggregator 协议，TVL 约 $129M。",
-      "category": "DeFi",
-      "chains": [
-        "Ethereum",
-        "Katana",
-        "Optimism",
-        "Base"
-      ],
-      "status": "potential",
-      "official": {
-        "website": "https://yearn.fi/",
-        "x": "https://x.com/yearnfi"
-      },
-      "meta": {},
-      "tasks": [
-        "核对活动公告",
-        "核对资格与期限"
-      ],
-      "requirements": [
-        "钱包",
-        "X 账号"
-      ],
-      "sources": [
-        {
-          "type": "third_party",
-          "name": "DefiLlama",
-          "url": "https://defillama.com/protocol/Yearn%20Finance",
-          "fetched_at": "2026-12-20T12:53:29.792Z"
-        }
-      ],
-      "scores": {
-        "authenticity": 18,
-        "value": 37,
-        "risk": "medium",
-        "grade": "D"
-      },
-      "cost": {
-        "capital_min_usd": null,
-        "capital_max_usd": null,
-        "gas_estimate_usd": null,
-        "time_minutes": 0,
-        "long_term": false,
-        "summary": "本金要求待核实。手续费待核实。信息不完整，暂不判断为新手友好。",
-        "capital_required": false,
-        "gas_required": false,
-        "basis": {
-          "method": "source_text",
-          "source_url": "https://defillama.com/protocol/Yearn%20Finance",
-          "checked_at": "2026-12-20T12:53:29.792Z",
-          "note": "来源未给出可核实的成本金额"
-        }
-      },
-      "recommendation": {
-        "grade": "D",
-        "action": "observe",
-        "summary": "活动、成本或步骤要求尚未核实，暂不建议投入资金，请先核对来源。"
-      },
-      "guide": [
-        {
-          "id": "839b9f2b2f54e02812b950ba3bf71d5a66867fd4b585f89de963caed1d46d219",
-          "step": 1,
-          "title": "核对项目与活动公告",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        },
-        {
-          "id": "d9882502ad77ecacf8ef0e41edaf64f410e980ec6fd56e879356191313c242aa",
-          "step": 2,
-          "title": "核对资格、期限与成本",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        },
-        {
-          "id": "602d85cc9b72e16d2485b9b7c86550245c4e413c8f752c7dcfac4fb53ec796f9",
-          "step": 3,
-          "title": "查找并核对活动教程",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        }
-      ],
-      "guide_source": "template",
-      "guide_version": "d0030aba965e531acdbe5ff30ad88bac42c2274ccd42804b3e611862211dd37c",
-      "created_at": "2026-10-12T01:51:33.972Z",
-      "first_seen_at": "2026-10-12T01:51:33.972Z",
-      "discovered_at": "2026-10-12T01:51:33.972Z",
-      "last_checked_at": "2026-12-20T12:53:29.792Z",
-      "last_changed_at": "2026-12-19T04:55:32.957Z"
     },
     {
       "id": "cap",
@@ -12876,104 +12974,6 @@
       "discovered_at": "2026-12-05T10:29:27.437Z",
       "last_checked_at": "2026-12-08T16:55:21.426Z",
       "last_changed_at": "2026-12-05T10:29:27.437Z"
-    },
-    {
-      "id": "meteora-dlmm",
-      "name": "Meteora DLMM",
-      "slug": "meteora-dlmm",
-      "tagline": "Dexs 协议，TVL 约 $109M。",
-      "category": "DeFi",
-      "chains": [
-        "Solana"
-      ],
-      "status": "potential",
-      "official": {
-        "website": "https://app.meteora.ag/",
-        "x": "https://x.com/MeteoraAG"
-      },
-      "meta": {},
-      "tasks": [
-        "核对活动公告",
-        "核对资格与期限"
-      ],
-      "requirements": [
-        "钱包",
-        "X 账号"
-      ],
-      "sources": [
-        {
-          "type": "third_party",
-          "name": "DefiLlama",
-          "url": "https://defillama.com/protocol/Meteora%20DLMM",
-          "fetched_at": "2026-12-08T16:55:21.426Z"
-        }
-      ],
-      "scores": {
-        "authenticity": 18,
-        "value": 37,
-        "risk": "medium",
-        "grade": "D"
-      },
-      "cost": {
-        "capital_min_usd": null,
-        "capital_max_usd": null,
-        "gas_estimate_usd": null,
-        "time_minutes": 0,
-        "long_term": false,
-        "summary": "本金要求待核实。手续费待核实。信息不完整，暂不判断为新手友好。",
-        "capital_required": false,
-        "gas_required": false,
-        "basis": {
-          "method": "source_text",
-          "source_url": "https://defillama.com/protocol/Meteora%20DLMM",
-          "checked_at": "2026-12-08T16:55:21.426Z",
-          "note": "来源未给出可核实的成本金额"
-        }
-      },
-      "recommendation": {
-        "grade": "D",
-        "action": "observe",
-        "summary": "活动、成本或步骤要求尚未核实，暂不建议投入资金，请先核对来源。"
-      },
-      "guide": [
-        {
-          "id": "5ba33072dd4c8c510342c239dd80f7f0fa252cf23c901e450bf6d96a41f17fec",
-          "step": 1,
-          "title": "核对项目与活动公告",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        },
-        {
-          "id": "947014ad20b7dbe6c52e8fbcc78587869f0bbd7e2db8d1740a9136e781f512af",
-          "step": 2,
-          "title": "核对资格、期限与成本",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        },
-        {
-          "id": "403f336fb4dbbb46551301c9450d1e2e102768f26194df9207a386d6a19f725f",
-          "step": 3,
-          "title": "查找并核对活动教程",
-          "minutes": 0,
-          "needs_wallet": false,
-          "needs_signature": false,
-          "risk": "unknown",
-          "content_status": "ready"
-        }
-      ],
-      "guide_source": "template",
-      "guide_version": "f35b88ae3fb1aae36fe22adb2f277a7ce11d60e2f74dfa359c7c256339af4bfe",
-      "created_at": "2026-12-05T01:56:14.528Z",
-      "first_seen_at": "2026-12-05T01:56:14.528Z",
-      "discovered_at": "2026-12-05T01:56:14.528Z",
-      "last_checked_at": "2026-12-08T16:55:21.426Z",
-      "last_changed_at": "2026-12-05T01:56:14.528Z"
     },
     {
       "id": "sanctum-infinity",
@@ -24860,6 +24860,6 @@
       "last_changed_at": "2026-10-02T02:32:50.846Z"
     }
   ],
-  "last_successful_check_at": "2026-12-20T12:53:27.889Z",
-  "content_updated_at": "2026-12-20T12:53:27.889Z"
+  "last_successful_check_at": "2026-12-20T17:40:28.199Z",
+  "content_updated_at": "2026-12-20T17:40:28.199Z"
 }
