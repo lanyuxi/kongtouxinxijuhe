@@ -1,8 +1,9 @@
 {
   "_comment": "项目官方 logo 映射（由 scripts/logo/fetch-logos.mjs 生成）。图标文件位于 public/logos/，随仓库发布，前端不依赖任何外部图床。",
-  "updated_at": "2026-12-24T08:40:20.558Z",
-  "total": 222,
+  "updated_at": "2026-12-24T15:56:15.220Z",
+  "total": 223,
   "logos": {
+    "3jane-lending": "logos/3jane-lending.webp",
     "aave-horizon-rwa": "logos/aave-horizon-rwa.png",
     "aave-v3": "logos/aave-v3.png",
     "aave-v4": "logos/aave-v4.png",
@@ -543,6 +544,7 @@
     "aero-slipstream": "https://icons.llamao.fi/icons/protocols/aero-slipstream",
     "stellar-defi-hub": "https://icons.llamao.fi/icons/protocols/stellar-defi-hub",
     "tenet": "https://icons.llamao.fi/icons/protocols/tenet",
-    "lighter-llp": "https://icons.llamao.fi/icons/protocols/lighter-llp"
+    "lighter-llp": "https://icons.llamao.fi/icons/protocols/lighter-llp",
+    "3jane-lending": "https://icons.llamao.fi/icons/protocols/3jane-lending"
   }
 }
