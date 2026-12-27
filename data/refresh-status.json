@@ -1,18 +1,18 @@
 {
   "state": "success",
-  "started_at": "2026-12-26T22:20:10.911Z",
-  "finished_at": "2026-12-26T22:20:12.864Z",
+  "started_at": "2026-12-27T01:43:30.231Z",
+  "finished_at": "2026-12-27T01:43:32.345Z",
   "sources": 3,
   "ok_sources": 1,
-  "updated_at": "2026-12-26T22:20:10.911Z",
+  "updated_at": "2026-12-27T01:43:30.231Z",
   "data_changed": true,
-  "change_summary": "变更 26 个：Aave V3 内容有更新；BitFi Basis 内容有更新；Concrete 内容有更新",
+  "change_summary": "变更 26 个：Aave V3 内容有更新；BitFi Basis 内容有更新；Clearstar 内容有更新",
   "change_details": [
     "Aave V3 内容有更新",
     "BitFi Basis 内容有更新",
+    "Clearstar 内容有更新",
     "Concrete 内容有更新",
-    "Defi Saver Asset Management 内容有更新",
-    "EigenCloud 内容有更新"
+    "Defi Saver Asset Management 内容有更新"
   ],
   "added": 0,
   "modified": 26,
