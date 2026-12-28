@@ -1,7 +1,7 @@
 {
   "_comment": "项目官方 logo 映射（由 scripts/logo/fetch-logos.mjs 生成）。图标文件位于 public/logos/，随仓库发布，前端不依赖任何外部图床。",
-  "updated_at": "2026-12-28T02:58:14.158Z",
-  "total": 223,
+  "updated_at": "2026-12-28T11:09:15.239Z",
+  "total": 224,
   "logos": {
     "3jane-lending": "logos/3jane-lending.webp",
     "aave-horizon-rwa": "logos/aave-horizon-rwa.png",
@@ -55,6 +55,7 @@
     "eclipse": "logos/eclipse.svg",
     "eigencloud": "logos/eigencloud.png",
     "eigenlayer": "logos/eigenlayer.png",
+    "ember": "logos/ember.webp",
     "ethena": "logos/ethena.png",
     "ethena-usde": "logos/ethena-usde.png",
     "ethena-usdtb": "logos/ethena-usdtb.png",
@@ -545,6 +546,7 @@
     "stellar-defi-hub": "https://icons.llamao.fi/icons/protocols/stellar-defi-hub",
     "tenet": "https://icons.llamao.fi/icons/protocols/tenet",
     "lighter-llp": "https://icons.llamao.fi/icons/protocols/lighter-llp",
-    "3jane-lending": "https://icons.llamao.fi/icons/protocols/3jane-lending"
+    "3jane-lending": "https://icons.llamao.fi/icons/protocols/3jane-lending",
+    "ember": "https://icons.llamao.fi/icons/protocols/ember"
   }
 }
