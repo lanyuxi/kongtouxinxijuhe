@@ -1,20 +1,20 @@
 {
   "state": "success",
-  "started_at": "2026-12-29T03:57:10.344Z",
-  "finished_at": "2026-12-29T03:57:12.506Z",
+  "started_at": "2026-12-29T12:17:17.270Z",
+  "finished_at": "2026-12-29T12:17:19.538Z",
   "sources": 3,
   "ok_sources": 1,
-  "updated_at": "2026-12-29T03:57:10.344Z",
+  "updated_at": "2026-12-29T12:17:17.270Z",
   "data_changed": true,
-  "change_summary": "变更 45 个：Aave V3 内容有更新；Aera V3 内容有更新；BitFi Basis 内容有更新",
+  "change_summary": "变更 40 个：Aave V3 内容有更新；Aera V3 内容有更新；BitFi Basis 内容有更新",
   "change_details": [
     "Aave V3 内容有更新",
     "Aera V3 内容有更新",
     "BitFi Basis 内容有更新",
     "CIAN Yield Layer 内容有更新",
-    "Concrete 内容有更新"
+    "Clearstar 内容有更新"
   ],
   "added": 0,
-  "modified": 45,
+  "modified": 40,
   "removed": 0
 }
