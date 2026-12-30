@@ -1,7 +1,7 @@
 {
   "_comment": "项目官方 logo 映射（由 scripts/logo/fetch-logos.mjs 生成）。图标文件位于 public/logos/，随仓库发布，前端不依赖任何外部图床。",
-  "updated_at": "2026-12-30T16:55:38.551Z",
-  "total": 225,
+  "updated_at": "2026-12-30T22:04:24.539Z",
+  "total": 226,
   "logos": {
     "3jane-lending": "logos/3jane-lending.webp",
     "aave-horizon-rwa": "logos/aave-horizon-rwa.png",
@@ -150,6 +150,7 @@
     "orbinum": "logos/orbinum.png",
     "orca-dex": "logos/orca-dex.png",
     "pancake-amm": "logos/pancake-amm.webp",
+    "pancake-amm-v3": "logos/pancake-amm-v3.webp",
     "pancakeswap-amm": "logos/pancakeswap-amm.png",
     "pancakeswap-amm-v3": "logos/pancakeswap-amm-v3.png",
     "pendle": "logos/pendle.png",
@@ -549,6 +550,7 @@
     "lighter-llp": "https://icons.llamao.fi/icons/protocols/lighter-llp",
     "3jane-lending": "https://icons.llamao.fi/icons/protocols/3jane-lending",
     "ember": "https://icons.llamao.fi/icons/protocols/ember",
-    "pancake-amm": "https://icons.llamao.fi/icons/protocols/pancake-amm"
+    "pancake-amm": "https://icons.llamao.fi/icons/protocols/pancake-amm",
+    "pancake-amm-v3": "https://icons.llamao.fi/icons/protocols/pancake-amm-v3"
   }
 }
