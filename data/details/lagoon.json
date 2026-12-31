@@ -29,7 +29,7 @@
       "type": "third_party",
       "name": "DefiLlama",
       "url": "https://defillama.com/protocol/Lagoon",
-      "fetched_at": "2026-12-31T17:39:20.262Z"
+      "fetched_at": "2026-12-31T22:51:30.308Z"
     }
   ],
   "evidence": [
@@ -262,7 +262,7 @@
     "basis": {
       "method": "source_text",
       "source_url": "https://defillama.com/protocol/Lagoon",
-      "checked_at": "2026-12-31T17:39:20.262Z",
+      "checked_at": "2026-12-31T22:51:30.308Z",
       "note": "来源未给出可核实的成本金额"
     }
   },
@@ -361,7 +361,7 @@
   ],
   "created_at": "2026-11-14T19:55:29.785Z",
   "discovered_at": "2026-11-14T19:55:29.785Z",
-  "last_checked_at": "2026-12-31T17:39:20.262Z",
+  "last_checked_at": "2026-12-31T22:51:30.308Z",
   "last_changed_at": "2026-12-31T17:39:20.467Z",
   "sourcedDescription": "Onchain Capital Allocator 协议，TVL 约 $132M。",
   "guide_version": "a2bdebffb534fc26786e37d8d32f1108c6bd65043e73c98a946440ed68a6c1ba",
